@@ -148,7 +148,7 @@ table.info th{width:6em;color:var(--sub);font-weight:400;white-space:nowrap}
 .page-hero p{margin:4px 0 0;opacity:.92}
 .page-plain{background:var(--pink-l);padding:44px 0 32px}
 .page-plain h1{margin:0;font-size:clamp(24px,4.4vw,32px)}
-.crumb{font-size:12.5px;color:var(--sub);padding:14px 0 0}
+.crumb{font-size:12.5px;color:var(--sub);padding-top:14px}
 .crumb a{color:var(--sub)}
 .prose{max-width:780px;margin:0 auto}
 .prose h2{font-size:22px;margin:56px 0 16px;padding-bottom:8px;border-bottom:1.5px solid var(--pink-line)}
