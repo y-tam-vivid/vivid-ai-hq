@@ -172,7 +172,7 @@
 
 - **【クラウド / 2026-11-20】119番サイト 119.fuku-chi.com（検索公開・/iryo・クリック名・解決パートナー準備中）** ── ✅本番 dpl_4jq2R7KT…（commit 1607532・main にも反映）。★本番 fukushi119-web は `scratchpad/f119-site/` を gitSource で出す（作業ブランチ claude/trusting-planck-573l32＝main と同じ）。✅旧医療LP iryo.vivid-global.com→/iryo 308（戻すときは dpl_7XwAUr3W… を本番へ）。▶残：①旧119番LP（さくら）の301＝手順書 `scratchpad/handoff/2026-11-20_旧119番LPを新サイトへ301.md`（mini）②Clarity の API 鍵 z46d8rwt4j を mini の clarity_tokens.json へ（有璽氏）③GTM-PQX3L4TQ に cta_click→GA4 のタグが無い（dataLayer と Clarity には届く・GA4 には届かない＝全サイト共通・リリスの持ち物）
   **★同じ対象に手をつけないでください**: Vercel fukushi119-web・fukushi119-iryo-lp の本番／`scratchpad/f119-site/build.py`
-- **【クラウド / 2026-11-29】おさんぽ日和サイトの作り替え（独自ドメイン案HTML＋Googleサイト案の見本＋先方の選択シート）** ── ✅11/29 見本一式（HTML4ページ・Googleサイト見本・選択シート）。▶先方の選択（公開先／たべかえっこ文言／メール統一）待ち。書く：`scratchpad/osanpo-site/`（★公開しない）
+- **【クラウド / 2026-11-29】おさんぽ日和サイトの作り替え（独自ドメイン案HTML＋Googleサイト案の見本＋先方の選択シート）** ── ✅11/29 第1版・第2版・Googleサイト版を Vercel osanpo-renewal（https://osanpo-renewal.vercel.app・noindex・版/フォント/色の切替バー）。▶先方の選択待ち。書く：`scratchpad/osanpo-site/`・Vercel osanpo-renewal
   **★同じ対象に手をつけないでください**: `scratchpad/osanpo-site/`
 
 ## Claude Desktop セッション
