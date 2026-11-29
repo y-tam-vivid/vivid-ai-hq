@@ -1,7 +1,7 @@
 :root{
-  --bg:#fbf7f0; --paper:#ffffff; --ink:#3b332c; --sub:#6f655b; --line:#e9dfd2;
-  --accent:#d9774b; --accent-d:#b85f37; --sage:#7f9a7a; --sage-l:#eef3ec; --cream:#f5ebdc;
-  --radius:16px; --max:1040px;
+  --bg:#ffffff; --paper:#fdf6f8; --ink:#3d3a3b; --sub:#6e676a; --line:#eedfe3;
+  --accent:#e06382; --accent-d:#c24a69; --sage:#7f9a7a; --sage-l:#f3f6f1; --cream:#fbeef2;
+  --radius:14px; --max:1040px;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -153,3 +153,21 @@ table.legal th{background:var(--cream);width:30%;font-weight:500}
 @media (max-width:720px){.profile{grid-template-columns:1fr}.profile .ph{max-width:200px;margin:0 auto}}
 .todo{background:#fff4d6;border:1px dashed #e0b84f;border-radius:6px;padding:1px 6px;font-size:.9em}
 @media (max-width:720px){.voice br,.answer br,.hero .lead br{display:none}}
+
+/* 既存サイトの雰囲気を引き継ぐ：ピンクのヘッダー＋全幅写真 */
+.hd{background:var(--accent);border-bottom:none}
+.hd .logo,.hd .nav a{color:#fff}.hd .logo small{color:#ffe3ea}
+.hd .nav a:hover{background:rgba(255,255,255,.18)}
+.hd .nav a.cta{background:#fff;color:var(--accent-d)}
+.logo{display:flex;align-items:center;gap:10px}.logo img{width:40px;height:40px;border-radius:8px}
+.hero{padding:0;background:none}
+.hero-photo{width:100%;height:min(62vh,560px);object-fit:cover;object-position:center 35%}
+.hero-copy{text-align:center;padding:44px 16px 56px;border-bottom:1px solid var(--line)}
+.hero-copy h1{font-size:clamp(28px,5.4vw,44px);margin:12px 0 14px}
+.hero-copy h1 em{font-style:normal;color:var(--accent)}
+.hero-copy .lead{color:var(--sub);margin:0 auto 26px;max-width:620px}
+.hero-copy .btns{justify-content:center}
+.sec-title{font-weight:500;letter-spacing:.06em}
+.sec-title::before{content:"";display:block;width:64px;height:1px;background:var(--ink);margin:0 auto 18px;opacity:.5}
+@media (max-width:720px){.hero-photo{height:46vh}}
+.hero .hero-copy p.lead{margin:0 auto 26px}

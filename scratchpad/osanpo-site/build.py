@@ -7,7 +7,7 @@ OUT = Path(__file__).parent / "site"
 
 # ---- 先方確認で変わる値（ここだけ直す） ----
 EMAIL = "pan.kyositu.w@gmail.com"   # ★仮：bellcom0401@gmail.com と統一先を先方が選ぶ
-INSTAGRAM = ""                      # ★URL未確認。空なら「準備中」表示
+INSTAGRAM = "https://www.instagram.com/seikotom0ii/"  # 現サイトのSNS欄のリンクから取得
 TABECAEKKO = "https://osuzudayon.github.io/tabecaekko/"
 FORM_CLASS = "https://ws.formzu.net/fgen/S50406412/"
 LINE_CLASS = "https://line.me/R/ti/p/%40wog2810z"
@@ -41,7 +41,7 @@ def head(title, desc, path):
 </head>
 <body>
 <header class="hd"><div class="wrap">
-  <a class="logo" href="index.html"><small>こども料理教室・アレルギー対応レシピ</small>おさんぽ日和</a>
+  <a class="logo" href="index.html"><img src="img/logo.jpg" alt=""><span><small>こども料理教室・アレルギー対応レシピ</small>おさんぽ日和</span></a>
   <nav class="nav">
     <a href="index.html#pillars">活動</a>
     <a href="index.html#tabecaekko">アレルギーのレシピ</a>
@@ -88,18 +88,18 @@ INDEX = head("おさんぽ日和｜グルテンフリー・アレルギー対応
              "すべての人に「食のたのしさ」を。大阪・平野のグルテンフリー・アレルギー対応の子どもお料理教室「おうちシェフ」、園・学校・法人向けの食育講座、給食の献立から代わりのレシピを探せる「たべかえっこ」。", "index.html") + f"""
 <main>
 <!-- 1. ファーストビュー -->
-<section class="hero"><div class="wrap">
-  <div>
+<section class="hero">
+  <img class="hero-photo" src="img/hero.jpg" alt="親子で笑顔でおやつを囲む様子">
+  <div class="hero-copy">
     <span class="tag">グルテンフリー・アレルギー対応の子どもお料理教室</span>
-    <h1>すべての人に<br><em>「食のたのしさ」</em>を。</h1>
+    <h1>すべての人に<em>「食のたのしさ」</em>を。</h1>
     <p class="lead">アレルギーがあっても、同じテーブルで「おいしいね」と言える毎日を。<br>学校栄養士の経験をもつ講師が、子どもと一緒に料理をつくります。</p>
     <div class="btns">
       <a class="btn btn-main" href="#apply">教室に申し込む</a>
       <a class="btn btn-sub" href="#tabecaekko">アレルギーのレシピを探す</a>
     </div>
   </div>
-  <div class="ph">写真：教室で子どもが料理している様子<br>（先方からいただく写真に差し替え）</div>
-</div></section>
+</section>
 
 <!-- 2. 共感 -->
 <section class="alt"><div class="wrap">
@@ -429,3 +429,41 @@ OUT.mkdir(exist_ok=True)
 for name, html in pages.items():
     (OUT / name).write_text(html, encoding="utf-8")
 print("wrote", ", ".join(pages))
+
+# ======================= 確認用：1ファイル版（Artifact） =======================
+import re, base64
+def _main(html):
+    return re.search(r"<main>(.*)</main>", html, re.S).group(1)
+def _b64(p, mime):
+    return f"data:{mime};base64," + base64.b64encode(Path(p).read_bytes()).decode()
+css = (OUT / "style.css").read_text(encoding="utf-8")
+css = css.replace("position:sticky;top:0;", "position:sticky;top:env(safe-area-inset-top,0px);")
+css += "\nbody{background:var(--bg)}.view{display:none}.view.on{display:block}\n"
+views = {"home": _main(INDEX), "request": _main(REQUEST), "about": _main(ABOUT), "tokushoho": _main(TOKUSHO)}
+hdr = re.search(r"(<header.*?</header>)", INDEX, re.S).group(1)
+ftr = re.search(r"(<footer.*?</footer>)", INDEX, re.S).group(1)
+body = hdr + "".join(f'<main class="view" id="v-{k}" data-view="{k}">{v}</main>' for k, v in views.items()) + ftr
+body = (body.replace('href="index.html#', 'href="#').replace('href="index.html"', 'href="#home"')
+            .replace('href="request.html"', 'href="#request"').replace('href="about.html#', 'href="#')
+            .replace('href="about.html"', 'href="#about"').replace('href="tokushoho.html"', 'href="#tokushoho"'))
+body = body.replace('src="img/hero.jpg"', f'src="{_b64("/tmp/claude-0/hero_s.jpg","image/jpeg")}"')
+body = body.replace('src="img/logo.jpg"', f'src="{_b64(OUT/"img/logo.jpg","image/jpeg")}"')
+js = """<script>
+function route(){var h=(location.hash||'#home').slice(1)||'home';
+ var t=document.getElementById('v-'+h)||document.getElementById(h);
+ var v=t?(t.classList.contains('view')?t:t.closest('.view')):document.getElementById('v-home');
+ if(!v){v=document.getElementById('v-home');t=null}
+ document.querySelectorAll('.view').forEach(function(e){e.classList.toggle('on',e===v)});
+ if(t&&!t.classList.contains('view')){t.scrollIntoView()}else{window.scrollTo(0,0)}}
+document.documentElement.lang='ja';addEventListener('hashchange',route);route();
+</script>"""
+art = f"""<title>おさんぽ日和 リニューアル案</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<style>{css}</style>
+<div lang="ja">{body}</div>
+{js}
+"""
+(Path(__file__).parent / "artifact.html").write_text(art, encoding="utf-8")
+print("wrote artifact.html", len(art.encode()) // 1024, "KB")
