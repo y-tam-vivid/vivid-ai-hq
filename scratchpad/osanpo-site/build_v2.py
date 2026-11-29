@@ -94,9 +94,23 @@ END = '<a class="sp-cta" href="index.html#apply">教室に申し込む</a>\n</bo
 
 V2_CSS = """
 /* ===== 第2版で足したもの ===== */
-.nav a.ico{display:inline-flex;align-items:center;padding:8px}
+.nav a.ico{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px}
 @media (max-width:760px){.nav a.ico{display:inline-flex}}
-.ft .sns{display:flex;gap:14px;margin:14px 0 0}
+.ft .sns{display:flex;gap:6px;margin:10px 0 0 -10px}.ft .sns a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+.voice-note .todo{font-size:12.5px}
+.page-hero img{object-position:center 22%}
+.req-aside{display:none}
+@media (min-width:1024px){
+ .req-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;max-width:1140px}
+ .req-layout .prose{max-width:none}
+ .req-aside{display:block;position:sticky;top:96px;align-self:start;border:1.5px solid var(--pink);border-radius:10px;padding:24px;background:#fff}
+ .ra-title{font-family:var(--f-head);font-weight:var(--head-w);font-size:19px;margin:0 0 12px}
+ .req-aside dl{margin:0 0 18px;font-size:13.5px}
+ .req-aside dt{color:var(--pink-d);font-weight:700;margin-top:10px}
+ .req-aside dd{margin:2px 0 0}
+ .req-aside .btn{width:100%}
+ .ra-mail{font-size:12.5px;color:var(--sub);margin:12px 0 0;overflow-wrap:anywhere}
+}
 .hero-copy h1{font-size:clamp(28px,5.4vw,46px);word-break:keep-all;overflow-wrap:anywhere}
 .story{max-width:720px;margin:0 auto;text-align:center}
 .story .scene{color:var(--sub);margin:0 0 8px}
@@ -293,7 +307,7 @@ REQUEST = head("講師依頼（法人・幼稚園・保育園・学校の方へ�
   </div></div>
 </div>
 <div class="wrap crumb"><a href="index.html">ホーム</a> ／ 講師依頼</div>
-<section style="padding-top:40px"><div class="wrap prose">
+<section style="padding-top:40px"><div class="wrap req-layout"><div class="prose">
   <p>料理は、子どもが「食べるって素晴らしい」と感じるための道具です。学校給食や高齢者施設の栄養士として働いてきた経験をもとに、目的に合わせた講座をご提案します。企画書をお送りしますので、目的に合うものをお選びください。「こんな講座をお願いしたい」というご相談もお受けします。</p>
   <h2>お受けしている内容</h2>
   <div class="menu">
@@ -338,6 +352,17 @@ REQUEST = head("講師依頼（法人・幼稚園・保育園・学校の方へ�
     <p style="margin:0">メールでも受け付けています：<span class="mail">{EMAIL}</span></p>
     <div class="btns"><a class="btn btn-main" href="{FORM_REQUEST}" {EXT}>依頼フォームへ</a></div>
   </div>
+</div>
+<aside class="req-aside" aria-label="ご依頼・ご相談">
+  <p class="ra-title">ご依頼・ご相談</p>
+  <dl>
+    <dt>対象</dt><dd>法人・幼稚園・保育園・学校</dd>
+    <dt>内容</dt><dd>食育講座・親子教室・先生向け講座・セミナー・レシピ開発</dd>
+    <dt>費用</dt><dd>講師料＋往復交通費（料理は材料費が別）</dd>
+  </dl>
+  <a class="btn btn-main" href="{FORM_REQUEST}" {EXT}>依頼フォームへ</a>
+  <p class="ra-mail">メール：<span class="mail">{EMAIL}</span></p>
+</aside>
 </div></section>
 </main>
 """ + FOOT + END
