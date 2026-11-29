@@ -20,6 +20,7 @@ def copy_site(src, dst):
     shutil.copytree(ROOT / src, DIST / dst)
     for h in (DIST / dst).glob("*.html"):
         s = h.read_text(encoding="utf-8").replace("</head>", INJECT, 1)
+        s = s.replace('<meta charset="utf-8">', f'<meta charset="utf-8">\n<base href="/{dst}/">', 1)
         h.write_text(s, encoding="utf-8")
 
 copy_site("site", "v1")
@@ -72,7 +73,7 @@ document.addEventListener('DOMContentLoaded',function(){
 })();
 """, encoding="utf-8")
 
-(DIST / "vercel.json").write_text('{"cleanUrls":true,"trailingSlash":true,"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]}\n', encoding="utf-8")
+(DIST / "vercel.json").write_text('{"cleanUrls":true,"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}]}\n', encoding="utf-8")
 
 n = sum(1 for _ in DIST.rglob("*") if _.is_file())
 print("dist files:", n, "size KB:", sum(f.stat().st_size for f in DIST.rglob("*") if f.is_file()) // 1024)
