@@ -249,13 +249,10 @@ INDEX = head("おさんぽ日和｜グルテンフリー・アレルギー対応
 # ======================= 講師依頼 =======================
 REQUEST = head("講師依頼（法人・幼稚園・保育園・学校の方へ）｜おさんぽ日和",
                "食育講座・親子料理教室・先生向け講座・法人向け健康管理セミナー・レシピ開発のご依頼。学校栄養士として働いてきた講師が、目的に合わせて内容をご提案します。") + f"""<main>
-<div class="page-hero">
+<div class="page-plain page-hero2"><div class="wrap ph2">
+  <div class="t"><h1>法人・園・学校の方へ</h1><p>食育講座・親子教室・セミナー・レシピ開発のご依頼</p></div>
   <img src="img/seminar.jpg" alt="子どもたちの前で講座をする講師">
-  <div class="over"><div class="wrap">
-    <h1>法人・園・学校の方へ</h1>
-    <p>食育講座・親子教室・セミナー・レシピ開発のご依頼</p>
-  </div></div>
-</div>
+</div></div>
 <div class="wrap crumb"><a href="index.html">ホーム</a> ／ 講師依頼</div>
 <section style="padding-top:40px"><div class="wrap prose">
   <p>学校給食や高齢者施設の栄養士として働いてきた経験をもとに、目的に合わせた講座をご提案します。企画書をお送りしますので、目的に合うものをお選びください。「こんな講座をお願いしたい」というご相談もお受けします。</p>

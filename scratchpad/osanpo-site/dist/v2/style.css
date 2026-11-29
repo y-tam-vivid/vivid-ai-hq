@@ -208,15 +208,25 @@ html[data-bg="kinari"] .tint,html[data-bg="kinari"] .page-plain{background-color
 html[data-bg="dots"] .hd,html[data-bg="dots"] .ft{background-color:var(--pink);background-image:var(--tex-dots-w)}
 html[data-bg="dots"] .tint,html[data-bg="dots"] .page-plain{background-color:#fef6f8;background-image:var(--tex-dots-p)}
 
+/* 下層ページの見出し：文字と写真を左右に（写真を引き伸ばさない） */
+.page-hero2{padding:40px 0}
+.ph2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;align-items:center}
+.ph2 h1{margin:0 0 6px;font-size:clamp(24px,4.4vw,34px)}
+.ph2 p{margin:0;color:var(--sub)}
+.ph2 img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;border-radius:6px}
+@media (max-width:760px){.ph2{grid-template-columns:1fr;gap:20px}.page-hero2{padding:28px 0}}
+/* ページ内リンクで見出しが固定ヘッダーに隠れないように */
+[id]{scroll-margin-top:96px}
+
 /* ===== 第2版で足したもの ===== */
 .nav a.ico{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px}
 @media (max-width:760px){.nav a.ico{display:inline-flex}}
-.ft .sns{display:flex;gap:6px;margin:10px 0 0 -10px}.ft .sns a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+.ft .sns{display:flex;gap:0;margin:10px 0 0}.ft .sns a{display:inline-flex;align-items:center;height:44px;padding:0 12px}.ft .sns a:first-child{padding-left:0}
 .voice-note .todo{font-size:12.5px}
 .page-hero img{object-position:center 22%}
 .req-aside{display:none}
 @media (min-width:1024px){
- .req-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;max-width:1140px}
+ .req-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;max-width:var(--max)}
  .req-layout .prose{max-width:none}
  .req-aside{display:block;position:sticky;top:96px;align-self:start;border:1.5px solid var(--pink);border-radius:10px;padding:24px;background:#fff}
  .ra-title{font-family:var(--f-head);font-weight:var(--head-w);font-size:19px;margin:0 0 12px}

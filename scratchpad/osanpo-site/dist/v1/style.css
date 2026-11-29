@@ -207,3 +207,13 @@ html[data-bg="kinari"] .tint,html[data-bg="kinari"] .page-plain{background-color
 /* 小さな水玉：ピンクの面に白い水玉、淡い面にピンクの水玉 */
 html[data-bg="dots"] .hd,html[data-bg="dots"] .ft{background-color:var(--pink);background-image:var(--tex-dots-w)}
 html[data-bg="dots"] .tint,html[data-bg="dots"] .page-plain{background-color:#fef6f8;background-image:var(--tex-dots-p)}
+
+/* 下層ページの見出し：文字と写真を左右に（写真を引き伸ばさない） */
+.page-hero2{padding:40px 0}
+.ph2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;align-items:center}
+.ph2 h1{margin:0 0 6px;font-size:clamp(24px,4.4vw,34px)}
+.ph2 p{margin:0;color:var(--sub)}
+.ph2 img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;border-radius:6px}
+@media (max-width:760px){.ph2{grid-template-columns:1fr;gap:20px}.page-hero2{padding:28px 0}}
+/* ページ内リンクで見出しが固定ヘッダーに隠れないように */
+[id]{scroll-margin-top:96px}

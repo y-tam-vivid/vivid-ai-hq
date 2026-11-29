@@ -208,6 +208,16 @@ html[data-bg="kinari"] .tint,html[data-bg="kinari"] .page-plain{background-color
 html[data-bg="dots"] .hd,html[data-bg="dots"] .ft{background-color:var(--pink);background-image:var(--tex-dots-w)}
 html[data-bg="dots"] .tint,html[data-bg="dots"] .page-plain{background-color:#fef6f8;background-image:var(--tex-dots-p)}
 
+/* 下層ページの見出し：文字と写真を左右に（写真を引き伸ばさない） */
+.page-hero2{padding:40px 0}
+.ph2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:40px;align-items:center}
+.ph2 h1{margin:0 0 6px;font-size:clamp(24px,4.4vw,34px)}
+.ph2 p{margin:0;color:var(--sub)}
+.ph2 img{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:center 30%;border-radius:6px}
+@media (max-width:760px){.ph2{grid-template-columns:1fr;gap:20px}.page-hero2{padding:28px 0}}
+/* ページ内リンクで見出しが固定ヘッダーに隠れないように */
+[id]{scroll-margin-top:96px}
+
 /* ===== Googleサイトで組んだ場合の見え方 ===== */
 :root,html[data-font]{--f-body:"Noto Sans JP","Hiragino Sans",sans-serif;--f-head:"Noto Sans JP","Hiragino Sans",sans-serif;--f-hand:"Noto Sans JP",sans-serif;--head-w:500;--head-ls:.02em;--body-ls:.01em}
 body{font-size:15px}
@@ -249,7 +259,8 @@ table.years tr,table.info tr,table.legal tr{display:block;padding:8px 0}
 table.info th,table.legal th{color:var(--pink-d);font-weight:700}
 /* Googleサイトにない動き */
 .sp-cta,.req-aside{display:none!important}
-@media (min-width:1024px){.req-layout{display:block}}
+@media (min-width:1024px){.req-layout{display:block;max-width:var(--max)}.req-layout .prose{max-width:780px;margin:0 auto}}
+.ph2 img{border-radius:0}
 .voices p{border:0!important}
 /* 下部の Googleサイト共通の帯 */
 .gs-foot{background:#fff;color:#5f6368;font:12px/1.6 "Noto Sans JP",sans-serif;padding:14px 16px 90px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;border-top:1px solid #e0e0e0}

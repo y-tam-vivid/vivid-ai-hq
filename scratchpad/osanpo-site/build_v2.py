@@ -96,12 +96,12 @@ V2_CSS = """
 /* ===== 第2版で足したもの ===== */
 .nav a.ico{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px}
 @media (max-width:760px){.nav a.ico{display:inline-flex}}
-.ft .sns{display:flex;gap:6px;margin:10px 0 0 -10px}.ft .sns a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px}
+.ft .sns{display:flex;gap:0;margin:10px 0 0}.ft .sns a{display:inline-flex;align-items:center;height:44px;padding:0 12px}.ft .sns a:first-child{padding-left:0}
 .voice-note .todo{font-size:12.5px}
 .page-hero img{object-position:center 22%}
 .req-aside{display:none}
 @media (min-width:1024px){
- .req-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;max-width:1140px}
+ .req-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;max-width:var(--max)}
  .req-layout .prose{max-width:none}
  .req-aside{display:block;position:sticky;top:96px;align-self:start;border:1.5px solid var(--pink);border-radius:10px;padding:24px;background:#fff}
  .ra-title{font-family:var(--f-head);font-weight:var(--head-w);font-size:19px;margin:0 0 12px}
@@ -299,13 +299,10 @@ INDEX = head("おさんぽ日和｜子どもが主役の、レシピのないお
 # ======================= 講師依頼（第1版と同じ中身） =======================
 REQUEST = head("講師依頼（法人・幼稚園・保育園・学校の方へ）｜おさんぽ日和",
                "食育講座・親子料理教室・先生向け講座・法人向け健康管理セミナー・レシピ開発のご依頼。学校栄養士として働いてきた講師が、目的に合わせて内容をご提案します。") + f"""<main>
-<div class="page-hero">
+<div class="page-plain page-hero2"><div class="wrap ph2">
+  <div class="t"><h1>法人・園・学校の方へ</h1><p>食育講座・親子教室・セミナー・レシピ開発のご依頼</p></div>
   <img src="img/seminar.jpg" alt="子どもたちの前で講座をする講師">
-  <div class="over"><div class="wrap">
-    <h1>法人・園・学校の方へ</h1>
-    <p>食育講座・親子教室・セミナー・レシピ開発のご依頼</p>
-  </div></div>
-</div>
+</div></div>
 <div class="wrap crumb"><a href="index.html">ホーム</a> ／ 講師依頼</div>
 <section style="padding-top:40px"><div class="wrap req-layout"><div class="prose">
   <p>料理は、子どもが「食べるって素晴らしい」と感じるための道具です。学校給食や高齢者施設の栄養士として働いてきた経験をもとに、目的に合わせた講座をご提案します。企画書をお送りしますので、目的に合うものをお選びください。「こんな講座をお願いしたい」というご相談もお受けします。</p>

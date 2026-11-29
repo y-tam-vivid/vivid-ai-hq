@@ -55,7 +55,8 @@ table.years tr,table.info tr,table.legal tr{display:block;padding:8px 0}
 table.info th,table.legal th{color:var(--pink-d);font-weight:700}
 /* Googleサイトにない動き */
 .sp-cta,.req-aside{display:none!important}
-@media (min-width:1024px){.req-layout{display:block}}
+@media (min-width:1024px){.req-layout{display:block;max-width:var(--max)}.req-layout .prose{max-width:780px;margin:0 auto}}
+.ph2 img{border-radius:0}
 .voices p{border:0!important}
 /* 下部の Googleサイト共通の帯 */
 .gs-foot{background:#fff;color:#5f6368;font:12px/1.6 "Noto Sans JP",sans-serif;padding:14px 16px 90px;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;border-top:1px solid #e0e0e0}
