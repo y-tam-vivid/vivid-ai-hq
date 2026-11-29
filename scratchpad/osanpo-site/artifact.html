@@ -178,8 +178,6 @@ table.legal th{width:30%;font-weight:700;color:var(--sub)}
 :focus-visible{outline:2px solid var(--pink-d);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-/* 色の比較：くすみピンク（data-color="mute"） */
-html[data-color="mute"]{--pink:#c4848f;--pink-d:#9e5f6b;--pink-l:#f7f0ef;--pink-line:#e8d6d6;--ink:#3b3536}
 /* たべかえっこ：アプリの配色（leaf #3E5C4A／cream #FAF6EC／rice #F3E3B8）とフォント（Zen Maru Gothic）に寄せる */
 .tabe{--tabe-leaf:#3E5C4A;--tabe-cream:#FAF6EC;--tabe-rice:#F3E3B8}
 #tabecaekko{background:#FAF6EC}
@@ -187,6 +185,31 @@ html[data-color="mute"]{--pink:#c4848f;--pink-d:#9e5f6b;--pink-l:#f7f0ef;--pink-
 #tabecaekko .label{background:#3E5C4A}
 #tabecaekko .btn-main{background:#3E5C4A;border-color:#3E5C4A}
 #tabecaekko .btn-main:hover{background:#294438;border-color:#294438}
+
+/* ===== 背景の比較（data-bg）：ベタ塗り1色ののっぺり感をなくす5案 ===== */
+:root{--tex-grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .22 -.04'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");--tex-fiber:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .16' numOctaves='4' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.6 -.86'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29'/%3E%3C/svg%3E");--tex-fiber-d:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .16' numOctaves='4' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .78 0 0 0 0 .55 0 0 0 0 .58 0 0 0 1.4 -.78'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29'/%3E%3C/svg%3E");--tex-grain-d:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .35 0 0 0 0 .4 0 0 0 .16 -.03'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23n%29'/%3E%3C/svg%3E");--tex-dots-w:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='22' height='22'%3E%3Ccircle cx='5' cy='5' r='1.6' fill='white' fill-opacity='.38'/%3E%3Ccircle cx='16' cy='16' r='1.6' fill='white' fill-opacity='.38'/%3E%3C/svg%3E");--tex-dots-p:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26'%3E%3Ccircle cx='6' cy='6' r='1.7' fill='%23e06382' fill-opacity='.16'/%3E%3Ccircle cx='19' cy='19' r='1.7' fill='%23e06382' fill-opacity='.16'/%3E%3C/svg%3E")}
+/* 和紙：ピンクの上に繊維と粒。淡い面は生成りがかった紙 */
+html[data-bg="washi"] .hd,html[data-bg="washi"] .ft{background-color:var(--pink);background-image:url("img/washi_w.webp"),linear-gradient(180deg,rgba(255,255,255,.06),rgba(0,0,0,.03));background-size:512px 512px,auto}
+html[data-bg="washi"] .tint,html[data-bg="washi"] .page-plain{background-color:#fbf2ef;background-image:url("img/washi_p.webp");background-size:512px 512px}
+/* やわらかグラデーション：ピンクから桃色へ、面は上から下へ淡く */
+html[data-bg="grad"] .hd{background:linear-gradient(100deg,#e06382 0%,#ea8a8f 55%,#f0a98f 100%)}
+html[data-bg="grad"] .ft{background:linear-gradient(160deg,#e06382 0%,#e9808f 60%,#eea08e 100%)}
+html[data-bg="grad"] .tint,html[data-bg="grad"] .page-plain{background:linear-gradient(180deg,#fdf0f3 0%,#fff6f1 100%)}
+/* 水彩のにじみ：淡い面にピンク・桃・若草のにじみ */
+html[data-bg="water"] .hd,html[data-bg="water"] .ft{background-color:var(--pink);background-image:radial-gradient(ellipse 40% 140% at 12% 50%,rgba(255,255,255,.22),transparent 70%),radial-gradient(ellipse 35% 160% at 78% 30%,rgba(240,160,140,.45),transparent 70%),var(--tex-grain)}
+html[data-bg="water"] .tint,html[data-bg="water"] .page-plain{background-color:#fffafa;background-image:radial-gradient(ellipse 45% 38% at 8% 18%,rgba(224,99,130,.13),transparent 70%),radial-gradient(ellipse 40% 45% at 92% 72%,rgba(240,160,130,.16),transparent 70%),radial-gradient(ellipse 30% 30% at 70% 8%,rgba(127,154,122,.10),transparent 70%),var(--tex-grain-d)}
+/* 生成り＋ピンクの差し色：ピンクの面積を減らし、線と文字でピンクを効かせる */
+html[data-bg="kinari"] .hd{background:#fbf7f1;border-bottom:3px solid var(--pink)}
+html[data-bg="kinari"] .hd .logo,html[data-bg="kinari"] .hd .nav a{color:var(--ink)}
+html[data-bg="kinari"] .hd .nav a:hover{background:var(--pink-l)}
+html[data-bg="kinari"] .hd .nav a.cta{background:var(--pink);color:#fff}
+html[data-bg="kinari"] .ft{background:#f5eee4;color:var(--ink);border-top:3px solid var(--pink)}
+html[data-bg="kinari"] .ft a{color:var(--ink)}
+html[data-bg="kinari"] .ft .copy{border-color:var(--line)}
+html[data-bg="kinari"] .tint,html[data-bg="kinari"] .page-plain{background-color:#faf5ee;background-image:var(--tex-grain-d)}
+/* 小さな水玉：ピンクの面に白い水玉、淡い面にピンクの水玉 */
+html[data-bg="dots"] .hd,html[data-bg="dots"] .ft{background-color:var(--pink);background-image:var(--tex-dots-w)}
+html[data-bg="dots"] .tint,html[data-bg="dots"] .page-plain{background-color:#fef6f8;background-image:var(--tex-dots-p)}
 
 body{background:var(--bg)}.view{display:none}.view.on{display:block}
 .fontbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;background:#2f2a2c;color:#fff;border-radius:999px;padding:6px;display:flex;gap:4px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);font-family:"Noto Sans JP",sans-serif;letter-spacing:0;max-width:calc(100% - 24px)}
