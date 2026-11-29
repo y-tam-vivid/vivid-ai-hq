@@ -49,7 +49,8 @@ var R=document.documentElement,K={font:'osp-font',bg:'osp-bg'};
 function get(k,d){try{return localStorage.getItem(k)||d}catch(e){return d}}
 function put(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 R.setAttribute('data-font',get(K.font,'A'));R.setAttribute('data-bg',get(K.bg,'flat'));
-var path=location.pathname, ver=path.indexOf('/gsites/v1/')===0?'gsites/v1':path.indexOf('/gsites/')===0?'gsites/v2':path.indexOf('/v1/')===0?'v1':'v2';
+var path=location.pathname, m=path.match(/^\/(gsites\/)?(v1|v2)(\/|$)/), ver=m?((m[1]?'gsites/':'')+m[2]):'v2';
+var page=m?path.slice(m[0].length).replace(/\/$/,'').replace(/\.html$/,''):'';if(page==='index')page='';
 function sel(id,label,opts,val,on){var w=document.createElement('label');w.className='rv-item';w.htmlFor=id;
  w.innerHTML='<span>'+label+'</span>';var s=document.createElement('select');s.id=id;
  opts.forEach(function(o){var op=document.createElement('option');op.value=o[0];op.textContent=o[1];if(o[0]===val)op.selected=true;s.appendChild(op)});
@@ -64,7 +65,7 @@ document.addEventListener('DOMContentLoaded',function(){
  document.head.appendChild(st);
  var bar=document.createElement('div');bar.className='rv-bar';bar.setAttribute('role','group');bar.setAttribute('aria-label','見本の切り替え');
  var t=document.createElement('span');t.className='rv-title';t.textContent='確認用';bar.appendChild(t);
- bar.appendChild(sel('rv-ver','版',[['v2','第2版'],['v1','第1版'],['gsites/v2','Googleサイト版（第2版）'],['gsites/v1','Googleサイト版（第1版）']],ver,function(v){var page=path.split('/').pop().replace('.html','');if(page==='index'||(v.indexOf('v1')>=0&&page==='works'))page='';location.href='/'+v+'/'+page}));
+ bar.appendChild(sel('rv-ver','版',[['v2','第2版'],['v1','第1版'],['gsites/v2','Googleサイト版（第2版）'],['gsites/v1','Googleサイト版（第1版）']],ver,function(v){var to=(v.indexOf('v1')>=0&&page==='works')?'':page;location.href='/'+v+'/'+to}));
  if(ver.indexOf('gsites')!==0){
   bar.appendChild(sel('rv-font','フォント',[['A','字A LSU寄り'],['B','字B こどもS寄り'],['C','字C 今のサイト寄り']],R.getAttribute('data-font'),function(v){R.setAttribute('data-font',v);put(K.font,v)}));
  }
