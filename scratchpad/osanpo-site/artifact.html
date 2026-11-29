@@ -1,6 +1,6 @@
 <title>おさんぽ日和 リニューアル案</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <style>/* おさんぽ日和 リニューアル案
    方針：今のサイトの「ピンクのヘッダー＋白地＋写真が主役」を引き継ぎ、文字の組みと導線で質を上げる。
    フォントは data-font で3案を切り替える（A=LIFE STAND UP寄り／B=こどもステーション寄り／C=今のサイト寄り） */
@@ -177,6 +177,16 @@ table.legal th{width:30%;font-weight:700;color:var(--sub)}
 .todo{background:#fff4d6;border:1px dashed #e0b84f;border-radius:4px;padding:0 6px;font-size:.9em}
 :focus-visible{outline:2px solid var(--pink-d);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 色の比較：くすみピンク（data-color="mute"） */
+html[data-color="mute"]{--pink:#c4848f;--pink-d:#9e5f6b;--pink-l:#f7f0ef;--pink-line:#e8d6d6;--ink:#3b3536}
+/* たべかえっこ：アプリの配色（leaf #3E5C4A／cream #FAF6EC／rice #F3E3B8）とフォント（Zen Maru Gothic）に寄せる */
+.tabe{--tabe-leaf:#3E5C4A;--tabe-cream:#FAF6EC;--tabe-rice:#F3E3B8}
+#tabecaekko{background:#FAF6EC}
+#tabecaekko h2,#tabecaekko .app ol li::marker{font-family:"Zen Maru Gothic",var(--f-head);color:#3E5C4A}
+#tabecaekko .label{background:#3E5C4A}
+#tabecaekko .btn-main{background:#3E5C4A;border-color:#3E5C4A}
+#tabecaekko .btn-main:hover{background:#294438;border-color:#294438}
 
 body{background:var(--bg)}.view{display:none}.view.on{display:block}
 .fontbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:50;background:#2f2a2c;color:#fff;border-radius:999px;padding:6px;display:flex;gap:4px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);font-family:"Noto Sans JP",sans-serif;letter-spacing:0;max-width:calc(100% - 24px)}

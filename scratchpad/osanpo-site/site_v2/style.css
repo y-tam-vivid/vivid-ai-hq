@@ -175,11 +175,21 @@ table.legal th{width:30%;font-weight:700;color:var(--sub)}
 :focus-visible{outline:2px solid var(--pink-d);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
+/* 色の比較：くすみピンク（data-color="mute"） */
+html[data-color="mute"]{--pink:#c4848f;--pink-d:#9e5f6b;--pink-l:#f7f0ef;--pink-line:#e8d6d6;--ink:#3b3536}
+/* たべかえっこ：アプリの配色（leaf #3E5C4A／cream #FAF6EC／rice #F3E3B8）とフォント（Zen Maru Gothic）に寄せる */
+.tabe{--tabe-leaf:#3E5C4A;--tabe-cream:#FAF6EC;--tabe-rice:#F3E3B8}
+#tabecaekko{background:#FAF6EC}
+#tabecaekko h2,#tabecaekko .app ol li::marker{font-family:"Zen Maru Gothic",var(--f-head);color:#3E5C4A}
+#tabecaekko .label{background:#3E5C4A}
+#tabecaekko .btn-main{background:#3E5C4A;border-color:#3E5C4A}
+#tabecaekko .btn-main:hover{background:#294438;border-color:#294438}
+
 /* ===== 第2版で足したもの ===== */
 .nav a.ico{display:inline-flex;align-items:center;padding:8px}
 @media (max-width:760px){.nav a.ico{display:inline-flex}}
 .ft .sns{display:flex;gap:14px;margin:14px 0 0}
-.hero-copy h1{font-size:clamp(28px,5.4vw,46px)}
+.hero-copy h1{font-size:clamp(28px,5.4vw,46px);word-break:keep-all;overflow-wrap:anywhere}
 .story{max-width:720px;margin:0 auto;text-align:center}
 .story .scene{color:var(--sub);margin:0 0 8px}
 .story .big{font-family:var(--f-hand);font-size:clamp(24px,4vw,34px);margin:0 0 26px;line-height:1.6}
@@ -201,7 +211,10 @@ table.legal th{width:30%;font-weight:700;color:var(--sub)}
 .card p{margin:0 0 16px;font-size:14.5px}
 .card .go{margin-top:auto;font-weight:700;color:var(--pink-d);font-size:14px}
 .card .go::after{content:" →"}
-.card .app-shot{background:#f6f1e4;display:flex;justify-content:center;align-items:flex-end;aspect-ratio:3/2;overflow:hidden}
+.card-tabe{background:#FAF6EC;border-color:#D9CBA3}.card-tabe:hover{border-color:#3E5C4A}
+.card-tabe h3{font-family:"Zen Maru Gothic",var(--f-head);font-weight:700;color:#3E5C4A}
+.card-tabe .who,.card-tabe .go{color:#3E5C4A}
+.card .app-shot{background:#F3E3B8;display:flex;justify-content:center;align-items:flex-end;aspect-ratio:3/2;overflow:hidden}
 .card .app-shot img{width:58%;aspect-ratio:auto;object-fit:cover;object-position:top;height:92%;border-radius:12px 12px 0 0;border:6px solid #2f2a2c;border-bottom:0}
 @media (max-width:860px){.cards{grid-template-columns:1fr}}
 .host{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;max-width:820px;margin:44px auto 0;padding:24px;border-top:1px solid var(--line)}

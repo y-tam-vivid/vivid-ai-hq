@@ -20,7 +20,7 @@ NOTE_MAGAZINE = "https://note.com/osanpo_biyori/m/m945a00d95881"
 KINDLE = "https://www.amazon.co.jp/dp/B073YRRV45"
 RECIPE_BOOK = "https://osanpobiyori.stores.jp/items/5e8d37d6e20b0470ec87504d"
 FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700"
-         "&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap")
+         "&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700&display=swap")
 
 EXT = 'target="_blank" rel="noopener"'
 
@@ -97,7 +97,7 @@ V2_CSS = """
 .nav a.ico{display:inline-flex;align-items:center;padding:8px}
 @media (max-width:760px){.nav a.ico{display:inline-flex}}
 .ft .sns{display:flex;gap:14px;margin:14px 0 0}
-.hero-copy h1{font-size:clamp(28px,5.4vw,46px)}
+.hero-copy h1{font-size:clamp(28px,5.4vw,46px);word-break:keep-all;overflow-wrap:anywhere}
 .story{max-width:720px;margin:0 auto;text-align:center}
 .story .scene{color:var(--sub);margin:0 0 8px}
 .story .big{font-family:var(--f-hand);font-size:clamp(24px,4vw,34px);margin:0 0 26px;line-height:1.6}
@@ -119,7 +119,10 @@ V2_CSS = """
 .card p{margin:0 0 16px;font-size:14.5px}
 .card .go{margin-top:auto;font-weight:700;color:var(--pink-d);font-size:14px}
 .card .go::after{content:" →"}
-.card .app-shot{background:#f6f1e4;display:flex;justify-content:center;align-items:flex-end;aspect-ratio:3/2;overflow:hidden}
+.card-tabe{background:#FAF6EC;border-color:#D9CBA3}.card-tabe:hover{border-color:#3E5C4A}
+.card-tabe h3{font-family:"Zen Maru Gothic",var(--f-head);font-weight:700;color:#3E5C4A}
+.card-tabe .who,.card-tabe .go{color:#3E5C4A}
+.card .app-shot{background:#F3E3B8;display:flex;justify-content:center;align-items:flex-end;aspect-ratio:3/2;overflow:hidden}
 .card .app-shot img{width:58%;aspect-ratio:auto;object-fit:cover;object-position:top;height:92%;border-radius:12px 12px 0 0;border:6px solid #2f2a2c;border-bottom:0}
 @media (max-width:860px){.cards{grid-template-columns:1fr}}
 .host{display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:center;max-width:820px;margin:44px auto 0;padding:24px;border-top:1px solid var(--line)}
@@ -147,7 +150,7 @@ INDEX = head("おさんぽ日和｜子どもが主役の、レシピのないお
 <section class="hero" style="padding:0">
   <img src="img/hero.jpg" alt="親子で笑顔でおやつを囲む様子">
   <div class="hero-copy">
-    <h1>食べるって、こんなに素晴らしい。</h1>
+    <h1>食べるって、<wbr>こんなに素晴らしい。</h1>
     <p>子どもが主役の、レシピのないお料理教室。<br>親子でいっしょに「つくる」「たべる」をたのしむ場所です。</p>
     <div class="btns">
       <a class="btn btn-main" href="#apply">教室に申し込む</a>
@@ -213,7 +216,7 @@ INDEX = head("おさんぽ日和｜子どもが主役の、レシピのないお
         <span class="go">日程と料金を見る</span>
       </div>
     </a>
-    <a class="card" href="{TABECAEKKO}" {EXT}>
+    <a class="card card-tabe" href="{TABECAEKKO}" {EXT}>
       <div class="app-shot"><img src="img/app.jpg" alt="たべかえっこの画面"></div>
       <div class="in">
         <p class="who">給食の献立で悩む保護者の方へ</p>

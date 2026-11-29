@@ -174,3 +174,13 @@ table.legal th{width:30%;font-weight:700;color:var(--sub)}
 .todo{background:#fff4d6;border:1px dashed #e0b84f;border-radius:4px;padding:0 6px;font-size:.9em}
 :focus-visible{outline:2px solid var(--pink-d);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* 色の比較：くすみピンク（data-color="mute"） */
+html[data-color="mute"]{--pink:#c4848f;--pink-d:#9e5f6b;--pink-l:#f7f0ef;--pink-line:#e8d6d6;--ink:#3b3536}
+/* たべかえっこ：アプリの配色（leaf #3E5C4A／cream #FAF6EC／rice #F3E3B8）とフォント（Zen Maru Gothic）に寄せる */
+.tabe{--tabe-leaf:#3E5C4A;--tabe-cream:#FAF6EC;--tabe-rice:#F3E3B8}
+#tabecaekko{background:#FAF6EC}
+#tabecaekko h2,#tabecaekko .app ol li::marker{font-family:"Zen Maru Gothic",var(--f-head);color:#3E5C4A}
+#tabecaekko .label{background:#3E5C4A}
+#tabecaekko .btn-main{background:#3E5C4A;border-color:#3E5C4A}
+#tabecaekko .btn-main:hover{background:#294438;border-color:#294438}

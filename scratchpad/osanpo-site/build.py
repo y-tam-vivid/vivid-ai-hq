@@ -19,7 +19,7 @@ NOTE_MAGAZINE = "https://note.com/osanpo_biyori/m/m945a00d95881"
 KINDLE = "https://www.amazon.co.jp/dp/B073YRRV45"
 RECIPE_BOOK = "https://osanpobiyori.stores.jp/items/5e8d37d6e20b0470ec87504d"
 FONTS = ("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700"
-         "&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&display=swap")
+         "&family=Kosugi+Maru&family=Yusei+Magic&family=Zen+Kaku+Gothic+New:wght@400;700&family=Zen+Maru+Gothic:wght@500;700&display=swap")
 
 EXT = 'target="_blank" rel="noopener"'
 
