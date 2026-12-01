@@ -84,7 +84,7 @@
 - [シェルは全角の直前で落ちる](reference_shell_fullwidth_paren_breaks_var.md) — 変数は${VAR}。★埋め込みPythonは取り出してpy_compile
 - [Obsidian Core_Brainが動的正本](project_obsidian_core_brain.md) — 00_Systemを毎ターン@import／10_Skills_RepositoryはSync対象外
 - [ツールの使い分け](project_tool_roles_and_adoption.md) — Obsidian=机・Notion=本棚。★有璽氏が普段見るのはObsidian（10/8）
-- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★11/25〜12/1 朝まで毎日96回、大量消失ガードで見送り（同じ目印5件・時間では解けない）。Notionは古いまま。付け直す（流すと二重作成）
+- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 17:42 解消：11/24の古い版の上書きで5行消失→控えから戻した。ガード時は[x]→[ ]の巻き戻りも見る
 - [[x]が消えない＝目印の重複](project_notion_focus_sync.md) — ★同期が同名の新行へ既存の目印を付けていた。10/27修正・両行凍結
 - [仮称を識別子に入れない](reference_provisional_name_isolate_identifiers.md) — 識別子は役割で付ける。置換は数えてから
 - [インスタのハイライトカバー](reference_instagram_highlight_cover.md) — ★縁の丸を画像の幅いっぱいに。縁は消さない
@@ -96,3 +96,4 @@
 - [芽育ラボの応募](project_orangeworks_portfolio_site.md) — ★11/25 承認60件が未送信(送りが人の一言待ち)。有璽氏:数を増やす・全自動可
 - [こどもSの顔隠しはにこにこスタンプ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 ぼかし廃止→face_stamps.py smile・手で読んだ顔枠×0.83（restamp_all.py）
 - [こどもSの期限切れ告知は【受付終了】へ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 消さず終了のお知らせに書き換え・New外す（v67）
+- [HPの予約公開はfromで](project_minamikawachi_kodomo_station_site.md) — ★こどもS 記事に公開時刻fromを持たせ時刻前は非表示（miniのVercel鍵切れ12/1）。番号news-Nは外部リンク済みなら動かさない
