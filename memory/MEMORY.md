@@ -95,3 +95,4 @@
 - [さくらはログインで鯖が替わる](feedback_sakura_cp_switches_server.md) — 書く前に初期ドメインで確認（10/13 団体側へ誤追加）
 - [芽育ラボの応募](project_orangeworks_portfolio_site.md) — ★11/25 承認60件が未送信(送りが人の一言待ち)。有璽氏:数を増やす・全自動可
 - [こどもSの顔隠しはにこにこスタンプ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 ぼかし廃止→face_stamps.py smile・手で読んだ顔枠×0.83（restamp_all.py）
+- [こどもSの期限切れ告知は【受付終了】へ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 消さず終了のお知らせに書き換え・New外す（v67）
