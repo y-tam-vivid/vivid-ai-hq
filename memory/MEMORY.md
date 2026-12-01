@@ -84,7 +84,7 @@
 - [シェルは全角の直前で落ちる](reference_shell_fullwidth_paren_breaks_var.md) — 変数は${VAR}。★埋め込みPythonは取り出してpy_compile
 - [Obsidian Core_Brainが動的正本](project_obsidian_core_brain.md) — 00_Systemを毎ターン@import／10_Skills_RepositoryはSync対象外
 - [ツールの使い分け](project_tool_roles_and_adoption.md) — Obsidian=机・Notion=本棚。★有璽氏が普段見るのはObsidian（10/8）
-- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 17:42 解消：11/24の古い版の上書きで5行消失→控えから戻した。ガード時は[x]→[ ]の巻き戻りも見る
+- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 18時 一時停止中。消失の元＝人が02を打った端末(スマホ濃厚)が古い中身ごと保存。ガード通知は1回きり
 - [[x]が消えない＝目印の重複](project_notion_focus_sync.md) — ★同期が同名の新行へ既存の目印を付けていた。10/27修正・両行凍結
 - [仮称を識別子に入れない](reference_provisional_name_isolate_identifiers.md) — 識別子は役割で付ける。置換は数えてから
 - [インスタのハイライトカバー](reference_instagram_highlight_cover.md) — ★縁の丸を画像の幅いっぱいに。縁は消さない
