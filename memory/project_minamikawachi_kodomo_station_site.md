@@ -475,3 +475,4 @@ metadata:
 - ★2026-12-01 有璽氏（フードパントリーのリリース v4）：HP・Instagramの社名はそのままでよい／今後＝食の支援に積極的に取り組む内容／相談者の声を受領し掲載／相談件数・内訳は現時点で不確定＝載せない。残りは個数・取材の受け方・配信日
 - ★2026-12-01 フードパントリーのリリースを PR TIMES で★予約配信（release_id=8・2026-12-04 10:00・ボランティア主要メディア169件・メールのみ・本文に画像4枚・本文39行を原稿とハッシュで一致確認）。公開URL https://prtimes.jp/main/html/rd/p/000000008.000184772.html
 - ★同日 HP v68＝お知らせ「フードパントリーのプレスリリースを配信しました」を★from（公開時刻）付きで公開。時刻前は一覧・トップに出ない（news.html の live フィルタ・index.html の news[].filter）。★mini の Vercel 鍵が切れている（12/1 whoami: token not valid）＝時刻指定の再デプロイ経路が無いための形。★PR本文が news-0 にリンク済みなので新記事は news-1 に入れた（番号を動かさない）
+- ★2026-12-01 有璽氏「プレスリリースの下書きを一つに統合・配信日から選べて出力できるように」→ ★プレスリリース一覧 https://claude.ai/artifact/KffnPZXuu2qjAjt67msEQU （PR TIMESの6本を配信日順・状態/年/キーワード絞り込み・下書き4本を内包・入稿テキスト.txt/CSV保存は downloads capability・印刷）。元の下書き3ページ（UN8Z8A4u／YRLgMkPz／PC6rzXLS）は残置。★新しいリリースの下書きはこの一覧へ足す（組み立ては scratchpad の build.py＝ROWS と DRAFTS に1行ずつ）

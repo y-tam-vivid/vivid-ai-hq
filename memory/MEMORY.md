@@ -97,3 +97,4 @@
 - [こどもSの顔隠しはにこにこスタンプ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 ぼかし廃止→face_stamps.py smile・手で読んだ顔枠×0.83（restamp_all.py）
 - [こどもSの期限切れ告知は【受付終了】へ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 消さず終了のお知らせに書き換え・New外す（v67）
 - [HPの予約公開はfromで](project_minamikawachi_kodomo_station_site.md) — ★こどもS 記事に公開時刻fromを持たせ時刻前は非表示（miniのVercel鍵切れ12/1）。番号news-Nは外部リンク済みなら動かさない
+- [こどもSのプレスリリースは一覧に集約](project_minamikawachi_kodomo_station_site.md) — ★12/1 Artifact KffnPZXu＝PR TIMES全件を配信日順・下書き内包。新しい下書きはここへ足す
