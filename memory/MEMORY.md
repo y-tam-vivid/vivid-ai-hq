@@ -94,3 +94,4 @@
 - [Vercelの向け先はverifyで取る](reference_vivid_dns_sakura.md) — ★npx vercel domains verify の records が正。config APIは入る前だと汎用値しか出ない(11/17)
 - [さくらはログインで鯖が替わる](feedback_sakura_cp_switches_server.md) — 書く前に初期ドメインで確認（10/13 団体側へ誤追加）
 - [芽育ラボの応募](project_orangeworks_portfolio_site.md) — ★11/25 承認60件が未送信(送りが人の一言待ち)。有璽氏:数を増やす・全自動可
+- [こどもSの顔隠しはにこにこスタンプ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 ぼかし廃止→face_stamps.py smile・顔枠×1.04。過去分も差し替え
