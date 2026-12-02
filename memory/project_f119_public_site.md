@@ -24,5 +24,6 @@ metadata:
 **地雷（踏んだもの）**
 - ロゴSVG（fullcolor）は色をクラスで指定していて、単独のファイルとして使うと外部CSSが届かず真っ黒になった（commit 7e48efb）。色は要素に直接の塗りで持たせる。
 - フッターの文字サイズ 14→12px が効いていなかった（commit 8b6483e）。直した後は computed style で数字を見る。
+- ★push しただけでは本番に出ない（12/2 確認）。Vercel の今の本番を deploymentId に、withLatestCommit:true・target:production で出し直す（dpl_HYewxgPw… ＝ commit a7d842a）。
 
 **残りの作業と現在地は WORKING.md が正**（ここには書かない）。
