@@ -5,6 +5,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "public")
 CAL = "https://calendar.app.google/c5aJoxPMVB5brw9b8"
 PARTNERS = "https://119-partners.fuku-chi.com/"
 SITE = "https://119.fuku-chi.com/"  # 本番URL（2026-11-06〜）
+FUKUCHI = "https://fuku-chi.com/"  # 運営元ふくち。グループのサイト（2026-12-02 有璽氏：運営会社欄から相互リンク）
 IRYO = "/iryo"  # 2026-11-20 サイト内のLPへ（旧 iryo.vivid-global.com は /iryo へ転送）
 MAIL = "119.fuku-chi@vivid-global.com"  # 119番窓口（Workspace グループ・2026-11-21〜）
 # 対応しているサービス種別（2026-11-20 有璽氏「障がい福祉施設全般いける」。SEOのため主要3種を先頭に）
@@ -153,7 +154,7 @@ def foot():
     <div><h4>RELATED</h4><ul>
       <li>{f'<a href="{PARTNERS}" data-cta="footer-partners">解決パートナー</a>' if PARTNERS_OPEN else '解決パートナー<span class="soon">準備中</span>'}</li>
       <li><a href="{IRYO}">医療連携体制構築支援</a></li>
-      <li>運営：株式会社ビビッド（ふくち。グループ）</li>
+      <li>運営：株式会社ビビッド（<a href="{FUKUCHI}" target="_blank" rel="noopener">ふくち。グループ</a>）</li>
       <li>大阪市北区梅田1-1-3 大阪駅前第3ビル 29階</li>
     </ul></div>
   </div>
@@ -519,7 +520,7 @@ PAGES["about.html"] = ("わたしたち", "福祉施設の119番は、放課後�
 <section class="sec sand"><div class="wrap">
   {sh("COMPANY", "運営会社")}
   <div class="tbl"><table><tbody>
-    <tr><td style="width:180px">運営会社</td><td>株式会社ビビッド（ふくち。グループ）</td></tr>
+    <tr><td style="width:180px">運営会社</td><td>株式会社ビビッド（<a href="{FUKUCHI}" target="_blank" rel="noopener">ふくち。グループ</a>）</td></tr>
     <tr><td>代表者</td><td>代表取締役　田村 有璽</td></tr>
     <tr><td>所在地</td><td>大阪市北区梅田1-1-3 大阪駅前第3ビル 29階</td></tr>
     <tr><td>連絡先</td><td>{MAIL}</td></tr>
@@ -557,7 +558,7 @@ PAGES["contact.html"] = ("無料相談・お問い合わせ", "福祉施設の11
     {sh("BOOKING", "無料相談を予約する", "30分・オンライン。予約フォームが開きます。ご都合のよい日時をお選びください。")}
     <div>{cal_btn("無料相談を予約する（30分・オンライン）", "contact", "cta", " lg")}</div>
     <div class="tbl" style="margin-top:24px"><table style="min-width:0"><tbody>
-      <tr><td style="width:120px">運営</td><td>株式会社ビビッド（ふくち。グループ）</td></tr>
+      <tr><td style="width:120px">運営</td><td>株式会社ビビッド（<a href="{FUKUCHI}" target="_blank" rel="noopener">ふくち。グループ</a>）</td></tr>
       <tr><td>所在地</td><td>大阪市北区梅田1-1-3 大阪駅前第3ビル 29階</td></tr>
       <tr><td>メール</td><td>{MAIL}</td></tr>
     </tbody></table></div>
