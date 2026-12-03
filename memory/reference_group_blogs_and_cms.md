@@ -251,3 +251,6 @@ PR TIMES と かわちばなし の2つしかなく、**NPO自身のサイトに
 - ▶12/3 見本2枚を有璽氏へ（`~/fukuchi-news-20261202/見本_ウェビナーのサムネイル.jpg`・`見本_記事の幅くらべ.jpg`・★本番は未変更）。推奨＝サムネは案1（web_a.png 人物写真）／幅は A 中央760px（計算で1行約46字・B880=約53字・C1080=約65字）。返事待ち
 - 見本の作り方：headless の --dump-dom で本番ページを写し、script を除いて CSS を足して撮る（STUDIO を触らずに比べられる）
 - ★12/3 有璽氏決定：ウェビナーのサムネは案1（web_a.png）／記事の幅は A 中央760px／公式サイト・JFBI・ポートフォリオ・ILIFE・書籍の5本は本文1枚目（サムネと重なる画像）を外す
+- ✅12/3 公開済み：記事の幅＝中央760px（デザイン「ニュース詳細」の L 幅100%→760px・親 I 左寄せ→中央寄せ。タブレット/モバイルは元から100%の個別設定）。ウェビナーのサムネ＝web_a.png。13記事を 1280/800/500 幅で撮って崩れなし
+  5本の本文から外した画像（戻すなら figure の src に。前置きは https://storage.googleapis.com/studio-design-asset-files/projects/V5a78NVmWR/ ）：
+  公式サイト s-1400x800_v-fms_webp_e72a4686-07cc-4efb-8d8b-b17e1a60ecd9.png ／ JFBI s-1400x800_v-fms_webp_69980b60-2802-4b68-8e2d-91d4ca2d823d.png ／ ポートフォリオ s-1400x800_v-fms_webp_acc36b26-9241-49e1-a617-3aa5395c483d.png ／ ILIFE s-1400x800_v-fms_webp_62a86d1c-6f68-4307-be72-e8c7e9779700.png ／ 書籍 s-800x1175_v-fs_webp_a5fb662f-4bb3-4eaa-a896-1cb7f5c43c44.jpg
