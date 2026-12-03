@@ -255,3 +255,5 @@ PR TIMES と かわちばなし の2つしかなく、**NPO自身のサイトに
   5本の本文から外した画像（戻すなら figure の src に。前置きは https://storage.googleapis.com/studio-design-asset-files/projects/V5a78NVmWR/ ）：
   公式サイト s-1400x800_v-fms_webp_e72a4686-07cc-4efb-8d8b-b17e1a60ecd9.png ／ JFBI s-1400x800_v-fms_webp_69980b60-2802-4b68-8e2d-91d4ca2d823d.png ／ ポートフォリオ s-1400x800_v-fms_webp_acc36b26-9241-49e1-a617-3aa5395c483d.png ／ ILIFE s-1400x800_v-fms_webp_62a86d1c-6f68-4307-be72-e8c7e9779700.png ／ 書籍 s-800x1175_v-fs_webp_a5fb662f-4bb3-4eaa-a896-1cb7f5c43c44.jpg
 - ★12/3 有璽氏：760px はサイトの幅に対して狭く感じる→記事の幅は 800px に（L・Image・RichText の3つとも）
+- ✅12/3 記事の幅 800px で公開済み（L・Image・RichText とも 760→800px。本文は max-width:100% なので狭い幅でもはみ出さない）
+- ★見つけた不具合（未対応・▶有璽氏の返事待ち）：fuku-chi.com のヘッダーは画面幅 850〜1050px でメニューと「お問い合わせ」ボタンが右で切れる（850/900/950/1000/1050 で切れ・1100 は収まる・800 はハンバーガーで正常）。ヘッダーは今回触っていない。ニュース詳細でだけ実測・部品「Group」は他ページにもある
