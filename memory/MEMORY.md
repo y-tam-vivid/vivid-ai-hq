@@ -102,4 +102,4 @@
 - [ニュースは簡素にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。報告は当日の写真・告知はPR素材・サイト公開は複数ページの画面を本文に
 - [サムネイルと本文1枚目を同じ画像にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。記事は中央800px(760は狭い)
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
-- [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ★12/3有璽氏。GROUP表記は残す(消さない)・狭い幅は三本線へ・項目の間を広く。見本→公開
+- [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ★12/3有璽氏が公開承認。1240px以下は三本線・GROUP表記は全幅で残す
