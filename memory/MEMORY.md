@@ -100,4 +100,5 @@
 - [こどもSのプレスリリースは一覧に集約](project_minamikawachi_kodomo_station_site.md) — ★12/1 Artifact KffnPZXu＝PR TIMES全件を配信日順・下書き内包。新しい下書きはここへ足す
 - [ふくち。ニュースは見た目まで見せてから](reference_group_blogs_and_cms.md) — ★12/3有璽氏。日付は出来事に合わせ有璽氏が決める。画像の中の日付も直す
 - [ニュースは簡素にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。報告は当日の写真・告知はPR素材・サイト公開は複数ページの画面を本文に
+- [サムネイルと本文1枚目を同じ画像にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。記事の左寄りは見本で検証中
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
