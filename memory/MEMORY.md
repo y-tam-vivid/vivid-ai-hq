@@ -103,5 +103,5 @@
 - [ニュースは簡素にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。報告は当日の写真・告知はPR素材・サイト公開は複数ページの画面を本文に
 - [サムネイルと本文1枚目を同じ画像にしない](reference_group_blogs_and_cms.md) — ★12/3有璽氏。記事は中央800px(760は狭い)
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
-- [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ✅12/3公開・有璽氏OK。次＝見出しの印・反応しない所を実施中／年末年始は12/4。1240px以下は三本線・GROUP表記は全幅で残す
+- [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ✅12/3公開・有璽氏OK。見出しの印も12/3公開済み・反応しない所は保留(催促しない)／年末年始は12/4 12:00公開予約。1240px以下は三本線・GROUP表記は全幅で残す
 - [OW本体WPは横2560超で画像がつぶれる](project_orangeworks_portfolio_site.md) — ★長辺2560以下で上げ、公開後に縦横比を実測(12/3)
