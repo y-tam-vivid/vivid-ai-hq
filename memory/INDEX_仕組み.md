@@ -88,3 +88,4 @@
 - [Supabaseの認証URL](reference_supabase_auth_urls.md) — ★再設定メールは Site URL/Redirect URLs へ飛ぶ。独自ドメインを繋いだ日に同じ日に直す／TOTPは環境ごとに別登録
 - [PHP 脆弱性への版上げ（2026-10）](project_php_upgrade_202610.md) — 対象＝さくら vivid（4サイト）＋エックスサーバー（LSU）。★10/28 両サーバーとも 8.3.36（修正版）で稼働を実測＝作業不要
 - [行政ニュースの自動配信（構想）](project_gov_news_feed.md) — 11/12発案・厚労省RSS/jGrants/パブコメ★🏛️行政ニュース集約DB→Slack分野ごと1投稿。11/12 mini cron 9:05 稼働・レジスタ有効。NPO助成は別軸
+- [web計測の検問ログの「止めた selfcheck_fixture」は毎朝の生死点検](reference_web_gate_selfcheck_fixture.md) — ★止まるのが正常。件数に数えない・fixtureに触らない（12/3 前日実績で拾った）
