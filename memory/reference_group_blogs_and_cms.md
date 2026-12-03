@@ -254,3 +254,4 @@ PR TIMES と かわちばなし の2つしかなく、**NPO自身のサイトに
 - ✅12/3 公開済み：記事の幅＝中央760px（デザイン「ニュース詳細」の L 幅100%→760px・親 I 左寄せ→中央寄せ。タブレット/モバイルは元から100%の個別設定）。ウェビナーのサムネ＝web_a.png。13記事を 1280/800/500 幅で撮って崩れなし
   5本の本文から外した画像（戻すなら figure の src に。前置きは https://storage.googleapis.com/studio-design-asset-files/projects/V5a78NVmWR/ ）：
   公式サイト s-1400x800_v-fms_webp_e72a4686-07cc-4efb-8d8b-b17e1a60ecd9.png ／ JFBI s-1400x800_v-fms_webp_69980b60-2802-4b68-8e2d-91d4ca2d823d.png ／ ポートフォリオ s-1400x800_v-fms_webp_acc36b26-9241-49e1-a617-3aa5395c483d.png ／ ILIFE s-1400x800_v-fms_webp_62a86d1c-6f68-4307-be72-e8c7e9779700.png ／ 書籍 s-800x1175_v-fs_webp_a5fb662f-4bb3-4eaa-a896-1cb7f5c43c44.jpg
+- ★12/3 有璽氏：760px はサイトの幅に対して狭く感じる→記事の幅は 800px に（L・Image・RichText の3つとも）
