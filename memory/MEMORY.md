@@ -34,6 +34,7 @@
 - [答え済みの行はその場で閉じる](feedback_emit_next_actions_as_tasks.md) — ★答えを実行したら同じターンで03を[x]にする
 - [[x]は答えでない](feedback_emit_next_actions_as_tasks.md) — ★Notionで✅にする経路でも答えが来る。知らぬ間の[x]は1問で確かめる
 - [進捗は確認状況とセット](feedback_emit_next_actions_as_tasks.md) — ★有璽氏10/16。①進捗②有璽氏の未回答③止めている分 を分母つきで
+- [その日の仕事は項目ごとに記録](feedback_emit_next_actions_as_tasks.md) — ★12/3有璽氏。AI活用ログ＋個人タスク✅へ。名前は【中分類】小見出し｜行動
 - [規約を読んでから勧める](feedback_check_platform_policy_before_recommending.md) — ★勧める前に提供元の規約と制限を読む
 - [押す場所は位置と結果まで](feedback_verify_before_declining.md) — ★人へ渡す前に検査を通す（渡せば即実行され訂正が間に合わない）
 - [着手時に目安時刻を伝える](feedback_batch_the_checks.md) — 何をする＋完了目安／変われば言い直す／その時刻に自分で見る
