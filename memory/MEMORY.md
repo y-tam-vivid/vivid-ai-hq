@@ -55,6 +55,7 @@
 - [議事録botのボタンはSocketが受ける](reference_slack_tokens_and_socket_mode.md) — ★10/30 mini slack_socketがGASへ転送。GAS応答200は成功の証拠でない
 - [Slackは無料プラン＝アプリ10個まで](reference_slack_free_plan_app_limit.md) — ★新Appを勧めない。既存bot→既存App→メールの順(11/4)
 - [裏のタブは動きが止まる](project_orangeworks_portfolio_site.md) — ★操作タブはhiddenでrAF・IOが止まる。撮るたび1コマ進む(11/5)
+- [ロゴの切り出しは元と並べて部品を数える](feedback_logo_mark_extraction.md) — ★12/4 OWの房5枚を3枚で2回公開。「縁取り」は形に沿う白ふちのことも
 - [モックアップは生成で](feedback_who_makes_the_images.md) — ★10/28 PILの紙袋は不採用→生成の紙袋は「めっちゃいい」。ロゴは展開図（名刺・封筒・トート等）で見せる
 - [成果物はパスで返さない](feedback_cannot_copy_from_terminal.md) — ★画像はDriveへ置きFinderで開いて表示する
 - [Driveの実パスはグロブで](project_yuji_ig_yoroi_series.md) — ★GoogleDrive-<メール>を直書きするとフックが止める。GoogleDrive-*で書く(11/5)
