@@ -74,6 +74,7 @@
 - [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。案件・対応記録・ニーズ候補(潜在＝案件に載せない)・商材・顧客×商材(黄潜在/青提案/緑案件化)＋00_記入例。F3/G3はARRAYFORMULA
 - [営業は今まで通りの所へ入れる](project_anken_kanri_sheet.md) — ★12/7有璽氏。テレアポ表等へ入力→AIが巡回して案件管理シートへ反映。入力ルールの統合は後。書く場所を増やすと止まる(08は9月で停止)
 - [○×カードに補足を書ける](project_anken_kanri_sheet.md) — ★12/7有璽氏。違う時はSlackで正しい情報・URL等を書ける→受付「更新提案」へ1行→反映。巡回のカードに必ず付ける
+- [Slackに貼るだけで営業記録へ](project_anken_kanri_sheet.md) — ★12/7有璽氏。商談メモ・議事録URLを貼る→AIが顧客と商材を判断し候補→○×。議事録と顧客の紐付けもここで
 - [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
 - [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
 - [他言語文字の混入](reference_unicode_escape_kanji_swap.md) — カタカナ語の1字目が化ける。台帳へ書く直前に非ASCIIを数える
