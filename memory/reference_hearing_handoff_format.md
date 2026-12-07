@@ -13,7 +13,13 @@ metadata:
              https://drive.google.com/drive/folders/1S8eujABKxPyjizATh8p-2cQZx1JFAT6d
              ★有璽氏が最初に言った「営業管理／01_ヒアリング」は存在しなかった（作っていなかった）
              → ★フォルダ名で探して無いときは、作る前に実物のIDを聞く
-             置き方：`~/Library/CloudStorage/GoogleDrive-*/マイドライブ/…` へ cp（バイト一致）
+             ★12/7 有璽氏がフォルダを共有ドライブへ移した（IDは同じ）＝ローカルの実パスは
+             `GoogleDrive-*/共有ドライブ/11-000_事業開発部門/05_営業管理プロジェクト/01_ヒアリング/`
+             ★束ねる司令塔＝⑥「【営業】営業管理｜司令塔：現在地の正本づくり…（12/6〜）」
+               https://app.notion.com/p/42f7b1568b5781a8bc3cfa69fa586f11 ／現在地の正本＝Notion「【正本】営業管理 現在地」
+             ★同じ依頼文は複数セッションに配られる（12/7 15時台に7本）。★書く前にフォルダの中身を見て、
+               既にある本と重ねない（総括・差分に回す）
+             置き方（旧）：`~/Library/CloudStorage/GoogleDrive-*/マイドライブ/…` へ cp（バイト一致）
                      → ★Drive API で parentId が一致することまで確かめる（2経路）
              ★置けない場合はファイルとして渡す（有璽氏が自分で保存する）
              ローカルの控えは ~/vivid-ai-hq/scratchpad/handoff/ にも残す
