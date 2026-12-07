@@ -71,7 +71,7 @@
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [BとCの分け方](reference_b_or_c_customer_id.md) — ★12/7有璽氏。Bは事業の相手(個人事業・所属不明の個人も)／Cは個人向けサービスの客だけ。法人格で決めない
 - [事業所のサブ番号を振る](project_customer_id_subnumbers.md) — ★12/7有璽氏。施設単位の付き合いのときだけB-####-NN。テレアポは資料送付で発行＋先方担当者を入れて追客。置き場03_事業所。施設名は00のAEに必ず残す
-- [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。4タブ＋00_記入例(集計外)・P-0001〜・共通6段階。案件!F3/G3はARRAYFORMULA。★表は記入例を付けて渡す
+- [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。案件・対応記録・ニーズ候補(潜在＝案件に載せない)・商材・顧客×商材(黄潜在/青提案/緑案件化)＋00_記入例。F3/G3はARRAYFORMULA
 - [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
 - [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
 - [他言語文字の混入](reference_unicode_escape_kanji_swap.md) — カタカナ語の1字目が化ける。台帳へ書く直前に非ASCIIを数える
