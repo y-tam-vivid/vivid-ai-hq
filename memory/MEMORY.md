@@ -69,6 +69,14 @@
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
+- [BとCの分け方](reference_b_or_c_customer_id.md) — ★12/7有璽氏。Bは事業の相手(個人事業・所属不明の個人も)／Cは個人向けサービスの客だけ。法人格で決めない
+- [事業所のサブ番号を振る](project_customer_id_subnumbers.md) — ★12/7有璽氏。施設単位の付き合いのときだけB-####-NN。テレアポは資料送付で発行＋先方担当者を入れて追客。置き場03_事業所。施設名は00のAEに必ず残す
+- [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。案件・対応記録・ニーズ候補(潜在＝案件に載せない)・商材・顧客×商材(黄潜在/青提案/緑案件化)＋00_記入例。F3/G3はARRAYFORMULA
+- [営業は今まで通りの所へ入れる](project_anken_kanri_sheet.md) — ★12/7有璽氏。テレアポ表等へ入力→AIが巡回して案件管理シートへ反映。入力ルールの統合は後。書く場所を増やすと止まる(08は9月で停止)
+- [○×カードに補足を書ける](project_anken_kanri_sheet.md) — ★12/7有璽氏。違う時はSlackで正しい情報・URL等を書ける→受付「更新提案」へ1行→反映。巡回のカードに必ず付ける
+- [Slackに貼るだけで営業記録へ](project_anken_kanri_sheet.md) — ★12/7有璽氏。商談メモ・議事録URLを貼る→AIが顧客と商材を判断し候補→○×。議事録と顧客の紐付けもここで
+- [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
+- [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
 - [他言語文字の混入](reference_unicode_escape_kanji_swap.md) — カタカナ語の1字目が化ける。台帳へ書く直前に非ASCIIを数える
 - [鍵の扱い](reference_plaintext_credentials_handling.md) — 人が入れる／AIは読めない。★Drive直下のclient_secretは有璽氏判断で現状維持(10/14)
 - [器のコピーはフォームも増やす](reference_sheet_backup_breeds_form_copies.md) — ★フォーム付きの器は複製しない。退避はsnapshot()
