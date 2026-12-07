@@ -89,3 +89,7 @@ metadata:
   → [[reference_recover_exponential_corp_number]]（計算で復元してはいけない）
 - 法人番号が違えば別法人。統合してはいけない
   → [[project_sales_workbook_read_first]]
+
+## ★2026-12-07 読み先の固定名で登録が落ちた
+- `~/.vivid-relay/corp_lookup.py` の ZENKEN が `00_zenkoku_all_20260731.csv` 固定だった。月次の差し替えで本体が消え（.asc だけ残る）、`intake_register.py --run` が FileNotFoundError で落ちた（新規Bがある日は毎朝落ちる型）
+- `00_zenkoku_all_*.csv` の最新を拾う形に直した（控え corp_lookup.py.bak_20261207）。★器の行追加だけは落ちる前に済むので、落ちた後は空行が増えているだけ
