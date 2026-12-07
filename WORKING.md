@@ -62,6 +62,10 @@
 - 読むだけ。結果 `~/.vivid-relay/kawachi_guard_result.md`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/kb_watch.py`
 
+### 【ビビ / mini 2026-12-08】営業の巡回（テレアポ表・受付・議事録→案件管理シートの候補→Slackで○×）
+- 新規 `~/.vivid-relay/anken_patrol.py`（ピタゴラス）。書く：案件管理シート 1SYlhctF…（案件・対応記録・ニーズ候補）、受付「更新提案」への追記。読むだけ：テレアポ表・議事録DB。★ask_hub.py・slack_socket.py・meeting_sort.py・intake_*.py は import のみで書き換えない
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{anken_patrol.py,anken_patrol/}`・案件管理シート
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
