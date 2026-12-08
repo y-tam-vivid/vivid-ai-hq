@@ -72,6 +72,8 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 - ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
+- ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
+  **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
 ## MacBook セッション
 

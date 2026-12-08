@@ -1,0 +1,21 @@
+---
+name: project_slack_answer_log
+description: Slackのカード・スレッドで有璽氏が答えた内容をNotion「🔔 Slack回答ログ（営業管理）」DBへ1件1行で残す（claude.ai側が二度聞きしないため）
+metadata:
+  type: project
+---
+
+2026-12-08 夜 有璽氏「このままだとSlackで答える意味がない」＝claude.ai側（司令塔）はSlackの答えを読めず、同じことを二度聞いていた。
+
+- 置き場：Notion「🔔 Slack回答ログ（営業管理）」data source collection://4307b156-8b57-8148-8ec2-000ba9d00cb2（司令塔が作成）。列：件名/受付番号/回答日時/回答者/種類/回答/社内顧客ID/話題/公開範囲/Slackリンク/反映先/反映済み
+- 作り：mini `~/.vivid-relay/slack_answer_log.py`（ピタゴラス）＝ask_hub台帳・巡回・meeting_sort・Bot DM(D0AT4NQ6X7D)のスレッド返信を後から拾って追記。★ask_hub.py/slack_socket.py は別担当の持ち物なので書き換えず、ボタンの答えはこのスクリプトがカードのスレッドへ「○○を選びました」と書き戻す
+- 聞く前に `answered(ask_id)` / `--lookup` で答え済みか確かめる（二度聞き防止）
+- **Why:** Slackで答えても他の面に届かなければ、答えた意味が無くなる
+- **How to apply:** 有璽氏に新しく聞く前に、このDBで同じ受付番号・同じ件名を検索する
+
+関連 [[project_ask_hub_push_decisions]] [[project_anken_kanri_sheet]]
+
+## 現在地（12/8 22:3x）
+- 福本さんの2件（#s58e160・#sab3281）の答え4行をDBへ記録・読み直し済み。s番号＝vivi_desk.py が Bot DM の ts を sha1 して振る受付番号（ask_hub台帳には無い）。
+- 「公開」の選択・統合先ID列の承認は★どこにも無い（つるの問いで止まっている）。推測で埋めていない。
+- ドーベルマン条件付き可（失敗が黙る・3日窓で古いカードのスレッド返信を取りこぼす・writebackの重複）→直し中。ステラ検査中。launchd 未load・全体apply未。
