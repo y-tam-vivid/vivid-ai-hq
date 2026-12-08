@@ -65,7 +65,7 @@
 ### 【ビビ / mini 2026-12-08】営業の巡回（テレアポ表・受付・議事録→案件管理シートの候補→Slackで○×）
 - 新規 `~/.vivid-relay/anken_patrol.py`（ピタゴラス）。書く：案件管理シート 1SYlhctF…（案件・対応記録・ニーズ候補）、受付「更新提案」への追記。読むだけ：テレアポ表・議事録DB。★ask_hub.py・slack_socket.py・meeting_sort.py・intake_*.py は import のみで書き換えない
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{anken_patrol.py,anken_patrol/}`・案件管理シート
-- 12/8 追加：名字だけの相手の重複照合を `intake_match.py` に足す（ピタゴラス・控えを取ってから・cronの行は変えない）。**★同じ対象に手をつけないでください**: `~/.vivid-relay/intake_match.py`
+- 12/8 名字だけの相手の重複照合を `intake_match.py` に反映済み（検査済み）。▶12/9 7:20 の初回を見たらこの行を消す
 
 ## MacBook セッション
 
