@@ -59,3 +59,10 @@ metadata:
 - ★12/8 13:30 有璽氏 見本OK「その方が分かりやすい。承認する人を増やしても伝わる」→ カードは★将来の確認担当（有璽氏以外）が読んでも分かる言い方を基準にする
 - ★12/8 13:35 カード文言を見本どおりに切替（ピタゴラス・控え anken_patrol.py.bak_20261208_card）。複数行labelは*
 *で包み直し＝Slackで崩れたら｜区切りへ
+
+## 12/8 夜 自動で回る形へ（mini・ビビ／ピタゴラス作・ステラ2周合格・ドーベルマン・つる）
+- 巡回：launchd com.vivid.anken-patrol → ~/.vivid-relay/anken_patrol/tick.sh（10分ごと --apply／8:05 --run 5問／10〜20偶数時 --run --only-if-backlog＝溜まりが0なら毎朝だけ）。停止は anken_patrol/STOP_TICK、カードだけ止めるのは PAUSE_RUN。仮ループ backlog_loop.sh は停止済み。
+- 議事録⇄社内顧客ID：~/.vivid-relay/minutes_customer_id_link.py（daily_jobs 07:55）。12/8 初回 130件・照合NG 0、社外商談の社内顧客ID率 0.7%→34.5%（分母290）。保留＝相手IDが空51・社内/私用・自社グループ（SWELL・こどもS）・全面除外2（BRIGHT中村真・GMO今別府）。機微の疑い／個人どまりは顧客側の個人議事録relationに付けない。戻しは --undo before_*.json。
+- ○で議事録の紐付けが決まると anken_patrol --apply が同じ2列も書く（失敗は minutes_link_retry で再試行）。
+- 週次の更新漏れ：~/.vivid-relay/sales_weekly_gaps.py（daily_jobs 月8:30）→有璽氏DM。12/8 初回送信済み。
+- 12/8 有璽氏決定：こどもS＝自社グループ側（顧客と結ばない）・MIKKE＝顧客。

@@ -67,9 +67,9 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{anken_patrol.py,anken_patrol/}`・案件管理シート
 - 12/8 名字だけの相手の重複照合を `intake_match.py` に反映済み（検査済み）。▶12/9 7:20 の初回を見たらこの行を消す
 
-### 【ビビ / mini 2026-12-08 夜】営業巡回の正規化（仮ループ→cron）・議事録⇄社内顧客IDの書き戻し・週次の更新漏れ一覧
-- 書く：`~/.vivid-relay/{anken_patrol.py,minutes_customer_id_link.py,sales_weekly_gaps.py}`・mini crontab・🔒個人議事録DB「社内顧客ID」・🏢顧客DB「個人議事録」（どちらも空の新列だけ）
-- **★同じ対象に手をつけないでください**: 上の2列・`~/.vivid-relay/minutes_customer_id_link/`
+### 【ビビ / mini 2026-12-08 夜】営業巡回の自動化・議事録⇄社内顧客ID ── ✅載せ替え済み／▶明朝の初回を見る・Geminiメモ取込はclasp再認証（有璽氏）待ち
+- ▶12/9 07:55 書き戻し・08:05 巡回カードの心拍着弾を見たらレジスタの「有効」をON
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 
 ## MacBook セッション
 

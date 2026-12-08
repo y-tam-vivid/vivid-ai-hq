@@ -150,3 +150,8 @@ bin/vivid-sync.sh（cron */15）が毎回呼ぶ ＝ **cron から起動された
 関連 [[project_automation_register]] [[reference_mac_mini_execution_env]]
 [[reference_launchd_loses_file_access]] [[feedback_verify_before_declining]]
 [[reference_stale_premise_daily]] [[project_ops_dashboard]]
+
+## 2026-12-08 mini（営業巡回の載せ替え）
+- このセッションでも `crontab <file>` が無応答（30秒で打ち切り rc=142・書き込み0）。★書けるかは触る前に1行試す、は今回も有効。
+- 代わりに通った道：①10分おき＝launchd（~/Library/LaunchAgents/com.vivid.anken-patrol.plist を `launchctl bootstrap gui/$(id -u)` で読み込み・rc=0）②1日1回＝bin/daily_jobs.conf（月曜だけは `if [ "$(date +%u)" = 1 ]; then …; fi`。★`&& … || true` は失敗を握りつぶすので使わない＝ドーベルマン）。
+- ★先に仮ループを止めてから crontab を試すと空白ができる。★書けることを確かめてから止める。
