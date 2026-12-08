@@ -69,6 +69,7 @@
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
+- [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
 - [BとCの分け方](reference_b_or_c_customer_id.md) — ★12/7有璽氏。Bは事業の相手(個人事業・所属不明の個人も)／Cは個人向けサービスの客だけ。法人格で決めない
 - [事業所のサブ番号を振る](project_customer_id_subnumbers.md) — ★12/7有璽氏。施設単位の付き合いのときだけB-####-NN。テレアポは資料送付で発行＋先方担当者を入れて追客。置き場03_事業所。施設名は00のAEに必ず残す
 - [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。案件・対応記録・ニーズ候補(潜在＝案件に載せない)・商材・顧客×商材(黄潜在/青提案/緑案件化)＋00_記入例。F3/G3はARRAYFORMULA
