@@ -47,3 +47,6 @@ metadata:
   2経路で確認（GAS 実行ログ＋Drive の名前と親フォルダ）。★新しい議事録での自動移動はまだ未確認（次の入着で見る）。
   関数：moveAndRename_／backlogPreview（数えるだけ）／backlogPilot（3件）／backlogMoveAll（4.5分で区切り・再実行で続き）。
   ③の引き継ぎ：scratchpad/handoff/2026-10-30_議事録GASの変更と名鑑側で引き取ること.md
+
+## ★地雷（12/8 ステラ2周目で発見）getPendingSheet は getActiveSheet
+- 議事録GASの getPendingSheet() は承認管理スプレッドシートの ss.getActiveSheet() を返す。★同じブックに insertSheet すると新シートがアクティブになり、処理済み判定・markAsProcessed・backlog が別シートを向く恐れ。★承認管理のブックにシートを足さない（記録は別ブックへ）。

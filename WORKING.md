@@ -70,7 +70,7 @@
 ### 【ビビ / mini 2026-12-08 夜】営業巡回の自動化・議事録⇄社内顧客ID ── ✅載せ替え済み／▶明朝の初回を見る・Geminiメモ取込は改修中（clasp再認証済み）
 - ▶12/9 07:55 書き戻し・08:05 巡回カードの心拍着弾を見たらレジスタの「有効」をON
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
-- ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。検査を通すまで push しない
+- ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
 
 ## MacBook セッション
