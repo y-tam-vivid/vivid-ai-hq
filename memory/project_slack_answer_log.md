@@ -22,4 +22,4 @@ metadata:
 - ★地雷（12/8 実測）：Slack conversations.history の oldest に str(float) を渡すと小数7桁になることがあり、Slack は ok:true のまま0件を返す（約3割）。'%.6f' で渡す。14日分0件は異常として心拍を失敗に。
 - ステラ・ドーベルマンの条件を反映済み（12/8 22:5x）。書き戻しは「スレッドごとにまとめ1行・答えごとに記録」。sab3281で2連続テスト＝再投稿なし。
 - ★12/8 22:30 有璽氏：福本さんの件（#s58e160/#sab3281）の「公開」は入力ミスで意味は無い。探さない・回答ログの公開範囲は空のまま。つるの15:55の問い（統合先ID列）は別件で未回答のまま。
-- ✅12/8 22:36 本番稼働：launchd com.vivid.slack-answer-log（10分毎）・レジスタ「Slack回答ログ」有効ON。DBは23行（12/1〜の19件＋福本さん4件）。止め方 touch ~/.vivid-relay/slack_answer_log/STOP＋レジスタ有効OFF。★「共有=する」を公開範囲「公開」に写していた9行（機微あり5）→空へ戻す直しを依頼（22:4x）。
+- ✅12/8 22:36 本番稼働：launchd com.vivid.slack-answer-log（10分毎）・レジスタ「Slack回答ログ」有効ON。DBは23行（12/1〜の19件＋福本さん4件）。止め方 touch ~/.vivid-relay/slack_answer_log/STOP＋レジスタ有効OFF。★「共有=する」を公開範囲「公開」に写していた9行（機微あり5）→✅空へ戻した（控え out/publicscope_before_20261208-223652.json）。公開範囲はカードの scope 選択があるときだけ入れる。
