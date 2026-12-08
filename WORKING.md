@@ -67,9 +67,11 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{anken_patrol.py,anken_patrol/}`・案件管理シート
 - 12/8 名字だけの相手の重複照合を `intake_match.py` に反映済み（検査済み）。▶12/9 7:20 の初回を見たらこの行を消す
 
-### 【ビビ / mini 2026-12-08 夜】営業巡回の自動化・議事録⇄社内顧客ID ── ✅載せ替え済み／▶明朝の初回を見る・Geminiメモ取込はclasp再認証（有璽氏）待ち
+### 【ビビ / mini 2026-12-08 夜】営業巡回の自動化・議事録⇄社内顧客ID ── ✅載せ替え済み／▶明朝の初回を見る・Geminiメモ取込は改修中（clasp再認証済み）
 - ▶12/9 07:55 書き戻し・08:05 巡回カードの心拍着弾を見たらレジスタの「有効」をON
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
+- ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。検査を通すまで push しない
+  **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
 
 ## MacBook セッション
 
