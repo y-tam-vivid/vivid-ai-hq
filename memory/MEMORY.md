@@ -84,6 +84,7 @@
 - [ドライブの置き場](reference_drive_placement_rules.md) — ★2段。一旦マイドライブの部門軸→共有と決めたものだけ共有ドライブ
 - [補助金はどの部門か](reference_drive_placement_rules.md) — ★中身を直す人で4区分。迷ったら顧客が申請者の側
 - [名前と日付の付け方](reference_drive_placement_rules.md) — ★日付は実際の作成日（整理日でない）／★中身を見てから名前を付ける(10/14)
+- [共有ドライブへフォルダはmvで移せない](reference_drive_placement_rules.md) — ★12/8 Drive for desktopはmv成功後に元へ戻す(UNIMPLEMENTED)。ファイルは可。移した後は両側をlsで見る
 - [2つの版の正は日付と中身で](reference_drive_placement_rules.md) — ★「共有で作業中」は新しさの根拠でない。更新日時で比べる
 - [機微の線は不利益の有無](feedback_confidential_two_layer_rule.md) — ★個人情報かでなく、外へ出て誰が困るかで決める
 - [検知≠隔離](feedback_confidential_two_layer_rule.md) — ★機微は置き場を実物で数える。10/15 理由文に出すだけで3件素通りしていた
