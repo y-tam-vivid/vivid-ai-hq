@@ -67,6 +67,10 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{anken_patrol.py,anken_patrol/}`・案件管理シート
 - 12/8 名字だけの相手の重複照合を `intake_match.py` に反映済み（検査済み）。▶12/9 7:20 の初回を見たらこの行を消す
 
+### 【ビビ / mini 2026-12-08 夜】営業巡回の正規化（仮ループ→cron）・議事録⇄社内顧客IDの書き戻し・週次の更新漏れ一覧
+- 書く：`~/.vivid-relay/{anken_patrol.py,minutes_customer_id_link.py,sales_weekly_gaps.py}`・mini crontab・🔒個人議事録DB「社内顧客ID」・🏢顧客DB「個人議事録」（どちらも空の新列だけ）
+- **★同じ対象に手をつけないでください**: 上の2列・`~/.vivid-relay/minutes_customer_id_link/`
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件

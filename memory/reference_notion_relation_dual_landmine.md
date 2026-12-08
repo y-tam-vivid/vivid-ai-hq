@@ -20,3 +20,8 @@ Notion の Relation 列を **one-way → DUAL（双方向）に変換すると�
 
 落とし穴の正本は案Bの引き継ぎページ §7/§10。詳細な経緯は⑥ディスカッションログ「Notionデザインガイドライン（UI・情報設計）の策定」2026-07-21セッション。
 [[project_notion_operating_rules]] [[reference_org_master_4db]]
+
+## ★relation は API で25件までしか返らない（2026-12-08 ステラ検査で発見）
+- ページ取得・DB照会の relation は最大25件。超えると `has_more:true`。★has_more を見ずに「読んで足して PATCH」すると、26件目以降の既存 relation が黙って消える。
+- 対策：has_more が true なら書かずに保留（または `GET /pages/{id}/properties/{prop_id}` でページング）。照合も切れた値同士だと減ったことに気づけない。
+- 実例：minutes_customer_id_link.py の初版（顧客DB「個人議事録」へ1顧客21件を一度に足す計画だった）。

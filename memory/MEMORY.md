@@ -67,6 +67,7 @@
 - [社外へ出す資料](feedback_confidential_two_layer_rule.md) — 機微は正規表現で0件に／★やりたいこと→理由→現在地で書く
 - [読めないPDFがある](reference_md_to_pdf_docx.md) — 他社作のPDFは★3回で止め、画像か元ファイルをもらう
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
+- [Geminiメモは議事録GASに入っていない](reference_gemini_notes_not_ingested.md) — ★12/8実測 8月以降「Google Meet」フォルダへ保存先が変わり264件が未取込。寄せ方は有璽氏の判断待ち
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
@@ -79,6 +80,7 @@
 - [Slackに貼るだけで営業記録へ](project_anken_kanri_sheet.md) — ★12/7有璽氏。商談メモ・議事録URLを貼る→AIが顧客と商材を判断し候補→○×。議事録と顧客の紐付けもここで
 - [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
 - [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
+- [Notionのrelationは25件で切れる](reference_notion_relation_dual_landmine.md) — ★12/8 has_moreを見ずに読んで足してPATCHすると既存が黙って消える。超えたら書かずに保留
 - [他言語文字の混入](reference_unicode_escape_kanji_swap.md) — カタカナ語の1字目が化ける。台帳へ書く直前に非ASCIIを数える
 - [鍵の扱い](reference_plaintext_credentials_handling.md) — 人が入れる／AIは読めない。★Drive直下のclient_secretは有璽氏判断で現状維持(10/14)
 - [器のコピーはフォームも増やす](reference_sheet_backup_breeds_form_copies.md) — ★フォーム付きの器は複製しない。退避はsnapshot()
