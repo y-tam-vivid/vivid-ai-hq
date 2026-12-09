@@ -27,7 +27,7 @@
 - [記録の「待ち」は腐る](reference_stale_premise_daily.md) — ★着手前に実測。10/14 cronの「切替待ち」が3か月そのままだった
 - [相手の資料は全部読む](feedback_source_material_is_not_the_pr_plan.md) — grep等の部分読みは読んだことにならない（10/8 約束を2つ破った）
 - [案を出す前に探す](feedback_check_the_archive_first.md) — 規約も仕組みも先例あり。★⑥ログ・別ブランチ・試作を先に読む(11/6)
-- [チャット名の型](reference_hearing_handoff_format.md) — ★12/9有璽氏「大項目がない」。【中分類】小見出し｜何をするチャットか。Drive正本v2§3に型が無い＝足すのは承認待ち
+- [チャット名の型](reference_hearing_handoff_format.md) — ★12/9有璽氏。【中分類】小見出し｜何をするか。広報の正本に型が無い
 - [フェーズを確かめる](feedback_ask_which_phase.md) — 着手前に「どの段階の話か」を1問。できない理由がどの段階の条件かも
 - [読む人に合わせて書く](feedback_write_for_the_reader.md) — 相手の文を返さない。運用の変化と崩れた前提だけ返す
 - [音声入力の人名・団体名・日付](feedback_voice_input_name_kanji.md) — 人名も団体名も登録済みの表記を正に。当てた字と日付を返事で示す
