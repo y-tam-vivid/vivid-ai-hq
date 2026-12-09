@@ -167,3 +167,4 @@ metadata:
 - ★12/9 訂正：「電話の記録の流れ（図）」は有璽氏「不要・全体の図で十分」でProject側が外した。★Notion「営業の動き方（1枚）」の更新担当はProject側（claude.ai・図artifact UP5L9eWvC4E33EZGpZAqGj と一緒に直す）。miniからは直接書かず、反映したい決定は内容をProject側へ返す。
 - ★12/9 11:56 有璽氏（直接）：電話の記録だけの図も参考として Notion「営業の動き方（1枚）」に残す→トグル「電話の件数の数え方」の中に画像＋図の元リンクで入れた。★恒久ルール：このページ・全体図（artifact UP5L9eWvC4E33EZGpZAqGj）・電話の図（artifact 8x9zGc5WwcKShb3uigvWdt／元 scratchpad/call_record_flow/）は、営業のルールが変わったら必ず一緒に直す。更新の主担当はProject側、こちらで決定が出たらProject側へ内容を渡すか、有璽氏の指示があれば直接直す。
 - ★12/9 11:57 Project側と同時に図を入れて2枚重なった→Project側が自分の「参考：電話の記録の流れ（図）」トグル（場面ごとの表の直下）を残し、こちらの分を外した。★このページはProject側だけが書く。miniからは書かない（有璽氏の直接指示があっても、まずProject側へ回す）。図の元 artifact 8x9zGc5WwcKShb3uigvWdt はこちら持ち＝直したらProject側へ知らせる。
+- ★12/9 12:09 巡回をv3（統合先ID置換＋同じ候補は2回まで・30日外す）へ置換。控え _backups/{anken_patrol,sales_weekly_gaps}.py.bak_20261209_1209_v3（戻すならcp→mv）。12:06の本番は#99b905（5問・繰り越し17）。▶dry-runで福本C-0002が未回答#99b905と重複して出た疑い→14:05の本番前に原因確認。
