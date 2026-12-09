@@ -82,6 +82,7 @@
 - [巡回カードは作業をそのまま言う・短く](project_anken_kanri_sheet.md) — ★12/8有璽氏「対応記録を足す」では分からない→「○日の議事録『題』を○○の商談記録に紐付けてよいか」＋題・要約・リンク。1問2〜3行。★確認担当が増えても分かる言い方が基準(有璽氏OK)
 - [○×カードに補足を書ける](project_anken_kanri_sheet.md) — ★12/7有璽氏。違う時はSlackで正しい情報・URL等を書ける→受付「更新提案」へ1行→反映。巡回のカードに必ず付ける
 - [Slackに貼るだけで営業記録へ](project_anken_kanri_sheet.md) — ★12/7有璽氏。商談メモ・議事録URLを貼る→AIが顧客と商材を判断し候補→○×。議事録と顧客の紐付けもここで
+- [受付の「○ 同じ人」は台帳に行を足す](project_anken_kanri_sheet.md) — 🔴12/9 同じ商談の重複行を寄せたら40・08にB-0515が3行ずつ。重複の受付行は「○同じ人」にせず保留＋メモで止める
 - [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
 - [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
 - [Notionのrelationは25件で切れる](reference_notion_relation_dual_landmine.md) — ★12/8 has_moreを見ずに読んで足してPATCHすると既存が黙って消える。超えたら書かずに保留
