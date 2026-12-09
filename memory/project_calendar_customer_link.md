@@ -17,3 +17,4 @@ metadata:
 - 設計案：案件管理シートに「予定⇄顧客」タブ（予定IDキー）・launchd 7:30/12:30・高は自動確定・迷うはカード・台帳に無いは受付・議事録は日時±1日＋題名で引いて minutes_customer_id_link と同じ2列。検査役はまだ。
 - ⛔12/9 案A不可（miniのclaude -pにコネクタが載らない）→ 本番は案B＝calendar.readonly を既存OAuthクライアントに足して再同意（有璽氏の手1回・トークン google_token_cal.json 想定）。▶有璽氏の可否待ち。
 - ★12/9 09:40 有璽氏（判断カード「進める」）：mini の Google 許可に calendar.readonly（閲覧のみ・作成/変更/削除なし）を足す準備を進める。▶ピタゴラスが許可画面を用意→押す場所を有璽氏へ→読めるか確認→検査役→本番7:30/12:30。
+- ✅12/9 09:5x 許可の受け口を用意（oauth_cal.py・calendar.readonly のみ・保存先 google_token_cal.json・受け口 mini localhost:8765 は約12:55で自動終了・URL控え oauth_cal_url.txt）。★デスクトップ型クライアント＝戻り先 localhost 固定でスマホからは押せない（端末コード方式は calendar 不可）。押せるのは mini の前か MacBook（ssh -L 8765:localhost:8765 mini）。★Calendar API がGCP 472246617753で有効か未確認（403なら Cloud Console で有効化＝有璽氏）。▶有璽氏がmini/MacBookの前に居る時刻待ち。
