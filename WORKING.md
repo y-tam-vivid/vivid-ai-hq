@@ -84,7 +84,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_idfill_from_intake.py,notion_idfill_from_intake/}`・daily_jobs.conf の当該1行
 
 ### 【ピタゴラス / mini 2026-12-09】仕分けカードに「既存の方（候補から選ぶ）」── ✅12/9 16:01 本番へ置換済み（ステラ条件付き合格→直し済）。▶次に新しい議事録のカードが出た回で e 選択肢を実物確認
-- ▶12/9 エオン合同会社＝B-0517 発番済み。明朝08:00(notion_customer_upsert)で顧客ページができたら `meeting_sort/new_20261209/link_eon_minutes.py`（つる検査→--apply）で議事録8件(6/29社内を除く)＋12/9を結ぶ／回答ログ #d5e722 更新
+- ▶12/11 07:30以降 パワー・カーゴ（受付96）の発番とNotion 3a07b156…へのID入りを実物で確認
 - 戻し方：`cp -p ~/.vivid-relay/_backups/meeting_sort.py.bak_20261209 ~/.vivid-relay/meeting_sort.py`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/meeting_sort/new_20261209/`
 
