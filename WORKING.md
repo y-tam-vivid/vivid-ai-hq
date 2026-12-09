@@ -83,6 +83,14 @@
 - 書く：顧客DBの「社内顧客ID」空欄のみ（控え→--undo）。読む：受付シート・台帳。★notion_customer_upsert.py は触らない
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_idfill_from_intake.py,notion_idfill_from_intake/}`・daily_jobs.conf の当該1行
 
+### 【ピタゴラス / mini 2026-12-09】仕分けカードに「既存の方（候補から選ぶ）」── ✅12/9 16:01 本番へ置換済み（ステラ条件付き合格→直し済）。▶次に新しい議事録のカードが出た回で e 選択肢を実物確認
+- ▶12/9 エオン合同会社＝B-0517 発番済み。明朝08:00(notion_customer_upsert)で顧客ページができたら `meeting_sort/new_20261209/link_eon_minutes.py`（つる検査→--apply）で議事録8件(6/29社内を除く)＋12/9を結ぶ／回答ログ #d5e722 更新
+- 戻し方：`cp -p ~/.vivid-relay/_backups/meeting_sort.py.bak_20261209 ~/.vivid-relay/meeting_sort.py`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/meeting_sort/new_20261209/`
+
+### 【ピタゴラス / mini 2026-12-09】予定⇄顧客 本番 `calendar_link.py` ── ✅launchd 7:30/12:30 稼働・12/9 16:3x 題頭一致＋名字だけは候補にしない＋エオン行(B-0517)先書き。▶12/10 7:30 の初回を実物で見る（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261209_keys ~/.vivid-relay/calendar_link.py`）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
