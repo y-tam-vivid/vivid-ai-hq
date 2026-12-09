@@ -90,7 +90,8 @@
 
 ### 【ピタゴラス / mini 2026-12-09】予定⇄顧客 本番 `calendar_link.py` ── ✅launchd 7:30/12:30 稼働・12/9 16:3x 題頭一致＋名字だけは候補にしない＋エオン行(B-0517)先書き。▶12/10 7:30 の初回を実物で見る（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261209_keys ~/.vivid-relay/calendar_link.py`）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
-- ▶12/9 22:5x 改修中（別名 `calendar_link_v2.py`・`calendar_link_backfill.py`・dry-run先行）：ID空の相手を新規発番候補へ／6/1〜の過去分試算。控え `calendar_link/calendar_link.py.bak_20261209_pre`。本番置換は12/10 12:30前・つる→ステラ→ドーベルマン後
+- ✅12/10 07:44 v2 を calendar_link.py へ置換済み（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261209_pre ~/.vivid-relay/calendar_link.py`）。▶12:30の回を実物で確認→終わったらこの行を消す。過去分 `calendar_link_backfill.py`（v2 を import）の --apply はつるの再確認後・launchdの回と重ならない時刻
+- ★12/10 運用：`calendar_link_v2.py` は本番 `calendar_link.py` の写し。本番を直すときは必ず v2 と一緒に直す（backfill が v2 を import）。loop_rows ガードは v2 反映済み・本番へは12:40以降に cp（12:20〜12:40は触らない）
 
 ### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_ingest.py`（新規・読むだけ・cron/launchd無し）── ステラ再検査待ち／▶受け取り口の置き場は有璽氏の確認待ち
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
