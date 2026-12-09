@@ -49,6 +49,7 @@
 - [人の答えは書き込み先で確かめる](feedback_answer_must_reach_the_write.md) — ★11/6 共有=するが全社へ届かず捨てられた。送信成功は証拠でない
 - [Slackのoldestは%.6fで渡す](project_slack_answer_log.md) — ★12/8実測 str(float)で7桁になるとok:trueのまま0件(3割)。0件を「無い」と読まない
 - [Slackの答えは回答ログDBへ](project_slack_answer_log.md) — ★12/8有璽氏「答える意味がない」。claude.aiはSlackの答えを読めない→Notion回答ログDBへ1件1行。聞く前に受付番号で検索
+- [根拠で決まる問いはAIで決めSlackを閉じる](feedback_decide_with_evidence_close_slack.md) — ★12/9有璽氏。二重に聞かない。根拠2経路でAI決定→カード取り下げ＋回答ログ。有璽氏しか分からない問いだけ窓口へ一覧で
 - [問いを出したら待ち役を走らせる](project_ask_hub_push_decisions.md) — ★ask後は同じターンで待ち役を走らせる
 - [Slackの窓口はビビ・ビビは動かない](project_slack_command_center.md) — ★受けるのはビビ。受領と担当と目安を返して流す。作業は担当
 - [Slackは1件1スレッド](project_slack_command_center.md) — ★有璽氏がスレッドへ返した発言も拾う。返事も同じスレッドへ
