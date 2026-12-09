@@ -1274,7 +1274,10 @@ LIC     2017-01-29「inLIC」（番号なし）／第28回 2018-01-28／第30回
 第2回 実績と運用  ✅2026-12-09 保存 docs.google.com/document/d/1COB8UF_w9XPj7yoTwsV-_uS_h9lsFdHsOIQXlPIw8n8
 第3回 本人の言葉と相手  ✅2026-12-09 保存 docs.google.com/document/d/14BjPc4WU1xWiPgerJPSCKmdT2H10jX7_-KZjCz0wPjw
         ★第3回は団体名・自治体名・施設名・個人名まで伏せた（引用の中も［市名］等の印に置換）
-第4回 素材とネタ  ▶有璽氏が依頼文を貼ったら書く
+第4回 素材とネタ  ✅2026-12-09 保存 docs.google.com/document/d/109wW9oAf3Oks17gtTAm4-IdB3DD6WTifzxqMp1V7M7M
+✅2026-12-09 全4回 完了。★4本ともファイル名を「こどもまつり広報」に統一（第1回は作成後に改名）
+✅有璽氏がセッション名を★この名前に変更済み＝名前は確定（提案どおり）
+★第4回の note 記事案8本は★このチャット発の新しい資産（広報が選ぶ）。効く順は 6→1→2 と添えた
 置き場  共有ドライブ 04_広報・Web_情報発信 ＞ 00_他チャットからの引き継ぎ
         folder id 1_SpVPrH-ZujsEYUjxQQOzW6tLdjz1NGJ
 ```
