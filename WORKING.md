@@ -91,6 +91,10 @@
 ### 【ピタゴラス / mini 2026-12-09】予定⇄顧客 本番 `calendar_link.py` ── ✅launchd 7:30/12:30 稼働・12/9 16:3x 題頭一致＋名字だけは候補にしない＋エオン行(B-0517)先書き。▶12/10 7:30 の初回を実物で見る（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261209_keys ~/.vivid-relay/calendar_link.py`）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
 
+### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_ingest.py`（新規・読むだけ・cron/launchd無し）── ステラ再検査待ち／▶受け取り口の置き場は有璽氏の確認待ち
+- 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{daco_kun_ingest.py,daco_kun/}`
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
