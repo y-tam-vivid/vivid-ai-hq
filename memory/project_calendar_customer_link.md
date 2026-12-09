@@ -19,3 +19,4 @@ metadata:
 - ★12/9 09:40 有璽氏（判断カード「進める」）：mini の Google 許可に calendar.readonly（閲覧のみ・作成/変更/削除なし）を足す準備を進める。▶ピタゴラスが許可画面を用意→押す場所を有璽氏へ→読めるか確認→検査役→本番7:30/12:30。
 - ✅12/9 09:5x 許可の受け口を用意（oauth_cal.py・calendar.readonly のみ・保存先 google_token_cal.json・受け口 mini localhost:8765 は約12:55で自動終了・URL控え oauth_cal_url.txt）。★デスクトップ型クライアント＝戻り先 localhost 固定でスマホからは押せない（端末コード方式は calendar 不可）。押せるのは mini の前か MacBook（ssh -L 8765:localhost:8765 mini）。★Calendar API がGCP 472246617753で有効か未確認（403なら Cloud Console で有効化＝有璽氏）。▶有璽氏がmini/MacBookの前に居る時刻待ち。
 - ✅12/9 15:54 有璽氏がminiで許可を押した→ google_token_cal.json 保存（calendar.readonly のみ・refresh有）。★受け口は python3 -u で起動（-u無しだとnohupでURLがログに出ない）。⛔読み取りは403 accessNotConfigured＝GCP 472246617753 で Calendar API が無効。▶有璽氏が Cloud Console で「有効にする」を1回押す（miniのブラウザに開いた）→数分後に再実測。
+- ✅12/9 15:58 有璽氏が Calendar API を有効化→ google_token_cal.json で primary の予定が読めることを実測（直近5件取得）。▶本番化：毎朝7:30・昼12:30／前日〜7日先／機微・社内は除外／迷うものは○×／台帳に無い相手は受付へ／機微の疑い6件は個人タスクの判断待ちで書かない。つる・ステラ・ドーベルマンを通してから載せる。
