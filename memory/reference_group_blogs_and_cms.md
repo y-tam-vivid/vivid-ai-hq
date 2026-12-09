@@ -293,3 +293,4 @@ PR TIMES と かわちばなし の2つしかなく、**NPO自身のサイトに
 - 共有ドライブ 04_広報・Web_情報発信/00_他チャットからの引き継ぎ に保存：「引き継ぎ_【広報・Web】ふくち。公式サイト ニュース運用とSEO改修_第1回_棚卸し_20261209」https://docs.google.com/document/d/1zP7a64Q30gcUdb6GW99r-VRAMrdmTnFZocPAVV0TeKc/edit （同日の旧名版は頭に「旧_」）。★チャット名は「【広報・Web】ふくち。公式サイト｜ニュースの作成・公開とSEOの基本を直す」（12/9 型に合わせて直した）。ファイル名は「引き継ぎ_【広報・Web】ふくち。公式サイト_第N回_…」で第2〜4回も出す。正は https://docs.google.com/document/d/1RghMReN3Sg4eCU6qCl44g5c7rhXTuLcnQSYD8YIYAxM/edit
 - ★12/9 有璽氏：SBイベントの告知（Instagram 個人・tane／ふくち。サイト）は完了済み → 個人タスク 42b7b1568b578105b8ffec118564430e を✅完了（完了日は確認した12/9・実際の告知日は記録なし）
 - 引き継ぎの規則の正本は同フォルダの「00_はじめに（ここを読む）」v2（書かないこと＝取引先の社名・地域・金額をぼかす等）。★Google Docs の本文編集（update_doc）はこのセッションの権限で拒否された → 直しは規則どおり新しく保存＋古い方に「旧_」で行う
+- 12/9 第2回（実績と運用）保存：「引き継ぎ_【広報・Web】ふくち。公式サイト_第2回_実績と運用_20261209」https://docs.google.com/document/d/11CyLmh9JG5iMqrIpf_7TIltlTU6WJKp-41BkR2seXsI/edit 。★12/9実測：/news の公開一覧は14本（7/20〜12/4・Press6/Event3/Research2/Info3）＝CMSの「公開アイテム数22」とは数え方が違う（差は未確認）。記事ごとの閲覧・問い合わせの数字は未取得
