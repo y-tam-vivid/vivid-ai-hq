@@ -70,6 +70,7 @@
 - [読めないPDFがある](reference_md_to_pdf_docx.md) — 他社作のPDFは★3回で止め、画像か元ファイルをもらう
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
 - [Geminiメモは議事録GASに入っていない](reference_gemini_notes_not_ingested.md) — ★12/9 00:08 全停止は解消（開けないソースは飛ばす）。3件/時で処理中（6件化は有璽氏の一言待ち）・12/9朝12件入った。柴田行の無効化は有璽氏判断
+- [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ★12/9有璽氏の提案。カレンダーの【商談】【面談】の相手を先にIDへ→議事録が入れば即結ぶ。▶過去30日でdry-run中
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
