@@ -5,7 +5,7 @@
 > 移す直前の MEMORY.md 全文 → [_archive/MEMORY_full_20260924](_archive/MEMORY_full_20260924.md)
 
 
-- [ヒアリング引き継ぎ書の型](reference_hearing_handoff_format.md) — ★12/7指定の11章。推測と不明を埋めない／記憶で書かず実物で裏を取る
+- [引き継ぎ書の型](reference_hearing_handoff_format.md) — 営業11章／広報は★Drive正本・4回。★書く前に受け取り先の正本を読む
 - [Mac miniリモート作業機](project_macmini_remote_workhorse.md) — `ssh mini`で操作する主作業機。~/.claude資産は移植済／残=mini側ログイン認証
 - [両機は同じ環境にする](fukuchi-core「マシンと実行の置き場」) — 道具は両機へ。★定期実行は片方だけ・他方は.disabledで残す
 - [Mac miniの実行環境](reference_mac_mini_execution_env.md) — 裏側の実行機。Python3.9系／claudeは`~/.npm-global/bin/claude`／到達確認は肯定形で聞く
