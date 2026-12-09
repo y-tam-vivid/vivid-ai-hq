@@ -24,6 +24,7 @@
 - [渡された件数は数え方から](feedback_never_write_an_unmeasured_number.md) — ★findの既定はドットを拾う。7,894→実7,154の740件差(10/16)
 - [話題外の指示は送り間違いを疑う](feedback_message_may_be_for_another_session.md) — ★他セッションの持ち物なら直す前に1問。11/5 衣装画像を誤って作り直した
 - [1経路で断定するな](feedback_one_route_is_not_verification.md) — 出どころの違う2経路で。自分の警告・自分が書いた印を事実と取り違えない
+- [ログが古い≠止まった](feedback_one_route_is_not_verification.md) — ★12/10 成功時は無言のcronを止まったと誤記。届け先(Slack・心拍)で2経路目を見る
 - [記録の「待ち」は腐る](reference_stale_premise_daily.md) — ★着手前に実測。10/14 cronの「切替待ち」が3か月そのままだった
 - [相手の資料は全部読む](feedback_source_material_is_not_the_pr_plan.md) — grep等の部分読みは読んだことにならない（10/8 約束を2つ破った）
 - [案を出す前に探す](feedback_check_the_archive_first.md) — 規約も仕組みも先例あり。★⑥ログ・別ブランチ・試作を先に読む(11/6)
