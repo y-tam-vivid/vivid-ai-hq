@@ -50,3 +50,4 @@ cron(mini)  3,18,33,48 * * * *  meeting_sort.py --live    拾う→カード→�
 - 報告書の一式：mini `~/.vivid-relay/meeting_sort_{dryrun_result,live_result,stella_review,fix_result,watchdog}.md`
 
 関連 [[project_giji_automation_gas]] [[project_meeting_customer_relation_linker]] [[project_partner_meikan]] [[project_ask_hub_push_decisions]]
+- ★12/9 15:52 有璽氏：議事録の仕分けカードに「既存」の選択肢が無かった（エオン・小林尚史の商談に「その他（記述）既存の方です！」と回答）。▶①その議事録を既存番号へ結ぶ ②カードに「既存の方（候補から選ぶ）」＝同姓・同社・参加者メールが合う既存候補を最大3件ボタン（ステラ検査→本番）③カレンダー時点で顧客に結ぶ仕組みを改めて欲しい→閲覧許可リンクを作り直す。
