@@ -36,6 +36,7 @@
 - [[x]は答えでない](feedback_emit_next_actions_as_tasks.md) — ★Notionで✅にする経路でも答えが来る。知らぬ間の[x]は1問で確かめる
 - [進捗は確認状況とセット](feedback_emit_next_actions_as_tasks.md) — ★有璽氏10/16。①進捗②有璽氏の未回答③止めている分 を分母つきで
 - [その日の仕事は項目ごとに記録](feedback_emit_next_actions_as_tasks.md) — ★12/3有璽氏。AI活用ログ＋個人タスク✅へ。名前は【中分類】小見出し｜行動
+- [記録先は⑥＋AI活用ログ＋個人タスクの3か所](feedback_emit_next_actions_as_tasks.md) — ★12/10有璽氏。状態と完了日まで付ける。言われる前に区切りでそろえる
 - [記録したら重複まで見る](feedback_emit_next_actions_as_tasks.md) — ★12/4有璽氏。別セッションが旧い名前で同じ用件を作っていた2組→古い方を↪移動済みへ
 - [規約を読んでから勧める](feedback_check_platform_policy_before_recommending.md) — ★勧める前に提供元の規約と制限を読む
 - [押す場所は位置と結果まで](feedback_verify_before_declining.md) — ★人へ渡す前に検査を通す（渡せば即実行され訂正が間に合わない）
