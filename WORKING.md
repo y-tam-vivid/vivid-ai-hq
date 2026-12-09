@@ -74,6 +74,11 @@
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
+### 【ピタゴラス / mini 2026-12-09】架電件数の3者突き合わせ `sales_call_triangulate.py`（新規・読むだけ・cron/launchd無し）
+- 読む：SUBLINE置き場CSV・テレアポ表・KPIシート02。★書かない（シート/Notion/Slack）。出力は `~/.vivid-relay/sales_kpi/` のCSVのみ
+- ✅12/9 ステラ合格・ライブ1回確認（15日抽出）。▶センゴク最終OK＋定例で本人説明が済むまで週次自動にしない。送り先は有璽氏DMのみ
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/sales_call_triangulate.py`
+
 ### 【ピタゴラス / mini 2026-12-09】発番後の社内顧客IDを既存Notionページの空欄へ書く `notion_idfill_from_intake.py`（新規・有効OFFで配置→明朝の実行を見てON）
 - 書く：顧客DBの「社内顧客ID」空欄のみ（控え→--undo）。読む：受付シート・台帳。★notion_customer_upsert.py は触らない
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_idfill_from_intake.py,notion_idfill_from_intake/}`・daily_jobs.conf の当該1行
