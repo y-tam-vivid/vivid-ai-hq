@@ -74,6 +74,10 @@
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
+### 【ピタゴラス / mini 2026-12-09】発番後の社内顧客IDを既存Notionページの空欄へ書く `notion_idfill_from_intake.py`（新規・有効OFFで配置→明朝の実行を見てON）
+- 書く：顧客DBの「社内顧客ID」空欄のみ（控え→--undo）。読む：受付シート・台帳。★notion_customer_upsert.py は触らない
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_idfill_from_intake.py,notion_idfill_from_intake/}`・daily_jobs.conf の当該1行
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
