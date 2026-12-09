@@ -23,3 +23,6 @@ metadata:
 - ステラ・ドーベルマンの条件を反映済み（12/8 22:5x）。書き戻しは「スレッドごとにまとめ1行・答えごとに記録」。sab3281で2連続テスト＝再投稿なし。
 - ★12/8 22:30 有璽氏：福本さんの件（#s58e160/#sab3281）の「公開」は入力ミスで意味は無い。探さない・回答ログの公開範囲は空のまま。つるの15:55の問い（統合先ID列）は別件で未回答のまま。
 - ✅12/8 22:36 本番稼働：launchd com.vivid.slack-answer-log（10分毎）・レジスタ「Slack回答ログ」有効ON。DBは23行（12/1〜の19件＋福本さん4件）。止め方 touch ~/.vivid-relay/slack_answer_log/STOP＋レジスタ有効OFF。★「共有=する」を公開範囲「公開」に写していた9行（機微あり5）→✅空へ戻した（控え out/publicscope_before_20261208-223652.json）。公開範囲はカードの scope 選択があるときだけ入れる。
+
+## 12/9 09:27 未回答カードをDBへ登録・Project側回答でSlackを閉じる（ピタゴラス・本番載せ替え済み）
+- slack_answer_log.py（10分毎の既存launchd）に追加：open カードを問いごとに状態=未回答で1行登録→Slackで答えれば同じ行が回答済み／Project側で行が 回答済み・AIで決定・取り下げ になれば ask_hub.close_without_answer でカードを閉じる（全問そろうまで閉じない）。除外リスト slack_answer_log/project_answered.json。端末の承認は登録しない。★Project側回答は台帳・議事録へ自動反映しない（反映待ち＝DBの反映済み未チェック・反映は書き手）。戻し方 _backups/slack_answer_log.py.bak_20261209_0930＋未回答行を取り下げに。
