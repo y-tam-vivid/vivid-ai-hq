@@ -13,3 +13,4 @@ metadata:
 **12/10 ピタゴラス設計案（読むだけ・未実装）**：推奨＝Notion顧客DBに rich_text「通称」を足し upsert に台帳AE→通称を1本（C・props_for・RESTORE_PROPS の3か所、Nameは法人名のまま）＋台帳00の末尾AGに表示用数式「表示名」=会社名（通称）。次点＝台帳は別タブQUERY。Nameを「通称｜法人名」にする案は by_name照合・NAME_CHANGE_GUARD・idfillの名前照合を壊すので不採用。実測：通称入り21行／会社名に括弧・「／」混在10行（直すかは有璽氏）。Notion API検索はタイトルのみ＝通称はDB内フィルタで引く。▶有璽氏の判断待ち
 - 12/10 09:03 問1（Notion通称欄＋台帳AG表示名）はProject側で可→ピタゴラスが手直し版作成中（本番・スキーマ・台帳は未変更）。▶ステラ→入れ替え→通称で検索できるか1件で確認。問2（括弧書き8社の書き換え）は有璽氏カード待ち＝触らない
 - 12/10 ピタゴラス wip完了：upsert_wip（C・props_for・RESTORE_PROPS＋db_has_prop安全弁）dry-run 更新0/新規2(B-0499,B-0515)/書込0。AGはARRAYFORMULA推奨（G列の行式は512行中491＝既に抜け）。列位置依存で壊れる0本（GAS engagementImportRun3 は未読）。運用ルールに機械列一覧なし＝追記不要。▶ステラ検査中
+- 12/10 ステラ（通称）条件つき：①Notion「通称」欄を足したあとdry-run再取得（更新約21・上書き0）②GAS engagementImportRun3 の行追加方式を実物確認するまでAGを足さない（appendRow+ARRAYFORMULAだと末尾に飛ぶ恐れ）③手順書に並べ替えはA〜AFだけ・判定表は「本機0本・GAS未確認」に。Notion通称は台帳のミラー＝手で直さない周知。▶②③ピタゴラス、①は欄追加の承認待ち
