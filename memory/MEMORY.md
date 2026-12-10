@@ -122,6 +122,7 @@
 - [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 18時 一時停止中。消失の元＝人が02を打った端末(スマホ濃厚)が古い中身ごと保存。ガード通知は1回きり
 - [[x]が消えない＝目印の重複](project_notion_focus_sync.md) — ★同期が同名の新行へ既存の目印を付けていた。10/27修正・両行凍結
 - [仮称を識別子に入れない](reference_provisional_name_isolate_identifiers.md) — 識別子は役割で付ける。置換は数えてから
+- [CanvaコネクタはTeamsで繋がっている](reference_canva_connector_team_plan.md) — ✅12/10 有璽氏が繋ぎ直し済み（ブランドキット1件見える）。0件に戻ったら Canvaでチームを切替→claude.aiで繋ぎ直す。★投稿画像はブランドのデザインシステムで（ふくち。DS／119番CI・VI・正はDrive）＋写真に近い画像を敷く（OW HPのブログのアイキャッチが見本）
 - [インスタのハイライトカバー](reference_instagram_highlight_cover.md) — ★縁の丸を画像の幅いっぱいに。縁は消さない
 - [インスタは毎回確認](feedback_ask_instagram_each_time.md) — 法人問わずレポートごとに「作るか／投稿までか」を聞く
 - [HUGの本日の様子](reference_hug_record_output.md) — ★受け取り→専用スクリプト。正本は00_System/19
