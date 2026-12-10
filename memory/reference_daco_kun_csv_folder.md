@@ -1,0 +1,13 @@
+---
+name: reference_daco_kun_csv_folder
+description: ダコくんCSVの置き場（12/10〜 共有ドライブ 01_人事フォルダ/02_だこ君CSV）と取り込みの読み方
+metadata:
+  type: reference
+---
+
+- ★12/10 有璽氏：ダコくんCSVの置き場は共有ドライブ「01_人事フォルダ/02_だこ君CSV」folderId `1-G_Y3rKpFUXSRTCl_WxufFA1lpkqNYfp`。しばらくここを読みに行く。場所が変わったら有璽氏から連絡がある。旧マイドライブ「ダコくんCSV」(17qiKBHc…)は使わない。
+- 中身は日付の子フォルダ（例 `1209/daco-kun-sessions-2026-12.csv`）。★mini の Drive for desktop の「共有ドライブ」一覧に出ない＝ローカルのパスでは読めない。Drive API で子フォルダまでたどる。
+- 読み方：`~/.vivid-relay/daco_kun_fetch.py`（読むだけ・12/10作成・ステラ検査待ち）が `daco_kun/drive_inbox/` へ写す → `daco_kun_ingest.py`（config.inbox_glob＝drive_inbox）。控え config.json.bak_20261210_shared_folder。
+- アクセスは高橋・鈴木・有璽氏・人事総務の4者だけ（松本・土田さんは見えない）。
+- 12/10 試運転（書き込みなし）：CSV1本・31行・14列・右端「業務メモ」列あり（v2.20.0反映）。対象者の週集計2行が出た。同意前なので KPI シートへは書かない。★個人の数字は Project への報告に書かない。
+- 関連 [[project_anken_kanri_sheet]]
