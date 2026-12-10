@@ -22,3 +22,4 @@ metadata:
 - 12/10 AG案A ステラ条件1〜3を直した（add-column部分失敗の再実行・心拍・ロック・並べ替えずれ検知rc=4・戻しはclear）。モック全ケースOK。差分 scratchpad/nickname_wip/ledger_display_name_wip.diff。▶ステラ再検査
 - 12/10 09:27 有璽氏カード「足してよい」→ Notion顧客DBに rich_text「通称」を追加（控え ~/.vivid-relay/_backups/notion_customer_db_schema_20261210-092745.json・戻しは欄を消す）。追加後dry-run：更新18・新規2(B-0499,B-0515)・ガード計1（上書き1＝B-0467のName）。09:28 本番 notion_customer_upsert.py を wip に置換（控え _backups/notion_customer_upsert.py.bak_20261210-092811_pre_nickname）。▶12/11 08:00(実08:15)の回で通称が入るか・通称で検索できるか1件確認
 - 12/10 09:29 有璽氏カード「その形で直してよい」→7社を直した（控え snapshots/20261210-092900_*）。会社名は括弧なし（B-0431→IPSコスメティックス／B-0514→鶴見亮介、01の会社名も）。人名・注記は00の備考に追記（01の行があるのはB-0514だけ＝他は01の先方担当者欄に入れる場所が無い）。Name変更の類似度は全て0.30以上（B-0514が0.33で最小）＝明朝Notionも同じIDのまま名前が変わる
+- 12/10 ステラ（AG案A再検査）合格。手で1回：Drive backup→--add-column→dry-run→--apply→dry-runで補う0・ずれ0・#REF!0→警告のみ保護。日次化はレジスタ＋ドーベルマン後。▶台帳への列追加は有璽氏本人の一言待ち（Notion欄と同じ扱い）
