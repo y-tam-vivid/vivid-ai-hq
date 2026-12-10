@@ -16,3 +16,4 @@ metadata:
 - 12/10 ピタゴラス直し版 ~/.vivid-relay/daco_kun_fetch_wip.py（削除追随・終了コード0/1/3・心拍 daco_kun/fetch_heartbeat.json・latest_only既定true・権限600/700）。単体19件通過・本物1回OK。本番未置換。▶ステラ再検査→置換（控え _backups/daco_kun_fetch.py.bak_20261210）。ingest案は scratchpad/ingest_proposed.py
 - 12/10 ステラ再検査 条件付き合格：置換前に①取得前の失敗も心拍へ ②MMDDの年補いを最寄り年に（ピタゴラス直し中）。ingest案は採用可。cron前に決めること：_removed/ の保持期限（個人勤怠CSVが毎日たまる）・cronはingestと時刻をずらす
 - ✅12/10 13:58 本番置換（fetch＋ingest案。控え _backups/daco_kun_{fetch,ingest}.py.bak_20261210）。試験24件PASS・実行 exit0・1件・600・前と同一・心拍ok・ingest dry-run 書き込み0。▶自動化前：_removed 保持期限を有璽氏に・レジスタ行・ドーベルマン・時刻はingestとずらす
+- 12/10 _removed の保持は仮に90日（config removed_retention_days。削除処理はまだ無い）。正式は同意文面の保存期間と同じ問い＝有璽氏の個人タスクで回答待ち・別に聞かない。日次は同意がそろうまで始めない
