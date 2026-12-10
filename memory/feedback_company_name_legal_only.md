@@ -19,3 +19,4 @@ metadata:
 - 12/10 09:13 Notion顧客DBへ「通称」欄を足す作業はauto modeの検査で止められた（有璽氏本人の返事でなくProject側の可だけだったため）→回り道せず有璽氏の一言待ち。AG案Aのwipは台帳に書かずに作成中
 - 12/10 AG案A wip：~/.vivid-relay/ledger_display_name_wip.py（既定dry-run・--apply=空だけ補う・--add-column=実装のみ）。実シートはAG無しで「列が無い」終了・モックで冪等確認。▶ステラ検査中／列追加と日次化は承認とドーベルマン後
 - 12/10 ステラ（AG案A）条件つき：add-columnの部分失敗の穴／日次化には心拍・重なり防止・並べ替えずれの検出（案Aの最大の弱点＝並べ替えで式が別行を参照しても掃きは直せない）・ドーベルマン／戻しはclear（snapshot値の書き戻しは式が値に化ける）。▶ピタゴラス直し中
+- 12/10 AG案A ステラ条件1〜3を直した（add-column部分失敗の再実行・心拍・ロック・並べ替えずれ検知rc=4・戻しはclear）。モック全ケースOK。差分 scratchpad/nickname_wip/ledger_display_name_wip.diff。▶ステラ再検査
