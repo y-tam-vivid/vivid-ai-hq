@@ -220,3 +220,4 @@ metadata:
 - 12/10 ステラ6周目 合格（受付カードwip）。▶ドーベルマン入れ替え前点検（conf24行・心拍・03初日一斉追記の有無・時刻）→有璽氏承認→入れ替え（翌朝07:22初回）
 - 12/10 ドーベルマン入れ替え前点検：条件付き可（conf24行のみ・旧intake_notify.pyは残す＝v2がimport・本番state close_gave_up 0件＝初日03追記なし・明日の初回は対象6件中5件+1見送り・入れ替えは今日日中〜明日07:14・レジスタ実行ファイル名と備考を更新）。▶有璽氏の承認待ち
 - 12/10 09:05 新名2本を配置（intake_card_text.py・intake_notify_v2.py＝wipと同一・import確認済み）。★conf24行はまだ旧のまま＝本番は不変。Project側は可だが有璽氏本人の返事待ちで切替保留。返事後：conf24行差替→commit→wip2本を_backupsへmv→レジスタ更新（明朝07:14までに）
+- 12/10 09:10 有璽氏カード「入れ替えてよい」→ daily_jobs.conf 24行を intake_notify_v2.py へ（commit b37ee2fd・控え _backups/daily_jobs.conf.bak_20261210-091039・state控え intake_notify_state.json.bak_20261210-091046）。wip2本は _backups/wip_20261210_swapped/ へmv・import確認済み。旧 intake_notify.py は残す（v2がimport）。戻し＝conf24行を intake_notify.py に。▶12/11 07:22(実07:30頃)の初回を実物で（5件+1見送り見込み・心拍・03に想定外の追記が無いか）▶レジスタの実行ファイル名・備考の更新
