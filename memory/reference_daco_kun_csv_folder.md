@@ -31,3 +31,4 @@ metadata:
 - 12/10 16:0x 営業以外も保持版を本番置換（all_staff/2026-12 に28行・drive_inbox は営業3行で不変・other_depts_read_enabled=false・控え *.bak_20261210_keepother）。▶ステラ検査中（旧試験46件の回帰も）。all_staff の保持期間・自動削除は未決（有璽氏の個人タスク待ち）
 - ★12/10 15:53 有璽氏カード決定「別の置き場に残し周知後に読む」：all_staff へ保存は可。other_depts_read_enabled は★有璽氏から「周知が済んだ」と連絡があるまで false のまま（周知文面とタスクはProject側）
 - 12/10 ステラ（all_staff版）条件付き合格：退行なし・ゲート迂回コードなし。直し＝強制終了で base直下の stage に営業以外が残る穴／config注記の矛盾／ingest --inbox で all_staff を読める。★宿題：all_staff は自動削除なし（Driveにある限り永続）・keep_other=false に戻しても既存 all_staff は残る＝戻すときは _removed へ退避の手順が別に要る。cron は保持期間と周知の後
+- ★12/10 15:55 有璽氏：業務メモを読むこと自体はスタッフからOKをもらっている＝周知の条件は満たす。→ other_depts_read_enabled を true にしてよい（ピタゴラスの直し置換後に切替）。★実働の数字を評価・KPIに使わないのは従来どおり
