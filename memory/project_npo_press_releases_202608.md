@@ -168,3 +168,6 @@ scratchpad実体   ★press-release-drafts.html はMac miniに存在しない（
 中身が画像。テキスト抽出もPDFレンダリングも通らない。必要なら要点を文章でもらう。
 
 関連 → [[project_ai_kids_event_pr]]（第1回の一次資料・統計の裏取り・団体情報）／[[project_pr_agent]]
+
+★2026-12-10 実物確認（PR TIMES 記事を curl）：02（AI活用ウェビナー報告）は **8/27 10:00 に配信済み**。上の「確定ボタン未押下」は古い。01 も 8/25 11:00 配信済み。
+  → 記録の「待ち」を答えに使う前に、PR TIMES の記事URLで実物を確かめる。
