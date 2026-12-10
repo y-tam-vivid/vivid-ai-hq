@@ -46,3 +46,4 @@ metadata:
 - 12/11 見せ方の直しは別セッションが先行（calendar_link/wip_cardview.py 08:49・WORKING未宣言）→私は着手を止めProject側に持ち主を確認中。12:30 weekly はdry-runで対象0件＝止めていない。★ask_hub.DETAIL_MAX=900（本文は先頭900字・残りはスレッド）＝一覧はquestion/labelへ
 - 12/11 見せ方の改修は困りごとスレッド側が本番へ入れた（08:49・ev_view＋日ごと見出し・控え calendar_link/calendar_link.py.bak_20261211_cardview）。不足4点（相手の会社名＋通称／推奨の根拠／日時入り選択肢名／一括の対象）は Project 経由で困りごとスレッドへ。★このセッションは手を引く・calendar_link は触らない
 - ★12/11 09:0x Project指示で見せ方を4点追加（相手は「会社名（通称）」＝00の通称・施設名の先頭1つ／根拠1行＝予定名の語・台帳担当者名・メールドメイン・確定済みの過去の予定日／選択肢名に日時と相手『12/15(火)14:00 Crafia→新規登録』／一覧は『日時｜予定名｜→B-xxxx 会社（通称）＋根拠』で1行ずつ・一括の選択肢に件数と期間）。回答の値・判定・書き込みは不変。控え calendar_link/calendar_link.py.bak_20261211_cardview2。▶議事録からの根拠（過去の議事録日付）は未実装
+- ★12/11 09:1x 根拠に「過去の議事録 m/d・m/d」を追加（個人議事録DBで同じ社内顧客ID・退避を除く・予定の週より前・新しい順に日付の違う最大2件）。★題名は出さず日付だけ（機微の疑いも同じ扱い）。控え calendar_link/calendar_link.py.bak_20261211_minutesdates
