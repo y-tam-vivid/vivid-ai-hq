@@ -221,3 +221,7 @@ metadata:
 - 12/10 ドーベルマン入れ替え前点検：条件付き可（conf24行のみ・旧intake_notify.pyは残す＝v2がimport・本番state close_gave_up 0件＝初日03追記なし・明日の初回は対象6件中5件+1見送り・入れ替えは今日日中〜明日07:14・レジスタ実行ファイル名と備考を更新）。▶有璽氏の承認待ち
 - 12/10 09:05 新名2本を配置（intake_card_text.py・intake_notify_v2.py＝wipと同一・import確認済み）。★conf24行はまだ旧のまま＝本番は不変。Project側は可だが有璽氏本人の返事待ちで切替保留。返事後：conf24行差替→commit→wip2本を_backupsへmv→レジスタ更新（明朝07:14までに）
 - 12/10 09:10 有璽氏カード「入れ替えてよい」→ daily_jobs.conf 24行を intake_notify_v2.py へ（commit b37ee2fd・控え _backups/daily_jobs.conf.bak_20261210-091039・state控え intake_notify_state.json.bak_20261210-091046）。wip2本は _backups/wip_20261210_swapped/ へmv・import確認済み。旧 intake_notify.py は残す（v2がimport）。戻し＝conf24行を intake_notify.py に。▶12/11 07:22(実07:30頃)の初回を実物で（5件+1見送り見込み・心拍・03に想定外の追記が無いか）▶レジスタの実行ファイル名・備考の更新
+
+- ★12/10 実測：台帳にあってNotion顧客DBに無い28件（B-0417・B-0446〜B-0515）は、同期（notion_customer_upsert 毎朝8:00）の「似た名前」ガードで新規作成を退避されたまま。類似度0.5〜0.63の別会社で、名前・電話・法人番号で同じ相手の既存ページは0件。届けるには notion_customer_upsert/approved_ids.json へ承認（有璽氏/つる）を足す。新規は1回8件まで＝28件は4日かかる
+- 12/10 有璽氏（判断カード）：台帳=顧客／Notion=見込み客 の161件は「取引の有無」でAIが判定し、台帳(関係区分_顧客/見込み客)とNotion(種別)を同じ値にそろえる。根拠＝案件(受注以上)・活動ログ・請求/契約・議事録。迷う分だけ○×。パートナー・仕入先の印は残す。Notion種別が空の114件も同じ基準で埋めてよい
+- ★12/10夕 実施（営業管理Project・mini）：顧客/見込み客を取引の有無で298件そろえた（台帳X/Z列＋Notion種別。迷う8件はSlack #b34c51）。freeeはビビッドしか繋がっていない＝他法人の取引は根拠に入っていない。統合先ID 3組（B-0197→0198・0199→0264・0251→0215）。B-0005/B-0431は01に「別人」の記録→統合せず。戻しは Core_Brain/reports/undo_2026-12-10_*

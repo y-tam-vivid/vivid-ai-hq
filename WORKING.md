@@ -97,6 +97,11 @@
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{daco_kun_ingest.py,daco_kun/}`
 
+### 【営業管理Project / mini 2026-12-10 夕】台帳⇄Notion⇄議事録の紐付けと台帳の整え
+- 書く：Notion顧客DB（新規作成・種別）・議事録の社内顧客ID・台帳00/02の統合先ID/関係区分・`notion_customer_upsert/approved_ids.json`。▶改修予定 `notion_customer_upsert.py`（似た名前で止めない形へ・控えを取ってから）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/notion_customer_upsert.py`・`notion_customer_upsert/`
+- 結果 `~/Documents/Core_Brain/reports/ledger_screening_2026-12-10*`
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
