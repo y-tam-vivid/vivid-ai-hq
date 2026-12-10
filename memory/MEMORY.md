@@ -30,7 +30,7 @@
 - [案を出す前に探す](feedback_check_the_archive_first.md) — 規約も仕組みも先例あり。★⑥ログ・別ブランチ・試作を先に読む(11/6)
 - [チャット名の型](reference_hearing_handoff_format.md) — 12/9有璽氏。【中分類】小見出し｜何をするか。正本00_はじめにv3 §3-1に追記済(12/10)
 - [Claude Codeは6/23から](reference_hearing_handoff_format.md) — ★12/10有璽氏。それ以前の記録は「消えた」でなく「無い」。4〜6月はclaude.ai側が正
-- [Claude Codeの会話記録は途中から](reference_hearing_handoff_format.md) — ★12/10実測 MacBook 8/24〜・mini 11/11〜しか残らない。前はmemory・git・⑥で洗う
+- [会話記録の期間は中の最初の時刻で数える](reference_hearing_handoff_format.md) — ★12/10 更新日時で「8/24〜」と誤報。実際はMacBook 6/23〜・mini 9/24〜。cwdごとの全フォルダを見る
 - [フェーズを確かめる](feedback_ask_which_phase.md) — 着手前に「どの段階の話か」を1問。できない理由がどの段階の条件かも
 - [読む人に合わせて書く](feedback_write_for_the_reader.md) — 相手の文を返さない。運用の変化と崩れた前提だけ返す
 - [音声入力の人名・団体名・日付](feedback_voice_input_name_kanji.md) — 人名も団体名も登録済みの表記を正に。当てた字と日付を返事で示す
