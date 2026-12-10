@@ -30,7 +30,7 @@
 - [フェーズを確かめる](feedback_ask_which_phase.md) — 着手前に「どの段階の話か」を1問。できない理由がどの段階の条件かも
 - [読む人に合わせて書く](feedback_write_for_the_reader.md) — 相手の文を返さない。運用の変化と崩れた前提だけ返す
 - [音声入力の人名・団体名・日付](feedback_voice_input_name_kanji.md) — 人名も団体名も登録済みの表記を正に。当てた字と日付を返事で示す
-- [次の一手と有璽氏の作業](feedback_emit_next_actions_as_tasks.md) — 03へ区分付きで足す。★渡す行は受け取り方まで書く
+- [次の一手と有璽氏の作業](feedback_emit_next_actions_as_tasks.md) — 03へ区分付きで足す。★渡す行は受け取り方まで書く。★営業管理Projectのminiは登録せず内容を返すだけ(12/10)
 - [答え済みの行はその場で閉じる](feedback_emit_next_actions_as_tasks.md) — ★答えを実行したら同じターンで03を[x]にする
 - [[x]は答えでない](feedback_emit_next_actions_as_tasks.md) — ★Notionで✅にする経路でも答えが来る。知らぬ間の[x]は1問で確かめる
 - [進捗は確認状況とセット](feedback_emit_next_actions_as_tasks.md) — ★有璽氏10/16。①進捗②有璽氏の未回答③止めている分 を分母つきで
