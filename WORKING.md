@@ -97,10 +97,10 @@
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{daco_kun_ingest.py,daco_kun/}`
 
-### 【営業管理Project / mini 2026-12-10 夕】台帳⇄Notion⇄議事録の紐付けと台帳の整え
-- 書く：Notion顧客DB（新規作成・種別）・議事録の社内顧客ID・台帳00/02の統合先ID/関係区分・`notion_customer_upsert/approved_ids.json`。▶改修予定 `notion_customer_upsert.py`（似た名前で止めない形へ・控えを取ってから）
-- **★同じ対象に手をつけないでください**: `~/.vivid-relay/notion_customer_upsert.py`・`notion_customer_upsert/`
-- 結果 `~/Documents/Core_Brain/reports/ledger_screening_2026-12-10*`
+### 【営業管理Project / mini 2026-12-10 夕】台帳⇄Notion突合 ── ✅台帳00の全512IDがNotionに在る（12/10 17:55実測）。upsert改修済み（似た名前で止めず作成＋同期メモ要確認・ステラ条件付き合格）
+- ▶12/11 8:00 の `notion_customer_upsert --run --beat` の実行ログを1回見る（ステラの条件）。戻し `cp -p ~/.vivid-relay/_backups/notion_customer_upsert.py.bak_20261210_simguard ~/.vivid-relay/notion_customer_upsert.py`（sales_weekly_gaps.py も同名控え）
+- ▶有璽氏待ち：Slack #b34c51（迷う8件）／freee請求ありで台帳に無い取引先の登録可否
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/notion_customer_upsert.py`・`sales_weekly_gaps.py`
 
 ## MacBook セッション
 
