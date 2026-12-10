@@ -14,3 +14,4 @@ metadata:
 - 12/10 09:03 問1（Notion通称欄＋台帳AG表示名）はProject側で可→ピタゴラスが手直し版作成中（本番・スキーマ・台帳は未変更）。▶ステラ→入れ替え→通称で検索できるか1件で確認。問2（括弧書き8社の書き換え）は有璽氏カード待ち＝触らない
 - 12/10 ピタゴラス wip完了：upsert_wip（C・props_for・RESTORE_PROPS＋db_has_prop安全弁）dry-run 更新0/新規2(B-0499,B-0515)/書込0。AGはARRAYFORMULA推奨（G列の行式は512行中491＝既に抜け）。列位置依存で壊れる0本（GAS engagementImportRun3 は未読）。運用ルールに機械列一覧なし＝追記不要。▶ステラ検査中
 - 12/10 ステラ（通称）条件つき：①Notion「通称」欄を足したあとdry-run再取得（更新約21・上書き0）②GAS engagementImportRun3 の行追加方式を実物確認するまでAGを足さない（appendRow+ARRAYFORMULAだと末尾に飛ぶ恐れ）③手順書に並べ替えはA〜AFだけ・判定表は「本機0本・GAS未確認」に。Notion通称は台帳のミラー＝手で直さない周知。▶②③ピタゴラス、①は欄追加の承認待ち
+- 12/10 GASは読めず（clasp invalid_rapt＝人のclasp login要・付属スクリプトIDも不明）。→GASに依存しない行ごとの式（案A）＋日次で空のAGだけ補う掃き、に切り替える方針（ARRAYFORMULAは""を返す行もgetLastRowに数えられappendRowが最下行へ飛ぶ恐れ）。手順書・判定表は直し済み。▶Notion通称欄の追加は有璽氏に確認中
