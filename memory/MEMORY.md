@@ -76,7 +76,7 @@
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
-- [ダコくんCSVの置き場](reference_daco_kun_csv_folder.md) — ★12/10有璽氏。共有ドライブ 02_だこ君CSV(1-G_Y3rK…)・日付の子フォルダ。ローカルに出ない＝API で読む。同意前はシートに書かない
+- [ダコくんCSVの置き場](reference_daco_kun_csv_folder.md) — ★12/10有璽氏。共有ドライブ 02_だこ君CSV(1-G_Y3rK…)・日付の子フォルダ。ローカルに出ない＝API で読む。同意前はシートに書かない。★営業以外は all_staff に保存のみ・読むのは周知済みの連絡後(12/10カード)
 - [会社名は法人名だけ](feedback_company_name_legal_only.md) — ★12/10有璽氏。サービス名・屋号は「通称・施設名」列へ。括弧書きしない。見え方の工夫は提案中
 - [BとCの分け方](reference_b_or_c_customer_id.md) — ★12/7有璽氏。Bは事業の相手(個人事業・所属不明の個人も)／Cは個人向けサービスの客だけ。法人格で決めない
 - [使っているサービスの会社も取引先として台帳に](project_calendar_customer_link.md) — ★12/10有璽氏。仕入先・利用サービスは外さず「取引先（仕入）」。提携に近い。銀行・役所・私用は対象外のまま
