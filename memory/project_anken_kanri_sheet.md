@@ -246,3 +246,4 @@ metadata:
 - 12/11 09:3x ステラ再検査 3本とも合格（alias は初回 --page 1ページ限定の条件付き）。intake_notify_v2 は明朝07:22に載る（初回で card_log 600/700 を実物確認）。▶relink apply・alias B-0515 1ページ試験 実行中
 - ✅12/11 09:18 議事録の結び直し9件を書いた（照合9/9・控え minutes_customer_id_link/before_intake_relink_20261211-0918.json）。顧客側の個人議事録relation（minutes_customer_id_link）は9件中3件しか入らない計画だったので未実行。✅09:19 B-0515本文に「通称：インカムライフ」→Notionコネクタ検索で顧客ページがヒット（★API /v1/search は題名だけを見るので出ない＝本文検索の確認はコネクタ検索で）。▶残り19社へ（B-0500/B-0509は除外）
 - ✅12/11 09:26 通称の本文行を20社に（B-0515＋19社・照合20/20・state notion_customer_upsert/alias_lines.json・戻し notion_alias_line_wip.py --undo [--page]）。B-0500/B-0509は人の確認待ちで未。★notion_customer_upsert へ組み込み（通称の変化を追う）は未＝今は手動の wip
+- 12/11 09:3x Project側の続き：(a)通称の本文行を毎朝の同期へ（B-0500/B-0509は除外リスト）(b)01のB-0515会社名→ディーシーエム合同会社（12/10有璽氏カード「直してよい」の範囲）(c)会社名が施設名の6社は直さず法人名候補と根拠を一覧に→Project側が1枚のカードで聞く。▶ピタゴラス・つる作業中
