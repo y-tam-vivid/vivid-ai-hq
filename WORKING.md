@@ -71,6 +71,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 - ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
+  ▶12/11 10:xx ピタゴラス追記（有璽氏12/11 9:37・9:39の方針）：作業フォルダの コード.js を「新着は毎時の定例を先に・過去分は別枠で3件ずつ（段階1=6/14〜／段階2=それ以前はプロパティで人が切替）・過去分だけ止めるスイッチ GEMINI_BACKFILL_ENABLED・進み具合シート gemini_進み具合」へ改修中。push前・ステラ検査待ち／clasp 再認証待ち。控え `_backups/gas_giji_20261211_since0614/`・差分 DIFF_backfill_design.diff・ステラ条件付き合格→v2で直し済み（DIFF_backfill_design_v2.diff・反映手順書_backfill.md は作業フォルダ）
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
@@ -99,7 +100,8 @@
 
 ### 【ピタゴラス / mini 2026-12-11】営業の自動処理3点 ── ✅ステラ再検査合格・結び直し9件済・通称B-0515済→残り19社展開中（B-0500/B-0509は人の確認待ち）。▶12/12 07:22 card_log 初回を実物確認（控え `_backups/*.bak_20261211_fix4b`）
 - ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
-- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
+- ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
 
 ## MacBook セッション
 
@@ -134,6 +136,7 @@
 - **【バックオフィス担当 / MacBook 2026-10-17】Slack の窓口をビビに（ボタンもDMもビビが受け、スレッドに受領・誰が・目安。ビビは動かない）** ✅作った・ボタンは試験済み。▶DM の端から端の試験だけ残り
   **★同じ対象に手をつけないでください**: mini `~/.vivid-relay/{vivi_desk,ask_hub,slack_inbox}.py`
   （10/30 ビビ追記：ask_hub.py・slack_socket.py に「問いごとに選ぶ→送信」の差分を入れる。この担当の了承済み・後方互換・控え `_backups/*.bak_20261030-*`）
+  （12/11 mini 追記：有璽氏承認でお礼文の作り直し分岐を slack_inbox.py に12/11 追加済み・ステラ再検査合格・写し _backups/slack_inbox.py.bak_20261211_thanks／戻し cp -p で写しを slack_inbox.py へ）
 - **【バックオフィス担当 / MacBook 2026-10-16】行政届出を共有ドライブへ（年度→届出の時系列）** ✅R3〜R8 の72フォルダ・1,552件コピー済み＋10月のオレンジワークス申請を R8年度へ移動し、新しい手元の版を表にした（#b36181・#47be69）。▶年度外（研修関係・処遇改善加算・支援金など・送迎用バス・単独ファイル）と施設ごとの運営指導の綴りは未着手
   **★同じ対象に手をつけないでください**: 上の共有ドライブのフォルダ／台帳 1GsUpoBg…
 - **【ビビ / MacBook 2026-10-14〜】マイドライブの片付け（Downloads書類アーカイブ → 00_部門軸アーカイブ）** ──
