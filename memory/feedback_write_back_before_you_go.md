@@ -93,5 +93,19 @@ MDに書き戻されていない事実は**存在しなかったことになる*
   そのターンで書かなければ**次のターンも同じ差し戻しが出るだけ**。4回出ても0回書かれた。
   **差し戻された側は、その場で commit まで終わらせること。**「次のターンで」は次のターンにも起きる。
 
+## 2026-12-10 差し戻しが1ファイルに9〜16回続いた（hook_writeback.log 実測・ロビン）
+
+```
+12/10 の差し戻し 33回（ログ行数・「★差し戻した」を数えた）
+  reference_canva_connector_team_plan.md  17:52〜18:44 に計9回（17:33 編集 → 18:45 自動確定commitまで続いた）
+  project_kyoto_prototype_3d_review.md    09:00〜09:42 に計16回（commit 前に止まらず16回）
+  project_gov_news_feed.md                16:29〜17:12 に計6回
+解けたのは「自動確定が commit した時」だけ。Stop フックの差し戻し自体は commit しない（9/10 と同じ）
+```
+
+- **★差し戻しの回数は「書き戻していない量」の目安になる。** 1ファイルが何度も差し戻されたら、そのファイルを
+  その場で commit する。自動確定を待つと、差し戻しが出続けて見た目が散らかるだけになる。
+- 未確認：なぜ同じファイルが毎回載るのか（編集が続いたのか・commit が別経路で止まったのか）。ログからは判定できない。
+
 関連: [[feedback_memory_index_hygiene]] [[project_memory_layer_design]]
 [[reference_git_add_all_swallows_others]] [[reference_silent_sync_failure]]
