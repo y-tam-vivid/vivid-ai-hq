@@ -56,6 +56,7 @@
 - [カードの答えで動く前にスレッドを読む](feedback_read_the_card_thread_before_acting.md) — ★11/12 置き場の指定を見落としDBを二重に作った
 - [Slackの件をClaude Codeで続ける](project_slack_command_center.md) — ★受付番号で呼ぶ。流れを読み、同じスレッドへ書き戻せる
 - [議事録の仕分けは全件人が承認](project_meeting_sort_card.md) — ★11/5有璽氏。AIは見立てを初期値にしたカードまで。自動確定はOFF
+- [仕分けカードは施設名で相手を拾えない](project_meeting_sort_card.md) — 🔴12/11 通称・施設名(AE)と03_事業所が照合キーに無い＝既存の施設を「新規」と見立てる。答えが自由記述なら必ず台帳のAEと03で確かめる
 - [議事録botのボタンはSocketが受ける](reference_slack_tokens_and_socket_mode.md) — ★10/30 mini slack_socketがGASへ転送。GAS応答200は成功の証拠でない
 - [Slackは無料プラン＝アプリ10個まで](reference_slack_free_plan_app_limit.md) — ★新Appを勧めない。既存bot→既存App→メールの順(11/4)
 - [裏のタブは動きが止まる](project_orangeworks_portfolio_site.md) — ★操作タブはhiddenでrAF・IOが止まる。撮るたび1コマ進む(11/5)
