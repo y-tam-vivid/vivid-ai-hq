@@ -123,3 +123,4 @@ Sonnet でなく **Haiku** とかでも十分耐えうるでしょうか？
   ~/.vivid-relay/claude_cron.sh … config.env の長期トークンを渡す
   ★cron は ~/.zshenv を読まない。この入口を通さないと OAuth で落ちる（10/5〜6か所が停止していた）
 ```
+- ★12/11 09:41 有璽氏：振り分け・仕分け等の重くない作業は Opus 以外（Sonnet・Haiku）を作って使う。目安＝機械的な分類・抽出→Haiku／下書き・根拠づけ・名寄せ推奨→Sonnet／設計・検査役・迷う判断→Opus。切替後は数件で見比べ、落ちたら戻す。サブエージェントの軽い作業も model=sonnet/haiku を選ぶ。▶mini自動処理の棚卸し中（ピタゴラス・Sonnetで）
