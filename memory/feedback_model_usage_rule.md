@@ -128,3 +128,4 @@ Sonnet でなく **Haiku** とかでも十分耐えうるでしょうか？
 - 12/11 mini自動処理の棚卸し（Sonnetで実施）：Opusを呼ぶ自動処理は0本。照合・名寄せ系（intake_match・calendar_link・notion_upsert等）はLLMを呼ばない。分類・抽出系は既にHaiku。議事録GAS（claude-sonnet-5 API直・14項目＋タスク抽出）をHaikuで8件比較→部門一致50%・機微旗の取りこぼし＝基準未達で据え置き。お礼文はHaiku維持。★claude -p は1回約5万トークンの固定読み込み（Haiku 0.01$/Sonnet 0.2$）＝単価差より効く・未検証。比較 ~/.vivid-relay/model_compare_20261211/
 - ★12/11 18:38 有璽氏「この動きをするにあたりどのモデルを使うかは検討して」→実装の作業者もモデルを選んでから着手する（Opus既定で走らせない）。例：meeting_sort施設名照合＝照合はプログラム（AIなし）・既存の抜き出しはHaiku据え置き（比較で落ちたらその部分だけSonnet）・実装Sonnet・検査ステラOpus。Opusで走り出した実装は止めてSonnetで立て直した
 - ✅12/11 18:41 有璽氏「それであれば問題ない」＝上の使い分け（照合はAIなし／抜き出しHaiku据え置き＋比較で落ちた所だけSonnet／実装Sonnet／検査Opus）で了承
+- ★12/11 19:47 有璽氏「ルーティンをOpusで無意味にやっているなら変えたい」。棚卸し：営業の自動処理15本はLLMなし＝プログラム（巡回・受付照合・予定⇄顧客・Notion同期等）、仕分けカードの相手選び・自動確定はHaiku、Slack窓口の担当呼び出し(slack_inbox)はSonnet、議事録GASの分析はSonnet。Opusが動くのは★このminiの会話本体と、model指定なしで呼んだ担当（今日のWCT WIZ紐付け等）だけ。→以後、カード回答の反映・台帳の空欄埋めなど定型の担当呼び出しはSonnet（読むだけ・数えるだけはHaiku）を必ず指定、Opusはステラの検査と設計だけ
