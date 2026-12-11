@@ -248,3 +248,4 @@ metadata:
 - ✅12/11 09:26 通称の本文行を20社に（B-0515＋19社・照合20/20・state notion_customer_upsert/alias_lines.json・戻し notion_alias_line_wip.py --undo [--page]）。B-0500/B-0509は人の確認待ちで未。★notion_customer_upsert へ組み込み（通称の変化を追う）は未＝今は手動の wip
 - 12/11 09:3x Project側の続き：(a)通称の本文行を毎朝の同期へ（B-0500/B-0509は除外リスト）(b)01のB-0515会社名→ディーシーエム合同会社（12/10有璽氏カード「直してよい」の範囲）(c)会社名が施設名の6社は直さず法人名候補と根拠を一覧に→Project側が1枚のカードで聞く。▶ピタゴラス・つる作業中
 - 12/11 09:3x 通称行の毎朝組込み案：daily_jobs.conf 08:10 notion_alias_line（upsertは触らない）・除外 notion_customer_upsert/alias_exclude.json（B-0500/B-0509）・--beat 心拍名「顧客ページ本文の通称行」（レジスタ行が要る）・上限60。dry-run 明朝書く0件。▶ドーベルマン・ステラ点検中
+- 12/11 ステラ：通称行の毎朝版は条件付き（★除外ファイルが無いと黙って全件対象＝B-0500/B-0509が戻る→--runでは止める／失敗心拍は--run時のみ／新機能のテスト）。▶ピタゴラス直し中
