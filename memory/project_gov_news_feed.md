@@ -39,6 +39,6 @@ jGrants API・e-Gov パブコメの利用条件は未確認（社内用の段階
 **#6ab3bb（11/12 15:31 有璽氏）**：★集約DB＝Notionに新しいDB／★Slackは分野ごとに1投稿（その日の分野ごとのまとめ）／置き場は有璽氏DMのまま。
 **★正本DB**：🏛️ 行政ニュース集約DB https://app.notion.com/p/4167b1568b578129babec9290a23dd2d（★有璽氏がSlack #s5dd414 で置き場を「情報発信 コンテンツ管理DB」に指定・フランキー作成）。data_source_id＝`4167b156-8b57-81ff-b42b-000b32d5ab32`（database_id と別物）。列：見出し・分野・重要度(3/2/1)・提供元・公開日・期限・収集日・要約・元URL・公開レベル・Slack/メルマガ/LINE配信済み（チェック）。mini の NOTION_TOKEN で読み書き可を実測。
 ⛔ ビビッド業務管理の下の 📰行政ニュースDB（ea309f34…）は二重に作った廃止側（注記済み・削除しない）→ [[feedback_read_the_card_thread_before_acting]]
-流れ：保存（元URLで重複を弾く）→ Slack配信済み=未 の行を分野ごとに notify.tell → 送れた行にチェック。公開レベル既定「内部限定」。`--no-post` 投稿なし／`--deliver-only` 配るだけ。
+流れ：保存（元URLで重複を弾く）→ Slack配信済み=未 の行を分野ごとに notify.tell → 送れた行にチェック。公開レベル既定「外部公開可」（★12/10 有璽氏「全然使っていいよ」＝行政の公開情報は発信に使ってよい。それまでは store() の固定値で内部限定・既存87行も外部公開可へ更新済み。控え gov_news.py.bak_20261210・前の値 gov_news/out/level_before_20261210.json）。WAM NET由来は転載禁止のまま。`--no-post` 投稿なし／`--deliver-only` 配るだけ。
 集約DBの見本24行（WAM NET由来2行を含む）はSlack未配信のまま＝初回の実行で5分野に分けて出る。
 **未決**：顧客向けの配信手段（LINE／Messenger／メール）。

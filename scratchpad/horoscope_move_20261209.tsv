@@ -30,3 +30,7 @@ folder-recreated	(新ID後で)	共有ドライブ/11-000_事業開発部門/00_C
 move	1EjN6z4BSfIWnea_9dLEDWLxd6U6QK25V	マイドライブ/00_部門軸アーカイブ/_個人(本人限定)/_機微/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1/Brain Analysis.pdf	共有ドライブ/11-000_事業開発部門/00_Claudeプロジェクト正本/01_プロジェクト別/02_個人_哲学・使命・自己理解/_機微/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1/Brain Analysis.pdf
 move	11PXqOZHSj0w2E2uY6vNulptPwqYhEe1u	マイドライブ/00_部門軸アーカイブ/_個人(本人限定)/_機微/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1/社会脳発達診断 Career8 成人用-C8AP2017 結果シート_260107.pdf	共有ドライブ/11-000_事業開発部門/00_Claudeプロジェクト正本/01_プロジェクト別/02_個人_哲学・使命・自己理解/_機微/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1/社会脳発達診断 Career8 成人用-C8AP2017 結果シート_260107.pdf
 folder-new-id	1NAzvld_U5R5J4NJv2KU_OMFTObd2xnX7	Career8 新フォルダ（_機微直下）
+# 2026-12-09 16:1x 有璽氏指示：脳傾向性診断（主）とCareer8（派生）を同じフォルダへ
+move	1_UP66_4OjLLMlqJ0MxgsbLkE2Kz4lfCa	_機微/2026-08-10【診断】Brain Analysis S2_成人用_BAAG0304.pdf	_機微/脳傾向性診断_Brain Analysis_2026/2026-08-10【診断】Brain Analysis S2_成人用_BAAG0304.pdf
+move	1NAzvld_U5R5J4NJv2KU_OMFTObd2xnX7	_機微/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1	_機微/脳傾向性診断_Brain Analysis_2026/2026-01-07【報告書】田村有璽_社会脳発達診断 Career8 成人用の結果シー_v1
+rename	(下のID)	_機微/脳傾向性診断_Brain Analysis_2026	_機微/【診断】脳傾向性診断（Brain Analysis）と派生のCareer8

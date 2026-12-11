@@ -71,6 +71,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 - ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
+  ▶12/11 10:xx ピタゴラス追記（有璽氏12/11 9:37・9:39の方針）：作業フォルダの コード.js を「新着は毎時の定例を先に・過去分は別枠で3件ずつ（段階1=6/14〜／段階2=それ以前はプロパティで人が切替）・過去分だけ止めるスイッチ GEMINI_BACKFILL_ENABLED・進み具合シート gemini_進み具合」へ改修中。push前・ステラ検査待ち／clasp 再認証待ち。控え `_backups/gas_giji_20261211_since0614/`・差分 DIFF_backfill_design.diff・ステラ条件付き合格→v2で直し済み（DIFF_backfill_design_v2.diff・反映手順書_backfill.md は作業フォルダ）
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
@@ -82,6 +83,25 @@
 ### 【ピタゴラス / mini 2026-12-09】発番後の社内顧客IDを既存Notionページの空欄へ書く `notion_idfill_from_intake.py`（新規・有効OFFで配置→明朝の実行を見てON）
 - 書く：顧客DBの「社内顧客ID」空欄のみ（控え→--undo）。読む：受付シート・台帳。★notion_customer_upsert.py は触らない
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_idfill_from_intake.py,notion_idfill_from_intake/}`・daily_jobs.conf の当該1行
+
+### 【ピタゴラス / mini 2026-12-09】仕分けカードに「既存の方（候補から選ぶ）」── ✅12/9 16:01 本番へ置換済み（ステラ条件付き合格→直し済）。▶次に新しい議事録のカードが出た回で e 選択肢を実物確認
+- ▶12/11 07:30以降 パワー・カーゴ（受付96）の発番とNotion 3a07b156…へのID入りを実物で確認
+- 戻し方：`cp -p ~/.vivid-relay/_backups/meeting_sort.py.bak_20261209 ~/.vivid-relay/meeting_sort.py`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/meeting_sort/new_20261209/`
+
+### 【ピタゴラス / mini 2026-12-09】予定⇄顧客 本番 `calendar_link.py` ── ✅launchd 7:30/12:30 稼働・12/9 16:3x 題頭一致＋名字だけは候補にしない＋エオン行(B-0517)先書き。▶12/10 7:30 の初回を実物で見る（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261209_keys ~/.vivid-relay/calendar_link.py`）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
+- ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
+- ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
+
+### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_{fetch,ingest}.py`（読むだけ・cron/launchd無し）── ✅12/10 置き場=共有ドライブ02_だこ君CSV・取得口ステラ合格で本番置換。▶日次は同意がそろってから
+- 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{daco_kun_ingest.py,daco_kun/}`
+
+### 【ピタゴラス / mini 2026-12-11】営業の自動処理3点 ── ✅ステラ再検査合格・結び直し9件済・通称B-0515済→残り19社展開中（B-0500/B-0509は人の確認待ち）。▶12/12 07:22 card_log 初回を実物確認（控え `_backups/*.bak_20261211_fix4b`）
+- ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
+- ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
 
 ## MacBook セッション
 
@@ -103,6 +123,7 @@
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の processFile／moveAndRename_／backlog*
 - **【ビビ→ピタゴラス(mini) / 2026-10-30 11:09〜】議事録の仕分けカード③ 段階1** ── 設計は名鑑の設計担当（`scratchpad/handoff/2026-10-30_仕分けカード③の設計.md`・クラウドのブランチ）。✅10/30 11:57 mini cron に載せた（--live 15分毎・--digest 17:05。ステラ条件付き合格→直し済み・ドーベルマン条件付き可）。▶初回の見張り：17:06 の夕方の一覧／新しい議事録が入った最初の回。経緯 `memory/project_meeting_sort_card.md`
   **★同じ対象に手をつけないでください**: mini `~/.vivid-relay/{meeting_sort.py,meeting_sort/}`
+  （12/11 mini 追記：12/11 有璽氏承認（カード18:38）で mini が meeting_sort.py の相手探しに施設名（00 通称・施設名／03_事業所）を追加。控え _backups/meeting_sort.py.bak_20261211_facility・お礼文の部分は触らない）
   ✅10/30 カードを「問いごとに選ぶ→送信」へ（ask_hub questions・slack_socket askhubq_）。✅11/5 21:56 社内の自動確定をOFF＝全件カードで有璽氏が承認（有璽氏）。▶#78d80b（GASの改名移動・古い議事録のリンカーも承認にするか）の答え待ち。✅11/6 23:00 問いをプルダウンに。✅#a5915e 反映（社内＋機微なし＋共有=する→全社へ共有）
 - **【ビビ / MacBook 2026-10-28】オレンジワークス クリエイター名義の別ポートフォリオ（参考 studio-myy.com）** ── ✅10/29 https://orange-works.co/portfolio/ に静的ページで公開（`/home/vivid/www/orangeworks/portfolio/`・ssh ow-sakura）。★WPのファイル・設定・DB・.htaccess は触らない。✅10/30 計測タグ入り（発火確認済み）。▶有璽氏がブラウザで見た目を確認中。⛔11/2 見積もりシミュレーション v2 は見づらく v1 に戻した（非公開 https://claude.ai/artifact/4R8GkvJ3C6wuEv9ffkLr3x）。✅11/3 見積もりページ /portfolio/estimate/ 公開（リンク無し・本番確認済み）。✅11/3 作品集に料金の目安（対応範囲を2列）を本番反映・8サイズで収まりを確認。★本番へは有璽氏のOK後
 - **【ビビ / MacBook 2026-11-07】芽育ラボ クラウドソーシングの案件探し `meiku_jobs.py`（mini）** ── #776989 有璽氏：全自動・送るのは本人確認（週明け・登記簿/印鑑証明）のあと・1日5件。✅段階1（候補探し＋下書き＋Slack一覧・★送信なし）＝11/7 14:45 mini cron 毎朝08:10 に登録（ドーベルマン・ステラ・センゴク条件付き可・レジスタ行あり・本番どおりの実行で心拍成功）。▶11/8 08:10 の初回を実物で確認。▶段階2＝#79632e 人の確認つき。11/10 ランサーズ本人確認済み→✅初回1件送信（#1c0a49）・✅パッケージ6本公開（#250a2b）。✅11/10 毎朝カード化（各サイト2件・cards.json）。✅11/10 応募8件（LN3・CW5）。上限 各サイト5件/日（#78dd9d）・LNはAIが最後まで／CWは最後だけ有璽氏（#d60bce）。▶11/11 08:10 から毎朝カード（送る手順は project memory）。▶コンペ（#132085・センゴク条件付き可）の拾い出しは未着手。⛔11/25 承認済みカード60件が未送信と判明（送りが人の一言待ち）→LNはログイン制限中でカード停止（LN_OFF）・CWはログイン切れ＝★有璽氏のログイン待ち。▶ログイン後に送信再開＋送りを人の一言なしで回す形へ。12/3 作品集・/works/ に119番・医療連携LP・AIゲーム（動画を独立）を追加済み
@@ -116,6 +137,7 @@
 - **【バックオフィス担当 / MacBook 2026-10-17】Slack の窓口をビビに（ボタンもDMもビビが受け、スレッドに受領・誰が・目安。ビビは動かない）** ✅作った・ボタンは試験済み。▶DM の端から端の試験だけ残り
   **★同じ対象に手をつけないでください**: mini `~/.vivid-relay/{vivi_desk,ask_hub,slack_inbox}.py`
   （10/30 ビビ追記：ask_hub.py・slack_socket.py に「問いごとに選ぶ→送信」の差分を入れる。この担当の了承済み・後方互換・控え `_backups/*.bak_20261030-*`）
+  （12/11 mini 追記：有璽氏承認でお礼文の作り直し分岐を slack_inbox.py に12/11 追加済み・ステラ再検査合格・写し _backups/slack_inbox.py.bak_20261211_thanks／戻し cp -p で写しを slack_inbox.py へ）
 - **【バックオフィス担当 / MacBook 2026-10-16】行政届出を共有ドライブへ（年度→届出の時系列）** ✅R3〜R8 の72フォルダ・1,552件コピー済み＋10月のオレンジワークス申請を R8年度へ移動し、新しい手元の版を表にした（#b36181・#47be69）。▶年度外（研修関係・処遇改善加算・支援金など・送迎用バス・単独ファイル）と施設ごとの運営指導の綴りは未着手
   **★同じ対象に手をつけないでください**: 上の共有ドライブのフォルダ／台帳 1GsUpoBg…
 - **【ビビ / MacBook 2026-10-14〜】マイドライブの片付け（Downloads書類アーカイブ → 00_部門軸アーカイブ）** ──

@@ -34,7 +34,7 @@
 - [フェーズを確かめる](feedback_ask_which_phase.md) — 着手前に「どの段階の話か」を1問。できない理由がどの段階の条件かも
 - [読む人に合わせて書く](feedback_write_for_the_reader.md) — 相手の文を返さない。運用の変化と崩れた前提だけ返す
 - [音声入力の人名・団体名・日付](feedback_voice_input_name_kanji.md) — 人名も団体名も登録済みの表記を正に。当てた字と日付を返事で示す
-- [次の一手と有璽氏の作業](feedback_emit_next_actions_as_tasks.md) — 03へ区分付きで足す。★渡す行は受け取り方まで書く
+- [次の一手と有璽氏の作業](feedback_emit_next_actions_as_tasks.md) — 03へ区分付きで足す。★渡す行は受け取り方まで書く。★営業管理Projectのminiは登録せず内容を返すだけ(12/10)
 - [答え済みの行はその場で閉じる](feedback_emit_next_actions_as_tasks.md) — ★答えを実行したら同じターンで03を[x]にする
 - [[x]は答えでない](feedback_emit_next_actions_as_tasks.md) — ★Notionで✅にする経路でも答えが来る。知らぬ間の[x]は1問で確かめる
 - [進捗は確認状況とセット](feedback_emit_next_actions_as_tasks.md) — ★有璽氏10/16。①進捗②有璽氏の未回答③止めている分 を分母つきで
@@ -61,6 +61,7 @@
 - [カードの答えで動く前にスレッドを読む](feedback_read_the_card_thread_before_acting.md) — ★11/12 置き場の指定を見落としDBを二重に作った
 - [Slackの件をClaude Codeで続ける](project_slack_command_center.md) — ★受付番号で呼ぶ。流れを読み、同じスレッドへ書き戻せる
 - [議事録の仕分けは全件人が承認](project_meeting_sort_card.md) — ★11/5有璽氏。AIは見立てを初期値にしたカードまで。自動確定はOFF
+- [仕分けカードは施設名で相手を拾えない](project_meeting_sort_card.md) — 🔴12/11 通称・施設名(AE)と03_事業所が照合キーに無い＝既存の施設を「新規」と見立てる。答えが自由記述なら必ず台帳のAEと03で確かめる
 - [議事録botのボタンはSocketが受ける](reference_slack_tokens_and_socket_mode.md) — ★10/30 mini slack_socketがGASへ転送。GAS応答200は成功の証拠でない
 - [Slackは無料プラン＝アプリ10個まで](reference_slack_free_plan_app_limit.md) — ★新Appを勧めない。既存bot→既存App→メールの順(11/4)
 - [裏のタブは動きが止まる](project_orangeworks_portfolio_site.md) — ★操作タブはhiddenでrAF・IOが止まる。撮るたび1コマ進む(11/5)
@@ -76,15 +77,23 @@
 - [読めないPDFがある](reference_md_to_pdf_docx.md) — 他社作のPDFは★3回で止め、画像か元ファイルをもらう
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
 - [Geminiメモは議事録GASに入っていない](reference_gemini_notes_not_ingested.md) — ★12/9 00:08 全停止は解消（開けないソースは飛ばす）。3件/時で処理中（6件化は有璽氏の一言待ち）・12/9朝12件入った。柴田行の無効化は有璽氏判断
-- [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ★12/9有璽氏の提案。dry-run済(確実8件結べる)。★miniのclaude -pにコネクタは載らない→本番は calendar.readonly 再同意(有璽氏の手1回)待ち
+- [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ✅12/9 16:2x本番(launchd com.vivid.calendar-link 7:30/12:30・つる/ステラ/ドーベルマン条件付き可)。初回 高2・台帳に無い3・カード0。止めるは calendar_link/STOP
+- [予定の相手確認は週2回にまとめる](project_calendar_customer_link.md) — ★12/9有璽氏。週1で翌週分＋前日夕に翌日分。一括OK＋迷う/無い/同じ相手かだけ個別。毎日は出さない
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
+- [ダコくんCSVの置き場](reference_daco_kun_csv_folder.md) — ★12/10有璽氏。共有ドライブ 02_だこ君CSV(1-G_Y3rK…)・日付の子フォルダ。ローカルに出ない＝API で読む。同意前はシートに書かない。★営業以外は all_staff に保存。業務メモを読むのはスタッフOK済み(12/10有璽氏)・実働は評価に使わない
+- [会社名は法人名だけ](feedback_company_name_legal_only.md) — ★12/10有璽氏。サービス名・屋号は「通称・施設名」列へ。括弧書きしない。見え方の工夫は提案中
+- [顧客か見込み客かは取引の有無](project_anken_kanri_sheet.md) — ★12/10有璽氏。案件受注・請求・契約が有れば顧客、無ければ見込み客。台帳とNotion種別を同じ値に。迷う分だけ○×
+- [Notion登録は止めない](project_anken_kanri_sheet.md) — ★12/10有璽氏。登録が止まる＝仕組みが止まる。似た名前でも作って同期メモに要確認→月曜一覧。台帳の全IDがNotionにあるか0件まで突合
+- [freee照合で台帳に入れない4社](project_anken_kanri_sheet.md) — ★12/10有璽氏。タチバナ・Desia(社内 高橋さん)＝自社関連／ReSow・HALE＝対象外。照合のたびに出さない
 - [BとCの分け方](reference_b_or_c_customer_id.md) — ★12/7有璽氏。Bは事業の相手(個人事業・所属不明の個人も)／Cは個人向けサービスの客だけ。法人格で決めない
+- [使っているサービスの会社も取引先として台帳に](project_calendar_customer_link.md) — ★12/10有璽氏。仕入先・利用サービスは外さず「取引先（仕入）」。提携に近い。銀行・役所・私用は対象外のまま
 - [事業所のサブ番号を振る](project_customer_id_subnumbers.md) — ★12/7有璽氏。施設単位の付き合いのときだけB-####-NN。テレアポは資料送付で発行＋先方担当者を入れて追客。置き場03_事業所。施設名は00のAEに必ず残す
 - [案件管理シート](project_anken_kanri_sheet.md) — ★12/7作成。案件・対応記録・ニーズ候補(潜在＝案件に載せない)・商材・顧客×商材(黄潜在/青提案/緑案件化)＋00_記入例。F3/G3はARRAYFORMULA
 - [営業は今まで通りの所へ入れる](project_anken_kanri_sheet.md) — ★12/7有璽氏。テレアポ表等へ入力→AIが巡回して案件管理シートへ反映。入力ルールの統合は後。書く場所を増やすと止まる(08は9月で停止)
 - [巡回カードは作業をそのまま言う・短く](project_anken_kanri_sheet.md) — ★12/8有璽氏「対応記録を足す」では分からない→「○日の議事録『題』を○○の商談記録に紐付けてよいか」＋題・要約・リンク。1問2〜3行。★確認担当が増えても分かる言い方が基準(有璽氏OK)
+- [「補足をください」は問いにして選択肢を付ける](project_anken_kanri_sheet.md) — ★12/9有璽氏「回答に困る」。不足名でなく「誰の記録か」＋候補ID/新規/社内/分からない。社内・解決済みの行は聞かない
 - [○×カードに補足を書ける](project_anken_kanri_sheet.md) — ★12/7有璽氏。違う時はSlackで正しい情報・URL等を書ける→受付「更新提案」へ1行→反映。巡回のカードに必ず付ける
 - [Slackに貼るだけで営業記録へ](project_anken_kanri_sheet.md) — ★12/7有璽氏。商談メモ・議事録URLを貼る→AIが顧客と商材を判断し候補→○×。議事録と顧客の紐付けもここで
 - [ゲームオーナー顧客は2か月ごとの定期確認](project_anken_kanri_sheet.md) — ★12/9有璽氏。止めて埋もれさせない。2〜3か月に1回 進捗確認の連絡か顔合わせ→次を判断して回す。基本2か月(設定で3か月)・希望者は個別対応
@@ -102,6 +111,7 @@
 - [名前と日付の付け方](reference_drive_placement_rules.md) — ★日付は実際の作成日（整理日でない）／★中身を見てから名前を付ける(10/14)
 - [議事録は移しても元にショートカット](reference_drive_placement_rules.md) — ★12/9有璽氏。AIが議事録として拾えるよう元の議事録フォルダにDriveショートカットを残す。作るのはDrive API（コネクタ不可）
 - [共有ドライブへフォルダはmvで移せない](reference_drive_placement_rules.md) — ★12/8 Drive for desktopはmv成功後に元へ戻す(UNIMPLEMENTED)。ファイルは可＝同名フォルダを作り1件ずつ移す。★Drive APIでも同じく不可(12/9 403)。.gdocはfind -type fに出ない
+- [自己分析の診断は_機微に時系列で足す](reference_self_analysis_diagnosis_archive.md) — ★12/9有璽氏。脳傾向性診断は定期受診→新しい結果・派生は上書きせず日付付きで同フォルダへ。掛け合わせて分析
 - [2つの版の正は日付と中身で](reference_drive_placement_rules.md) — ★「共有で作業中」は新しさの根拠でない。更新日時で比べる
 - [機微の線は不利益の有無](feedback_confidential_two_layer_rule.md) — ★個人情報かでなく、外へ出て誰が困るかで決める
 - [検知≠隔離](feedback_confidential_two_layer_rule.md) — ★機微は置き場を実物で数える。10/15 理由文に出すだけで3件素通りしていた
@@ -118,6 +128,7 @@
 - [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 18時 一時停止中。消失の元＝人が02を打った端末(スマホ濃厚)が古い中身ごと保存。ガード通知は1回きり
 - [[x]が消えない＝目印の重複](project_notion_focus_sync.md) — ★同期が同名の新行へ既存の目印を付けていた。10/27修正・両行凍結
 - [仮称を識別子に入れない](reference_provisional_name_isolate_identifiers.md) — 識別子は役割で付ける。置換は数えてから
+- [CanvaコネクタはTeamsで繋がっている](reference_canva_connector_team_plan.md) — ✅12/10 有璽氏が繋ぎ直し済み（ブランドキット1件見える）。0件に戻ったら Canvaでチームを切替→claude.aiで繋ぎ直す。★投稿画像はブランドのデザインシステムで（ふくち。DS／119番CI・VI・正はDrive）＋写真に近い画像を敷く（OW HPのブログのアイキャッチが見本）
 - [インスタのハイライトカバー](reference_instagram_highlight_cover.md) — ★縁の丸を画像の幅いっぱいに。縁は消さない
 - [インスタは毎回確認](feedback_ask_instagram_each_time.md) — 法人問わずレポートごとに「作るか／投稿までか」を聞く
 - [HUGの本日の様子](reference_hug_record_output.md) — ★受け取り→専用スクリプト。正本は00_System/19
@@ -135,3 +146,4 @@
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
 - [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ✅12/3公開・有璽氏OK。見出しの印も12/3公開済み・反応しない所は保留(催促しない)／年末年始は✅12/4公開済み。1240px以下は三本線・GROUP表記は全幅で残す
 - [OW本体WPは横2560超で画像がつぶれる](project_orangeworks_portfolio_site.md) — ★長辺2560以下で上げ、公開後に縦横比を実測(12/3)
+- [重い制作は消費の目安を先に](feedback_heavy_work_eats_usage_limit.md) — ★12/11有璽氏 金額でなく週の枠の％・モデル使い分け前提で出す。Robloxはチェック係ごと停止中

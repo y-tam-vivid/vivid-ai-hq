@@ -15,3 +15,4 @@ metadata:
 - トークンは★チャットに貼らない。発行画面から GitHub へ直接コピーする。発行時は使える範囲（Scope）をそのチームだけにし、期限を付ける
 
 関連：[[reference_vercel_connector_reauth]] [[reference_plaintext_credentials_handling]]
+- ★12/9 有璽氏：daco-kun の更新（Sync fork→デプロイ）は佐藤さんに依頼して行う。AIは手を出さない。
