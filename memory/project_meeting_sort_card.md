@@ -75,3 +75,4 @@ cron(mini)  3,18,33,48 * * * *  meeting_sort.py --live    拾う→カード→�
 - ✅12/11 09:18 お礼文 v2 を本番へ（ステラ最終 条件付き→直し済み）。★決まったこと／次回のお願いは Notion「元ファイルリンク」→Drive export の Gemini メモ本文の見出し（決定事項の「調整済み」／次のステップの先方側）からだけ取る＝Notionのメモ列・ページ本文には見出しが無い（実測0件）。★miniの鍵で元ファイルを読めるのは24件中10件（403が14件）＝読めない回は段落なし＋注記。★数字・お金の語は型に関わらず入れない（検知→作り直し→文を外す）。★Drive は timeout 30秒・Notion 1回30秒。戻し `cp -p ~/.vivid-relay/_backups/meeting_sort.py.bak_20261211_v0909 ~/.vivid-relay/meeting_sort.py`（さらに前は .bak_20261211_pre_thanks_install）
 - ★12/11 09:37 有璽氏カード：slack_inbox.py に「6行足してよい」（お礼文の作り直し分岐）。写し→ステラ→適用→初回を実物で。WORKING.md のバックオフィス担当の行に追記して知らせる。▶ピタゴラス準備中
 - 12/11 お礼文作り直し：stage meeting_sort/stage_20261211_thanks/（thanks_reply.py・slack_inbox.py.new・追加9行）・写し _backups/slack_inbox.py.bak_20261211_thanks（現行とハッシュ一致）。WORKING.md バックオフィス担当の行に追記済み。▶ステラ検査中→cp thanks_reply.py→mv差し替え→次の5分回を実物確認
+- 12/11 ステラ お礼文 条件付き：revise() が fetch_doc_text を呼ばず「決まったこと／次回のお願い」が落ちる→直す。例外時は従来経路へ落ちる（コメントを合わせる）。置く順＝thanks_reply.py→import確認→mv
