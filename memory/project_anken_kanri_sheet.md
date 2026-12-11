@@ -240,3 +240,4 @@ metadata:
 - 12/11 09:0x Project側の指示で4点＋1着手：①ラーナーズ受付99⇔B-0520 同一確認（つる）②受付後に議事録を顧客へ結び直す③Notion本文先頭に「通称：○○」1行（検索用・名前欄は触らない）④受付カード文面を card_log へ（ピタゴラス wip）⑤6/25 Geminiメモ未取込の理由（読むだけ）。▶ステラ・つる→本番
 - ✅12/11 09:10 受付99「ラーナーズ株式会社」をB-0520へ寄せた（つる・住所/HP/代表者がfreee・Notionと一致・AC99=B-0520/AD99=既存と重複/AF99根拠・控え snapshots/20261211-091012_1XCqGDG1kUMg.json）。★B-0520の法人番号3020001119198は登記が川崎市＝住所（渋谷区恵比寿南）と不一致で疑わしい→台帳へ写さない。★台帳00の社名「株式会社ラーナーズ」はfreee・登記の「ラーナーズ株式会社」と法人格の位置が逆（既存値の直しは有璽氏の承認）。★発番時に法人格の位置を入れ替えた名前で台帳を作る弱さ
 - 12/11 09:1x ②③④ wip完成：②minutes_intake_relink_wip.py（受付待ち16件中relation空12件・書く9/保留3・2経路一致）③notion_alias_line_wip.py（通称22社・全件本文空・insert）④intake_notify_v2.py 本番直改修（card_log/YYYY-MM.jsonl・sampleは--sample時のみ・控え bak_20261211_fix4）。★v2の投稿は ask_hub でなく chat.postMessage 直。▶ステラ・つる検査中
+- 12/11 ステラ検査：intake_notify_v2 条件付き（★A 文面ログの組み立てがtry外＝投稿後に落ちると state 未更新で翌日同じカードが再送。07:22前に必須）／relink 合格／alias 条件付き（目印がgray判定だけで人の行を上書きし得る→state block_idで判定・fail-fast・1ページ試験・--undo）。▶ピタゴラス直し中
