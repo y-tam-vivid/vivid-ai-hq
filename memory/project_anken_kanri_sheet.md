@@ -255,3 +255,4 @@ metadata:
 - 12/11 通称行 毎朝版：ステラ条件1〜3＋任意4をピタゴラスが直した（控え _backups/notion_alias_line_wip.py.bak_20261211_fix_daily・selftest全合格・実DB dry-run 除外2件効く・書く0）。▶ステラ再検査→レジスタ行（有効OFF）→本番名へ→daily_jobs.conf 08:10→初回照合
 - 12/11 ステラ再検査 条件付き合格：norm_cid は NFKC だけだと U+2010/2212/2013・長音・ゼロ幅で除外が漏れる→寄せる。▶ピタゴラスが直し→枝番/空IDの数え→レジスタ行（OFF）→本番名→手で1回→ON→conf 08:10
 - ★12/11 09:37 有璽氏カード：B-0520「両方直してよい」＝台帳の社名→ラーナーズ株式会社（会社名欄のある全シート）・Notionの法人番号3020001119198（川崎の別法人）を外し正しい番号を調べ直す。▶つる作業中
+- ✅12/11 09:37 通称行 本番化：notion_alias_line.py・daily_jobs.conf 08:10（控え _backups/daily_jobs.conf.bak_20261211_alias）・⚙️レジスタ https://app.notion.com/p/4337b1568b5781b3893ecfb8bb6d27f3 有効ON（手で1回 --run --beat --limit 1 で書く0・心拍成功）。除外 alias_exclude.json（B-0500/B-0509）。▶12/12 08:15頃の初回を実物確認。戻し：conf行頭#・--undo
