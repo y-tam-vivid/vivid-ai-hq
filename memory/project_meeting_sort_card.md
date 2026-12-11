@@ -77,3 +77,4 @@ cron(mini)  3,18,33,48 * * * *  meeting_sort.py --live    拾う→カード→�
 - 12/11 お礼文作り直し：stage meeting_sort/stage_20261211_thanks/（thanks_reply.py・slack_inbox.py.new・追加9行）・写し _backups/slack_inbox.py.bak_20261211_thanks（現行とハッシュ一致）。WORKING.md バックオフィス担当の行に追記済み。▶ステラ検査中→cp thanks_reply.py→mv差し替え→次の5分回を実物確認
 - 12/11 ステラ お礼文 条件付き：revise() が fetch_doc_text を呼ばず「決まったこと／次回のお願い」が落ちる→直す。例外時は従来経路へ落ちる（コメントを合わせる）。置く順＝thanks_reply.py→import確認→mv
 - ★12/11 実測：お礼文で元ファイルが読めない14件の原因は共有でなく形式＝.docx（マイドライブ 2026-12/2026-11 配下・有璽氏所有）。Drive export は Docs形式のみ（fileNotExportable 403）。miniの鍵は有璽氏本人（y_tam）＝フォルダ共有は不要。直すなら fetch_doc_text で get_media→docx の document.xml から本文（段落の区切りを改行に）。▶有璽氏の一言待ち
+- 12/11 お礼文作り直し ステラ再検査 合格→本番差し替え中（thanks_reply.py→import確認→mv）。初回は有璽氏が下書きに返信した回で実物確認
