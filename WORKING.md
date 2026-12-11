@@ -97,6 +97,10 @@
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{daco_kun_ingest.py,daco_kun/}`
 
+### 【ピタゴラス / mini 2026-12-11】営業の自動処理3点 ── ✅ステラ再検査合格・結び直し9件済・通称B-0515済→残り19社展開中（B-0500/B-0509は人の確認待ち）。▶12/12 07:22 card_log 初回を実物確認（控え `_backups/*.bak_20261211_fix4b`）
+- ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
