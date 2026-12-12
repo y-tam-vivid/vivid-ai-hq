@@ -79,6 +79,7 @@
 - [Geminiメモは議事録GASに入っていない](reference_gemini_notes_not_ingested.md) — ★12/9 00:08 全停止は解消（開けないソースは飛ばす）。3件/時で処理中（6件化は有璽氏の一言待ち）・12/9朝12件入った。柴田行の無効化は有璽氏判断
 - [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ✅12/9 16:2x本番(launchd com.vivid.calendar-link 7:30/12:30・つる/ステラ/ドーベルマン条件付き可)。初回 高2・台帳に無い3・カード0。止めるは calendar_link/STOP
 - [予定の相手確認は週2回にまとめる](project_calendar_customer_link.md) — ★12/9有璽氏。週1で翌週分＋前日夕に翌日分。一括OK＋迷う/無い/同じ相手かだけ個別。毎日は出さない
+- [商談の予定は詳細欄の「児童」等で外さない](project_calendar_customer_link.md) — ★12/12有璽氏。題名が商談・提案・打ち合わせ＋会社名か施設名のとき。保護者・利用者個人は従来どおり外す。詳細欄の照合は作り直し中
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
