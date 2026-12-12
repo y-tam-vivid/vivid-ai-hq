@@ -93,7 +93,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
-- ▶12/12 09:4x 有璽氏の依頼で改修中：説明欄・場所から相手を拾う＋法人／施設の判定＋法人番号の特定（写し `calendar_link/stage_20261212_desc/`・本番未反映。wip_cardview.py は触らない）
+- ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。▶12/13 07:30 の初回を実物で見る／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
 
 ### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_{fetch,ingest}.py`（読むだけ・cron/launchd無し）── ✅12/10 置き場=共有ドライブ02_だこ君CSV・取得口ステラ合格で本番置換。▶日次は同意がそろってから
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
