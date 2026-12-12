@@ -93,6 +93,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
+- ✅12/12 15:28 段1.2を本番へ（【】無しの商談・他社からの招待。calendar_link.py＝v2 046a15384852／party_resolver.py 15a1b2c53cdd）。段1へ戻す控え＝`_backups/calendar_link_20261212_stage12/` の3本。★既知の残りは `calendar_link/stage_20261212_desc/prod_build/反映手順書.md`。backfill は使う前に二重除去を通す直しが要る
 - ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。▶12/13 07:30 の初回を実物で見る／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
 
 ### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_{fetch,ingest}.py`（読むだけ・cron/launchd無し）── ✅12/10 置き場=共有ドライブ02_だこ君CSV・取得口ステラ合格で本番置換。▶日次は同意がそろってから
@@ -103,6 +104,9 @@
 - ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
 - ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
+
+### 【ビビ / mini 2026-12-12 15:40】共有ドライブ 10-000_経営企画室 の資料移動（移動だけ・有璽氏の依頼）── 進行中
+- **★同じ対象に手をつけないでください**: 共有ドライブ `10-000_経営企画室/`・マイドライブ `00_個人（自分だけ・Claude用）/`
 
 ## MacBook セッション
 

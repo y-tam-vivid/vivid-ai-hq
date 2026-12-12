@@ -79,7 +79,7 @@
 - [Geminiメモは議事録GASに入っていない](reference_gemini_notes_not_ingested.md) — ★12/9 00:08 全停止は解消（開けないソースは飛ばす）。3件/時で処理中（6件化は有璽氏の一言待ち）・12/9朝12件入った。柴田行の無効化は有璽氏判断
 - [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ✅12/9 16:2x本番(launchd com.vivid.calendar-link 7:30/12:30・つる/ステラ/ドーベルマン条件付き可)。初回 高2・台帳に無い3・カード0。止めるは calendar_link/STOP
 - [予定の相手確認は週2回にまとめる](project_calendar_customer_link.md) — ★12/9有璽氏。週1で翌週分＋前日夕に翌日分。一括OK＋迷う/無い/同じ相手かだけ個別。毎日は出さない
-- [商談の予定は詳細欄の「児童」等で外さない](project_calendar_customer_link.md) — ★12/12有璽氏。題名が商談・提案・打ち合わせ＋会社名か施設名のとき。【】無しの商談・他社からの招待も見極める(14:05・実装中)。保護者・利用者個人は従来どおり外す。✅12/12 13:06 詳細欄の照合を本番へ（ネット検索は段2で後日）
+- [商談の予定は詳細欄の「児童」等で外さない](project_calendar_customer_link.md) — ★12/12有璽氏。題名が商談・提案・打ち合わせ＋会社名か施設名のとき。【】無しの商談・他社からの招待も見極める(✅15:28本番・招待は必ず聞く)。保護者・利用者個人は従来どおり外す。✅12/12 13:06 詳細欄の照合を本番へ（ネット検索は段2で後日）
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
@@ -113,6 +113,7 @@
 - [議事録は移しても元にショートカット](reference_drive_placement_rules.md) — ★12/9有璽氏。AIが議事録として拾えるよう元の議事録フォルダにDriveショートカットを残す。作るのはDrive API（コネクタ不可）
 - [共有ドライブへフォルダはmvで移せない](reference_drive_placement_rules.md) — ★12/8 Drive for desktopはmv成功後に元へ戻す(UNIMPLEMENTED)。ファイルは可＝同名フォルダを作り1件ずつ移す。★Drive APIでも同じく不可(12/9 403)。.gdocはfind -type fに出ない
 - [自己分析の診断は_機微に時系列で足す](reference_self_analysis_diagnosis_archive.md) — ★12/9有璽氏。脳傾向性診断は定期受診→新しい結果・派生は上書きせず日付付きで同フォルダへ。掛け合わせて分析
+- [経営企画室は中身で分ける・個人は2つに分ける](reference_drive_placement_rules.md) — ★12/12有璽氏。自分だけ＝マイドライブ00_個人が正本＋会社側はショートカット（題名は可・中身は不可）
 - [2つの版の正は日付と中身で](reference_drive_placement_rules.md) — ★「共有で作業中」は新しさの根拠でない。更新日時で比べる
 - [機微の線は不利益の有無](feedback_confidential_two_layer_rule.md) — ★個人情報かでなく、外へ出て誰が困るかで決める
 - [検知≠隔離](feedback_confidential_two_layer_rule.md) — ★機微は置き場を実物で数える。10/15 理由文に出すだけで3件素通りしていた
