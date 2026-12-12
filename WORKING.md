@@ -105,9 +105,6 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
 - ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
 
-### 【ビビ / mini 2026-12-12 15:40】共有ドライブ 10-000_経営企画室 の資料移動（移動だけ・有璽氏の依頼）── 進行中
-- **★同じ対象に手をつけないでください**: 共有ドライブ `10-000_経営企画室/`・マイドライブ `00_個人（自分だけ・Claude用）/`
-
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
