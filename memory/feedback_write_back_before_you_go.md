@@ -107,5 +107,19 @@ MDに書き戻されていない事実は**存在しなかったことになる*
   その場で commit する。自動確定を待つと、差し戻しが出続けて見た目が散らかるだけになる。
 - 未確認：なぜ同じファイルが毎回載るのか（編集が続いたのか・commit が別経路で止まったのか）。ログからは判定できない。
 
+## 2026-12-11 差し戻し61回・大半は同じ2ファイル（hook_writeback.log 実測・ロビン）
+
+```
+12/11 の「★差し戻した」61回（grep -c で数えた）
+  57回 memory/feedback_voice_input_name_kanji.md + memory/feedback_write_back_before_you_go.md（08:46〜09:49 に集中）
+   3回 bin/daily_jobs.conf（09:48〜09:49・通称行の組込みの回）
+   1回 WORKING.md + 上の2ファイル（3件）
+同じ日の「通した（2度目・stop_hook_active）」が差し戻しの直後に毎回出る＝1回差し戻して2度目は通す設計どおり
+```
+
+- 12/10 と同じ形：差し戻しは書き戻しを強制しない。同じ2ファイルが1時間以上続いたのは、**書き換えても commit されない**ままだったため。
+- ★差し戻しが同じファイルに何十回も出たら、それは「書き戻しの漏れ」の目印として読む（12/10 の判定と同じ）。
+- 12/11 は通称行の組込み（daily_jobs.conf）も同じ数分で差し戻された。★本番の設定を触る作業は、差し戻しの文言を見て、commit までを同じ回に入れる。
+
 関連: [[feedback_memory_index_hygiene]] [[project_memory_layer_design]]
 [[reference_git_add_all_swallows_others]] [[reference_silent_sync_failure]]
