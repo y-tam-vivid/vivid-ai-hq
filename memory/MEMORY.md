@@ -80,6 +80,7 @@
 - [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ✅12/9 16:2x本番(launchd com.vivid.calendar-link 7:30/12:30・つる/ステラ/ドーベルマン条件付き可)。初回 高2・台帳に無い3・カード0。止めるは calendar_link/STOP
 - [予定の相手確認は週2回にまとめる](project_calendar_customer_link.md) — ★12/9有璽氏。週1で翌週分＋前日夕に翌日分。一括OK＋迷う/無い/同じ相手かだけ個別。毎日は出さない
 - [商談の予定は詳細欄の「児童」等で外さない](project_calendar_customer_link.md) — ★12/12有璽氏。題名が商談・提案・打ち合わせ＋会社名か施設名のとき。【】無しの商談・他社からの招待も見極める(✅15:28本番・招待は必ず聞く)。保護者・利用者個人は従来どおり外す。✅12/12 13:06 詳細欄の照合を本番へ（ネット検索は段2で後日）
+- [個人を外す語は許可リストで緩める](project_calendar_customer_link.md) — 🔴12/12 推定で緩めると山田君・山田母が通った(33件中17件)。緩めたら名字＋君/母/父/体験の反例を流す
 - [欲しい紹介の素材は議事録側](project_sales_minutes_integration.md) — ★ニーズ・紹介依頼312件(32%)。顧客DBのマッチング希望は3件
 - [引き継ぎ書はzipの中のことも](reference_handoff_inside_claude_design_zip.md) — ★findもmdfindもzip内を見ない。日本語名はdittoで展開
 - [名字だけの相手は重複を疑う](feedback_surname_only_duplicates.md) — ★12/8有璽氏。新番号の前に同じ名字の既存と担当・流入・メモで照合→候補は○×／記入者にフルネームを求める。議事録で既存と分かれば寄せてよい
@@ -102,6 +103,7 @@
 - [受付の「○ 同じ人」は台帳に行を足す](project_anken_kanri_sheet.md) — 🔴12/9 同じ商談の重複行を寄せたら40・08にB-0515が3行ずつ。重複の受付行は「○同じ人」にせず保留＋メモで止める
 - [テレアポの「担当者」列は先方](project_anken_kanri_sheet.md) — ★12/7有璽氏。対応案件の担当者=相手側(野谷様等)。社内担当に使わない。見本の仮の値は全部注記
 - [法人番号の全件データは最新を拾う](reference_corp_number_bulk_download.md) — ★12/7 固定名で受付登録が落ちた。corp_lookup は 00_zenkoku_all_*.csv の最新を読む
+- [処理区分71は閉鎖ではない](reference_corp_number_bulk_download.md) — ★12/12 71=合併で残った側。閉鎖判定は閉鎖日か21だけ（71で閉鎖にすると稼働中の番号を捨てる）
 - [Notionのrelationは25件で切れる](reference_notion_relation_dual_landmine.md) — ★12/8 has_moreを見ずに読んで足してPATCHすると既存が黙って消える。超えたら書かずに保留
 - [他言語文字の混入](reference_unicode_escape_kanji_swap.md) — カタカナ語の1字目が化ける。台帳へ書く直前に非ASCIIを数える
 - [鍵の扱い](reference_plaintext_credentials_handling.md) — 人が入れる／AIは読めない。★Drive直下のclient_secretは有璽氏判断で現状維持(10/14)
@@ -124,6 +126,7 @@
 - [Obsidian⇄Notionが止まったらminiを疑う](project_macmini_remote_workhorse.md) — ★同期はminiで動く。再起動後のロックで全部止まる
 - [稼働盤は一旦停止中](project_ops_dashboard.md) — ★10/27有璽氏。mini cronの該当行を停止中。再開は外すだけ・戻さない
 - [miniの実行環境](reference_mac_mini_execution_env.md) — ★claude -pは対話用フックを子に引き継ぐ＝判定が黙って死ぬ。10/15 両機で隔離済み
+- [外を読むclaude -pは--safe-mode](reference_mac_mini_execution_env.md) — ★12/12実測 claude -p は社内の記憶を丸ごと読む。外のページを読ませるときは --safe-mode
 - [時刻はゼロ埋め](reference_hand_built_timestamp_zero_pad.md) — 4:28:50 を fromisoformat は読めない。10/20 読む側を直した・書き手は未特定
 - [シェルは全角の直前で落ちる](reference_shell_fullwidth_paren_breaks_var.md) — 変数は${VAR}。★埋め込みPythonは取り出してpy_compile
 - [Obsidian Core_Brainが動的正本](project_obsidian_core_brain.md) — 00_Systemを毎ターン@import／10_Skills_RepositoryはSync対象外
