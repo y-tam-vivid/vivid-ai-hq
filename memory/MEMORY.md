@@ -64,7 +64,7 @@
 - [議事録の仕分けは全件人が承認](project_meeting_sort_card.md) — ★11/5有璽氏。AIは見立てを初期値にしたカードまで。自動確定はOFF
 - [仕分けカードは施設名で相手を拾えない](project_meeting_sort_card.md) — 🔴12/11 通称・施設名(AE)と03_事業所が照合キーに無い＝既存の施設を「新規」と見立てる。答えが自由記述なら必ず台帳のAEと03で確かめる
 - [カードが読めないと言われたら見落としと決めない](project_meeting_sort_card.md) — 🔴12/14 エラー返信がカード本体を消していた。実物のblocksと編集時刻を見る
-- [保護者面談はNotionに残さない](project_hogosha_mendan_log.md) — ★12/14有璽氏。共有ドライブ LIFE STAND UP/運営指導・労務の書類/保護者面談＝制限フォルダへ（対面・nottaも）。見られる人は有璽氏が指定。名前をファイル名に入れない
+- [保護者面談はNotionに残さない](project_hogosha_mendan_log.md) — ★12/14有璽氏。共有ドライブ LIFE STAND UP/運営指導・労務の書類/保護者面談＝制限フォルダへ（対面・nottaも）。見られる人は有璽氏が指定。お名前はフォルダの中だけ・外へは番号
 - [議事録botのボタンはSocketが受ける](reference_slack_tokens_and_socket_mode.md) — ★10/30 mini slack_socketがGASへ転送。GAS応答200は成功の証拠でない
 - [Slackは無料プラン＝アプリ10個まで](reference_slack_free_plan_app_limit.md) — ★新Appを勧めない。既存bot→既存App→メールの順(11/4)
 - [裏のタブは動きが止まる](project_orangeworks_portfolio_site.md) — ★操作タブはhiddenでrAF・IOが止まる。撮るたび1コマ進む(11/5)
