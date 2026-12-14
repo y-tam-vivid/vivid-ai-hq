@@ -93,8 +93,9 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
+- ▶12/14 23時 読み落とし4点を直し中 `calendar_link/stage_20261214_fix/`（12/15 12:20前に本番が目標・経緯は memory/project_calendar_customer_link.md 末尾）
 - ✅12/12 15:28 段1.2を本番へ（【】無しの商談・他社からの招待。calendar_link.py＝v2 046a15384852／party_resolver.py 15a1b2c53cdd）。段1へ戻す控え＝`_backups/calendar_link_20261212_stage12/` の3本。★既知の残りは `calendar_link/stage_20261212_desc/prod_build/反映手順書.md`。backfill は使う前に二重除去を通す直しが要る
-- ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。▶12/13 07:30 の初回を実物で見る／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
+- ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。✅12/13・12/14 の4回成功を確認／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
 
 ### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_{fetch,ingest}.py`（読むだけ・cron/launchd無し）── ✅12/10 置き場=共有ドライブ02_だこ君CSV・取得口ステラ合格で本番置換。▶日次は同意がそろってから
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）

@@ -44,6 +44,7 @@
 - [規約を読んでから勧める](feedback_check_platform_policy_before_recommending.md) — ★勧める前に提供元の規約と制限を読む
 - [押す場所は位置と結果まで](feedback_verify_before_declining.md) — ★人へ渡す前に検査を通す（渡せば即実行され訂正が間に合わない）
 - [着手時に目安時刻を伝える](feedback_batch_the_checks.md) — 何をする＋完了目安／変われば言い直す／その時刻に自分で見る
+- [約束した「明朝の確認」は消えない所に予約](feedback_batch_the_checks.md) — ★12/14有璽氏「続報がない」。セッション内の予約は終了で消える。成功0エラーでも拾い漏れまで見る
 - [担当の長い作業はminiで](feedback_batch_the_checks.md) — ★2時間超は着手時にminiへ投げる。見回りもmini（MacBookは落ちる）
 - [「一旦」の承認は恒久でない](feedback_provisional_approval_is_not_final.md) — 出してよいかと★何で変わるかを対で記録。完了にしない
 - [窓口はSNSのことも](reference_partner_web_presence_may_be_sns.md) — ★サイト無し≠載せるもの無し。Instaも探す／IDは推測せず貼ってもらう
