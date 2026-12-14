@@ -32,6 +32,7 @@
 - [Claude Codeは6/23から](reference_hearing_handoff_format.md) — ★12/10有璽氏。それ以前の記録は「消えた」でなく「無い」。4〜6月はclaude.ai側が正
 - [会話記録の期間は中の最初の時刻で数える](reference_hearing_handoff_format.md) — ★12/10 更新日時で「8/24〜」と誤報。実際はMacBook 6/23〜・mini 9/24〜。cwdごとの全フォルダを見る
 - [フェーズを確かめる](feedback_ask_which_phase.md) — 着手前に「どの段階の話か」を1問。できない理由がどの段階の条件かも
+- [AIが読む決まりを分けたら要点を通り道に残す](feedback_ai_must_not_miss_split_rules.md) — ★12/14有璽氏。説明文・列の説明にも残す
 - [読む人に合わせて書く](feedback_write_for_the_reader.md) — 相手の文を返さない。運用の変化と崩れた前提だけ返す
 - [音声入力の人名・団体名・日付](feedback_voice_input_name_kanji.md) — 人名も団体名も登録済みの表記を正に。当てた字と日付を返事で示す
 - [次の一手と有璽氏の作業](feedback_emit_next_actions_as_tasks.md) — 03へ区分付きで足す。★渡す行は受け取り方まで書く。★営業管理Projectのminiは登録せず内容を返すだけ(12/10)
