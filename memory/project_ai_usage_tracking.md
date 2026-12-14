@@ -160,6 +160,6 @@ https://platform.claude.com/docs/en/about-claude/pricing
 
 - `claude -p … --output-format stream-json --verbose` が `rate_limit_event` を返す。`unifiedWindows.seven_day.utilization`（例 0.48）と `resetsAt`。画面側は `get_usage` でも見える
 - mini の claude はプランの枠を使う（APIキー無し・追加課金オフ＝超えても課金されず止まる）。12/15 0:10 で48〜49%・リセット 12/18 2:00
-- ★有璽氏 12/15 0:10「クレジットを使いすぎるようなら、何％になった時点で止める、という仕組みを設計に入れてほしい」→ 共通部品 `~/.vivid-relay/usage_guard.py` を作成中（仮：65%で朝の報告に出す・70%で大量処理を停止・毎朝の定常は続ける。値は有璽氏の回答待ち）
+- ★有璽氏 12/15 0:10「クレジットを使いすぎるようなら、何％になった時点で止める、という仕組みを設計に入れてほしい」→ 共通部品 `~/.vivid-relay/usage_guard.py` を作成中（✅12/15 0:12 有璽氏がカードで「70%で止める」に決定。通知は65%＝朝の報告に出す・毎朝の定常は続ける）
 - ★claude -p は --safe-mode だけだと1回で約3万トークンの前置きがかかる（Haikuで換算$0.062）。件数の多い処理は前置きを減らしてから回す
 - ★枠は2種類（12/15 日常運用miniの確認）：mini の claude -p ＝プランの週の枠（追加料金なし）／議事録GAS ＝APIの従量（GASから claude-sonnet-5 を直接呼ぶ＝料金がかかる）。週の枠の％ではGASは止まらない→1日の上限金額はGASの中に入れる（日常運用miniの担当）

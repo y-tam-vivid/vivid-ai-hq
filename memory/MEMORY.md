@@ -158,5 +158,5 @@
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
 - [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ✅12/3公開・有璽氏OK。見出しの印も12/3公開済み・反応しない所は保留(催促しない)／年末年始は✅12/4公開済み。1240px以下は三本線・GROUP表記は全幅で残す
 - [OW本体WPは横2560超で画像がつぶれる](project_orangeworks_portfolio_site.md) — ★長辺2560以下で上げ、公開後に縦横比を実測(12/3)
-- [週の枠の％は自動処理から読める](project_ai_usage_tracking.md) — ★12/15有璽氏「何％で止める仕組みを」。usage_guard.py 作成中・仮70%停止（回答待ち）
+- [週の枠の％は自動処理から読める](project_ai_usage_tracking.md) — ★12/15有璽氏「何％で止める仕組みを」。✅大量処理は70%で停止に決定。usage_guard.py 作成中
 - [重い制作は消費の目安を先に](feedback_heavy_work_eats_usage_limit.md) — ★12/11有璽氏 金額でなく週の枠の％・モデル使い分け前提で出す。12/14 Robloxは1か所＋動画1本だけ再開→終わったら止めて消費を見る
