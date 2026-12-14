@@ -155,3 +155,10 @@ https://platform.claude.com/docs/en/about-claude/pricing
 2  閉じる機械に置いた cron             MacBookは夜必ず飛ぶ。★launchd を使う
 3  心拍の行が無い／名前が1文字違う      止まっても🔴が立たない＝止まったことすら分からない
 ```
+
+## ✅2026-12-15 実測：週の枠の％は自動処理から読める（「取れない」は古い）
+
+- `claude -p … --output-format stream-json --verbose` が `rate_limit_event` を返す。`unifiedWindows.seven_day.utilization`（例 0.48）と `resetsAt`。画面側は `get_usage` でも見える
+- mini の claude はプランの枠を使う（APIキー無し・追加課金オフ＝超えても課金されず止まる）。12/15 0:10 で48〜49%・リセット 12/18 2:00
+- ★有璽氏 12/15 0:10「クレジットを使いすぎるようなら、何％になった時点で止める、という仕組みを設計に入れてほしい」→ 共通部品 `~/.vivid-relay/usage_guard.py` を作成中（仮：65%で朝の報告に出す・70%で大量処理を停止・毎朝の定常は続ける。値は有璽氏の回答待ち）
+- ★claude -p は --safe-mode だけだと1回で約3万トークンの前置きがかかる（Haikuで換算$0.062）。件数の多い処理は前置きを減らしてから回す

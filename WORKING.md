@@ -118,6 +118,9 @@
 - 読む：個人議事録DB・テレアポ対応案件・受付メモ列・社内会議の議事録。書く：困りごとストックの新しい行と「同種の件数・最後に拾った日」だけ。書き込み口は保護者面談側の `komarigoto/komarigoto_write.py` を共用（こちらは書き換えない）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{komarigoto_daily.py,komarigoto_daily/}`
 
+### 【ビビ→ピタゴラス / mini 2026-12-15】使用率で大量処理を止める共通部品 `usage_guard.py`（新規）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{usage_guard.py,usage_guard/}`（使う側は import だけ）
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
