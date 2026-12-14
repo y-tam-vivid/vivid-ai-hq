@@ -100,7 +100,7 @@
 - ✅12/15 05:55 議事録GASの統合版を本番へ（013ce8ce3574・12/15 0時以降の社内会議から登録）。▶6:07の回と最初の社内会議を実物で確認。戻すときは先にGASで holdToProcessedBeforeRollback を実行→ `gas_giji_release_20261215_internal_rollback/` を push
 - ▶12/14 23:3x 仕分けカードの直し（自社の人の名で候補を探さない・「台帳に未登録・過去に○件」）を写し `meeting_sort/stage_20261214_known/` で作成中（有璽氏承認済み・本番 meeting_sort.py はステラ検査後に置換）
 - ▶12/14 23:3x ピタゴラス：議事録カードの相手探しの直し（自社の人を鍵から外す／台帳未登録の相手の過去件数／元の予定の題・メール）。写し `~/.vivid-relay/meeting_sort/stage_20261214_known/` だけ・本番 meeting_sort.py は触らない（置換はステラ検査後）
-- ▶12/14 23時 読み落とし4点を直し中 `calendar_link/stage_20261214_fix/`（12/15 12:20前に本番が目標・経緯は memory/project_calendar_customer_link.md 末尾）
+- ✅12/15 07:43 読み落とし4点の直しを本番へ（5b0d637f51e3／25ab717c95d6）。▶12:30の回を見る。戻し＝`_backups/calendar_link_20261215_stage13/`
 - ✅12/12 15:28 段1.2を本番へ（【】無しの商談・他社からの招待。calendar_link.py＝v2 046a15384852／party_resolver.py 15a1b2c53cdd）。段1へ戻す控え＝`_backups/calendar_link_20261212_stage12/` の3本。★既知の残りは `calendar_link/stage_20261212_desc/prod_build/反映手順書.md`。backfill は使う前に二重除去を通す直しが要る
 - ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。✅12/13・12/14 の4回成功を確認／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
 
