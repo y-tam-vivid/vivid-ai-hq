@@ -77,8 +77,9 @@
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
 
-### 【ピタゴラス / mini 2026-12-15】議事録GAS ②社内会議の新着取り込み（写し `gas_giji_work_20261215_internal/` のみ・本番/push/書き込みなし）
-- **★同じ対象に手をつけないでください**: `~/.vivid-relay/gas_giji_work_20261215_internal/`
+
+### 【ピタゴラス / mini 2026-12-15】議事録GAS 統合版の直し（ステラ不可10点・写し `gas_giji_work_20261215_internal/` のみ・本番/push/書き込みなし）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/gas_giji_work_20261215_internal/`・`gas_giji_release_20261215_internal/`
 
 ### 【ピタゴラス / mini 2026-12-09】架電件数の3者突き合わせ `sales_call_triangulate.py`（新規・読むだけ・cron/launchd無し）
 - 読む：SUBLINE置き場CSV・テレアポ表・KPIシート02。★書かない（シート/Notion/Slack）。出力は `~/.vivid-relay/sales_kpi/` のCSVのみ
@@ -99,6 +100,7 @@
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
 - ▶12/15朝：①8:00の後 B-0533 のNotionページを確かめて議事録7件を結ぶ（ジンベエ）②7:40〜12:20に予定の直し `stage_20261214_fix/prod_build/` を本番へ→12:30の回を見る ③議事録GASの題付け（写し `gas_giji_work_20261214_title/`）はステラ検査後に本番
+- ▶12/15 0:31 議事録GASの統合版は検査で不可→直し中（上のピタゴラスのブロック）。本番は160ca8b94e44のまま。③はこの統合版に含めた
 - ▶12/14 23:3x 仕分けカードの直し（自社の人の名で候補を探さない・「台帳に未登録・過去に○件」）を写し `meeting_sort/stage_20261214_known/` で作成中（有璽氏承認済み・本番 meeting_sort.py はステラ検査後に置換）
 - ▶12/14 23:3x ピタゴラス：議事録カードの相手探しの直し（自社の人を鍵から外す／台帳未登録の相手の過去件数／元の予定の題・メール）。写し `~/.vivid-relay/meeting_sort/stage_20261214_known/` だけ・本番 meeting_sort.py は触らない（置換はステラ検査後）
 - ▶12/14 23時 読み落とし4点を直し中 `calendar_link/stage_20261214_fix/`（12/15 12:20前に本番が目標・経緯は memory/project_calendar_customer_link.md 末尾）
