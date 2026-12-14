@@ -96,8 +96,6 @@
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
 - ▶12/15朝：①8:00の後 B-0533 のNotionページを確かめて議事録7件を結ぶ（ジンベエ）②7:40〜12:20に予定の直し `stage_20261214_fix/prod_build/` を本番へ→12:30の回を見る ③議事録GASの題付け（写し `gas_giji_work_20261214_title/`）はステラ検査後に本番
 - ▶12/14 23:3x 仕分けカードの直し（自社の人の名で候補を探さない・「台帳に未登録・過去に○件」）を写し `meeting_sort/stage_20261214_known/` で作成中（有璽氏承認済み・本番 meeting_sort.py はステラ検査後に置換）
-- ▶12/15 ピタゴラス：議事録GAS 保護者面談の歯止め `~/.vivid-relay/gas_giji_work_20261214_guard/`（小さい直し・push前）
-- ▶12/15 ピタゴラス：議事録GASの題付け（自社の人・自社名を counterpart に入れない）の直し `~/.vivid-relay/gas_giji_work_20261214_title/`。本番・clasp push は触らない。list `giji_self_name_20261214/`
 - ▶12/14 23:3x ピタゴラス：議事録カードの相手探しの直し（自社の人を鍵から外す／台帳未登録の相手の過去件数／元の予定の題・メール）。写し `~/.vivid-relay/meeting_sort/stage_20261214_known/` だけ・本番 meeting_sort.py は触らない（置換はステラ検査後）
 - ▶12/14 23時 読み落とし4点を直し中 `calendar_link/stage_20261214_fix/`（12/15 12:20前に本番が目標・経緯は memory/project_calendar_customer_link.md 末尾）
 - ✅12/12 15:28 段1.2を本番へ（【】無しの商談・他社からの招待。calendar_link.py＝v2 046a15384852／party_resolver.py 15a1b2c53cdd）。段1へ戻す控え＝`_backups/calendar_link_20261212_stage12/` の3本。★既知の残りは `calendar_link/stage_20261212_desc/prod_build/反映手順書.md`。backfill は使う前に二重除去を通す直しが要る
@@ -111,6 +109,10 @@
 - ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
 - ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
+
+### 【ビビ→ピタゴラス / mini 2026-12-15】困りごとストックの毎日の抽出 `komarigoto_daily`（新規・検査前は書かない）
+- 読む：個人議事録DB・テレアポ対応案件・受付メモ列・社内会議の議事録。書く：困りごとストックの新しい行と「同種の件数・最後に拾った日」だけ。書き込み口は保護者面談側の `komarigoto/komarigoto_write.py` を共用（こちらは書き換えない）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{komarigoto_daily.py,komarigoto_daily/}`
 
 ## MacBook セッション
 
