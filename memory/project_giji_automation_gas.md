@@ -50,3 +50,4 @@ metadata:
 
 ## ★地雷（12/8 ステラ2周目で発見）getPendingSheet は getActiveSheet
 - 議事録GASの getPendingSheet() は承認管理スプレッドシートの ss.getActiveSheet() を返す。★同じブックに insertSheet すると新シートがアクティブになり、処理済み判定・markAsProcessed・backlog が別シートを向く恐れ。★承認管理のブックにシートを足さない（記録は別ブックへ）。
+- 🔴2026-12-14 ステラの検査で判明：作業フォルダから `clasp push -f` すると、試験用の .js（先頭で require を使うもの）まで本番へ上がり、GAS全体が「require is not defined」で止まる。★送るのは専用フォルダから＝`.clasp.json`・`appsscript.json`・`コード.js` の3つだけを置き、`clasp status` の対象が2ファイルだけと見てから push。push の前後に別の空フォルダへ pull して sha1 を照合する。戻し用も同じ形で別フォルダに作る
