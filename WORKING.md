@@ -71,6 +71,7 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 - ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
+  ▶12/15 0時 この GAS の push は本セッション（営業管理 mini）に一本化。順番＝①題付け3点の直し→②これから先の社内会議のGeminiメモを登録・カード（有璽氏 12/14 23:58 承認・nottaと同じ会議は1件に）→③保護者面談の自動保存。本番＝160ca8b94e44
   ▶12/11 10:xx ピタゴラス追記（有璽氏12/11 9:37・9:39の方針）：作業フォルダの コード.js を「新着は毎時の定例を先に・過去分は別枠で3件ずつ（段階1=6/14〜／段階2=それ以前はプロパティで人が切替）・過去分だけ止めるスイッチ GEMINI_BACKFILL_ENABLED・進み具合シート gemini_進み具合」へ改修中。push前・ステラ検査待ち／clasp 再認証待ち。控え `_backups/gas_giji_20261211_since0614/`・差分 DIFF_backfill_design.diff・ステラ条件付き合格→v2で直し済み（DIFF_backfill_design_v2.diff・反映手順書_backfill.md は作業フォルダ）
   ✅12/14 23:08 上の版を本番へ（clasp login 済み・過去分ON・残り49件・3件/時）。▶00:07の回を確認→過去分が終わったらつるの確認
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
