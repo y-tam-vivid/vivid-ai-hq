@@ -97,7 +97,7 @@
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
 - ▶12/15朝：①8:00の後 B-0533 のNotionページを確かめて議事録7件を結ぶ（ジンベエ）②7:40〜12:20に予定の直し `stage_20261214_fix/prod_build/` を本番へ→12:30の回を見る ③議事録GASの題付け（写し `gas_giji_work_20261214_title/`）はステラ検査後に本番
-- ▶12/15 0:31 議事録GASの統合版は検査で不可→直し中（上のピタゴラスのブロック）。本番は160ca8b94e44のまま。③はこの統合版に含めた
+- ✅12/15 05:55 議事録GASの統合版を本番へ（013ce8ce3574・12/15 0時以降の社内会議から登録）。▶6:07の回と最初の社内会議を実物で確認。戻すときは先にGASで holdToProcessedBeforeRollback を実行→ `gas_giji_release_20261215_internal_rollback/` を push
 - ▶12/14 23:3x 仕分けカードの直し（自社の人の名で候補を探さない・「台帳に未登録・過去に○件」）を写し `meeting_sort/stage_20261214_known/` で作成中（有璽氏承認済み・本番 meeting_sort.py はステラ検査後に置換）
 - ▶12/14 23:3x ピタゴラス：議事録カードの相手探しの直し（自社の人を鍵から外す／台帳未登録の相手の過去件数／元の予定の題・メール）。写し `~/.vivid-relay/meeting_sort/stage_20261214_known/` だけ・本番 meeting_sort.py は触らない（置換はステラ検査後）
 - ▶12/14 23時 読み落とし4点を直し中 `calendar_link/stage_20261214_fix/`（12/15 12:20前に本番が目標・経緯は memory/project_calendar_customer_link.md 末尾）
