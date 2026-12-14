@@ -82,6 +82,7 @@
 - [読めないPDFがある](reference_md_to_pdf_docx.md) — 他社作のPDFは★3回で止め、画像か元ファイルをもらう
 - [商談スカウターと台帳](project_sales_minutes_integration.md) — 🔴顧客DBの関連議事録は全社DB向き＝顧客から辿れるのは1/507(12/7)
 - [Geminiメモの取り込み](reference_gemini_notes_not_ingested.md) — ✅12/14 23:08 新着優先＋過去分3件/時を本番で開始（過去分の残り49件・6/14〜）。段階2（それ以前）は人が決める
+- [社内の面談は機微なら登録前に毎回聞く](reference_gemini_notes_not_ingested.md) — ★12/15有璽氏。社内会議のGeminiメモも取り込む(12/8の対象外を変更)
 - [予定の時点で顧客に結ぶ](project_calendar_customer_link.md) — ✅12/9 16:2x本番(launchd com.vivid.calendar-link 7:30/12:30・つる/ステラ/ドーベルマン条件付き可)。初回 高2・台帳に無い3・カード0。止めるは calendar_link/STOP
 - [予定の相手確認は週2回にまとめる](project_calendar_customer_link.md) — ★12/9有璽氏。週1で翌週分＋前日夕に翌日分。一括OK＋迷う/無い/同じ相手かだけ個別。毎日は出さない
 - [商談の予定は詳細欄の「児童」等で外さない](project_calendar_customer_link.md) — ★12/12有璽氏。題名が商談・提案・打ち合わせ＋会社名か施設名のとき。【】無しの商談・他社からの招待も見極める(✅15:28本番・招待は必ず聞く)。保護者・利用者個人は従来どおり外す。✅12/12 13:06 詳細欄の照合を本番へ（ネット検索は段2で後日）
