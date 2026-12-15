@@ -120,6 +120,7 @@
 - [名前と日付の付け方](reference_drive_placement_rules.md) — ★日付は実際の作成日（整理日でない）／★中身を見てから名前を付ける(10/14)
 - [議事録は移しても元にショートカット](reference_drive_placement_rules.md) — ★12/9有璽氏。AIが議事録として拾えるよう元の議事録フォルダにDriveショートカットを残す。作るのはDrive API（コネクタ不可）
 - [共有ドライブへフォルダはmvで移せない](reference_drive_placement_rules.md) — ★12/8 Drive for desktopはmv成功後に元へ戻す(UNIMPLEMENTED)。ファイルは可＝同名フォルダを作り1件ずつ移す。★Drive APIでも同じく不可(12/9 403)。.gdocはfind -type fに出ない
+- [制度資料はFUKU-CHIの98_参考資料/制度資料/<制度名>](reference_drive_placement_rules.md) — ★12/15有璽氏。就労B型を移済。同じ共有ドライブ内ならフォルダごとmvで通る(実測)
 - [自己分析の診断は_機微に時系列で足す](reference_self_analysis_diagnosis_archive.md) — ★12/9有璽氏。脳傾向性診断は定期受診→新しい結果・派生は上書きせず日付付きで同フォルダへ。掛け合わせて分析
 - [経営企画室は中身で分ける・個人は2つに分ける](reference_drive_placement_rules.md) — ★12/12有璽氏。自分だけ＝マイドライブ00_個人が正本＋会社側はショートカット（題名は可・中身は不可）
 - [空フォルダは1つの箱へまとめる](reference_drive_placement_rules.md) — ★12/12有璽氏。AIは消さない。中身0件を確かめて箱へ→有璽氏が箱ごと削除
