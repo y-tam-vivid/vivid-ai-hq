@@ -26,3 +26,4 @@
 - [ナレッジ設計ページ](reference_notion_knowledge_design.md) — Drive住み分け・命名(事業×法人)の協議ハブ
 - [Notion MCPの読み取り制約](reference_notion_mcp_read_limits.md) — ★404の切り分けは/v1/search／DBテンプレはAPI経由で効かない／実データはview mode／**★書く側も壊れる。プロパティ値がMarkdown解釈され`*/5`と`foo_bar.py`が化ける＝REST API直で書き、fetchで読み返す**
 - [リンク共有は配下に効く](reference_link_sharing_inherits_everywhere.md) — 機微の置き場は共有設定／Notion公開はpublic_urlで数えられる(現在0件)
+- [個人議事録DBは本文が無い](reference_personal_minutes_db_no_body.md) — ★行の本文0字・要約だけ（12/15実測）。中身は元ファイルリンクから読む
