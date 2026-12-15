@@ -73,3 +73,4 @@ metadata:
 - ✅12/16 8:40 有璽氏カードA：本物のDriveで架空1件の試し（parentTestSaveOnce）を許可。スイッチは試しの間だけ入れ、終わったら必ず切る／架空データに実在の名前・内容を入れない／保存先・権限・名前が他に出ていないか・ログは番号だけかを報告し、消すファイルの場所を示す。消すのは有璽氏。▶ピタゴラスが実施
 - 🔴12/16 8:5x mini の clasp 認証切れ（clasp pull が invalid_grant / invalid_rapt）。本番GASの定時実行は止まらないが、push・pull・clasp run は有璽氏の clasp login（miniのブラウザで1回）まで不可。架空1件の試しはここで止めている（Driveにもプロパティにも未作成）。本番は 9a8b1673（12/15 9:27 push後のpullで一致確認済み）で parentTestSaveOnce を含む
 - ✅12/16 8:50 有璽氏が mini で clasp login（clasp pull 通る・本番 9a8b1673）。架空1件の試しを再開（ピタゴラス）。★clasp の認証切れは invalid_rapt＝Workspace の再認証ポリシー（推定）。前回 login 12/14 夜→12/16 朝に切れた
+- ▶12/16 9:0x 架空1件の試しは途中で止めた：①制限フォルダの中の子フォルダ「_試験_20261216」（1BPiElkmdXkkS_JdwAE6HeZj7LsX-9uqI・空）は inheritedPermissionsDisabled=false＝コードの検査（フォルダ自身が制限）で拒まれる ②clasp run は NOT_FOUND（API実行のデプロイ無し）＝プロパティ設定・実行はエディタの手作業。▶(a) 有璽氏が子フォルダを「アクセスを制限」→エディタで実行、で進める案を有璽氏へ
