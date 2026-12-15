@@ -124,6 +124,7 @@
 - [自己分析の診断は_機微に時系列で足す](reference_self_analysis_diagnosis_archive.md) — ★12/9有璽氏。脳傾向性診断は定期受診→新しい結果・派生は上書きせず日付付きで同フォルダへ。掛け合わせて分析
 - [経営企画室は中身で分ける・個人は2つに分ける](reference_drive_placement_rules.md) — ★12/12有璽氏。自分だけ＝マイドライブ00_個人が正本＋会社側はショートカット（題名は可・中身は不可）
 - [空フォルダは1つの箱へまとめる](reference_drive_placement_rules.md) — ★12/12有璽氏。AIは消さない。中身0件を確かめて箱へ→有璽氏が箱ごと削除
+- [ドライブ格納ルールは全AI共通](reference_drive_placement_rules.md) — ★12/15有璽氏。正本はNotion全社ルール。miniは~/.claude/CLAUDE.mdに節を追加済・MacBookは未
 - [7月の命名規約・組織マスターは正解でない](feedback_july_naming_rules_not_authoritative.md) — ★12/15有璽氏。名前は毎回検証・部門コードは目安で最新化が要る
 - [2つの版の正は日付と中身で](reference_drive_placement_rules.md) — ★「共有で作業中」は新しさの根拠でない。更新日時で比べる
 - [機微の線は不利益の有無](feedback_confidential_two_layer_rule.md) — ★個人情報かでなく、外へ出て誰が困るかで決める
