@@ -120,6 +120,10 @@
 ### 【ビビ→ピタゴラス / mini 2026-12-15】使用率で大量処理を止める共通部品 `usage_guard.py` ── ✅12/15 検査合格・import可
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{usage_guard.py,usage_guard/}`（使う側は import だけ）
 
+### 【ビビ / mini 2026-12-15】Obsidian⇄Notion同期の再開（Notion優先へ作り替え）── ✅02/03の179行を新しい目印へ書き換え済み（17:47）／▶有璽氏の答え待ち（03選別シート・[x]8行・03に出す条件）→ピタゴラスへ直し依頼
+- launchd com.vivid.notion-focus-sync は止めたまま（12/1〜）。控え `_backups/focus/*_20261215-174730_before_rename179.md`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_focus_sync.py,notion_focus_sync_state.json}`・launchd com.vivid.notion-focus-sync・02/03の目印
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件

@@ -138,7 +138,7 @@
 - [シェルは全角の直前で落ちる](reference_shell_fullwidth_paren_breaks_var.md) — 変数は${VAR}。★埋め込みPythonは取り出してpy_compile
 - [Obsidian Core_Brainが動的正本](project_obsidian_core_brain.md) — 00_Systemを毎ターン@import／10_Skills_RepositoryはSync対象外
 - [ツールの使い分け](project_tool_roles_and_adoption.md) — Obsidian=机・Notion=本棚。★有璽氏が普段見るのはObsidian（10/8）
-- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/1 18時 一時停止中。消失の元＝人が02を打った端末(スマホ濃厚)が古い中身ごと保存。ガード通知は1回きり
+- [Current_Focus⇄Notion同期](project_notion_focus_sync.md) — ★12/15有璽氏 タスクはNotionが正・Obsidianは写し(9/25の分担を置換)。★12/15 人の一時停止のまま(12/1〜)・案1/2未実装。再開すると取り込み503件で03が560行に。12/9の承認は顧客DB同期の話で別物。★取り込みA案(12/15)・有璽氏の入口はNotion(Claude経由)。🔴12/3に名前の型で作り直し→02/03の180行が古いページを指す。▶03選別シート＋02/03書き換え案(01_Inbox)の答え待ち
 - [[x]が消えない＝目印の重複](project_notion_focus_sync.md) — ★同期が同名の新行へ既存の目印を付けていた。10/27修正・両行凍結
 - [仮称を識別子に入れない](reference_provisional_name_isolate_identifiers.md) — 識別子は役割で付ける。置換は数えてから
 - [CanvaコネクタはTeamsで繋がっている](reference_canva_connector_team_plan.md) — ✅12/10 有璽氏が繋ぎ直し済み（ブランドキット1件見える）。0件に戻ったら Canvaでチームを切替→claude.aiで繋ぎ直す。★投稿画像はブランドのデザインシステムで（ふくち。DS／119番CI・VI・正はDrive）＋写真に近い画像を敷く（OW HPのブログのアイキャッチが見本）
