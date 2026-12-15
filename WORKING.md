@@ -113,11 +113,11 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
 - ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
 
-### 【ビビ→ピタゴラス / mini 2026-12-15】困りごとストックの毎日の抽出 `komarigoto_daily`（新規・検査前は書かない）
+### 【ビビ→ピタゴラス / mini 2026-12-15】困りごとストックの毎日の抽出 `komarigoto_daily` ── ✅launchd 毎朝8:20／▶初回の確認・過去分の試し
 - 読む：個人議事録DB・テレアポ対応案件・受付メモ列・社内会議の議事録。書く：困りごとストックの新しい行と「同種の件数・最後に拾った日」だけ。書き込み口は保護者面談側の `komarigoto/komarigoto_write.py` を共用（こちらは書き換えない）
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{komarigoto_daily.py,komarigoto_daily/}`
 
-### 【ビビ→ピタゴラス / mini 2026-12-15】使用率で大量処理を止める共通部品 `usage_guard.py`（新規）
+### 【ビビ→ピタゴラス / mini 2026-12-15】使用率で大量処理を止める共通部品 `usage_guard.py` ── ✅12/15 検査合格・import可
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{usage_guard.py,usage_guard/}`（使う側は import だけ）
 
 ## MacBook セッション
