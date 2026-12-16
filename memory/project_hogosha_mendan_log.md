@@ -74,3 +74,7 @@ metadata:
 - 🔴12/16 8:5x mini の clasp 認証切れ（clasp pull が invalid_grant / invalid_rapt）。本番GASの定時実行は止まらないが、push・pull・clasp run は有璽氏の clasp login（miniのブラウザで1回）まで不可。架空1件の試しはここで止めている（Driveにもプロパティにも未作成）。本番は 9a8b1673（12/15 9:27 push後のpullで一致確認済み）で parentTestSaveOnce を含む
 - ✅12/16 8:50 有璽氏が mini で clasp login（clasp pull 通る・本番 9a8b1673）。架空1件の試しを再開（ピタゴラス）。★clasp の認証切れは invalid_rapt＝Workspace の再認証ポリシー（推定）。前回 login 12/14 夜→12/16 朝に切れた
 - ▶12/16 9:0x 架空1件の試しは途中で止めた：①制限フォルダの中の子フォルダ「_試験_20261216」（1BPiElkmdXkkS_JdwAE6HeZj7LsX-9uqI・空）は inheritedPermissionsDisabled=false＝コードの検査（フォルダ自身が制限）で拒まれる ②clasp run は NOT_FOUND（API実行のデプロイ無し）＝プロパティ設定・実行はエディタの手作業。▶(a) 有璽氏が子フォルダを「アクセスを制限」→エディタで実行、で進める案を有璽氏へ
+- ✅12/16 15:55 有璽氏が試験フォルダ「_試験_20261216」に「アクセスを制限」を入れた（画面写し）。▶ピタゴラスが inheritedPermissionsDisabled を実測→架空メモ作成→番号2つと手順を有璽氏へ
+- ✅12/16 16:0x 試験フォルダ inheritedPermissionsDisabled=true・権限は有璽氏のみを実測。架空メモ 1WQ2qwcE27H-wo6w0LU636fHA3iKxEW8AL8SuspoFEOo（マイドライブ直下）。▶有璽氏がエディタでプロパティ2つ→parentTestSaveOnce→parentTestCleanup
+- ✅12/16 16:04 有璽氏がエディタで手順3（parentTestSaveOnce）と4（parentTestCleanup）を実行し「両方とも問題なかった」。▶ピタゴラスが保存先・制限・名前の漏れ・プロパティの戻り・元メモ不変を実測中
+- ✅12/16 16:1x 架空1件の試しの実測：試験フォルダに4つ（M0001の記録・原本の写し・管理表1行（名前なし）・対応表は空）・権限は有璽氏のみ・名前は試験フォルダの外に無し（Drive全文検索・Slack・Notion）・元メモ不変。未確認＝プロパティの戻り（有璽氏が画面で見る）・処理済み等シートの個別確認。★お名前は「不明」扱い（架空の書き方では拾わず番号だけ）。▶有璽氏に試験フォルダと架空メモを消してもらう。本番化は入口フォルダ（12/18以降）の後
