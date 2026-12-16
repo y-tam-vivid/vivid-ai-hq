@@ -153,6 +153,7 @@
 - [芽育ラボの応募](project_orangeworks_portfolio_site.md) — ★11/25 承認60件が未送信(送りが人の一言待ち)。有璽氏:数を増やす・全自動可
 - [こどもSの顔隠しはにこにこスタンプ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 ぼかし廃止→face_stamps.py smile・手で読んだ顔枠×0.83（restamp_all.py）
 - [こどもSの期限切れ告知は【受付終了】へ](project_minamikawachi_kodomo_station_site.md) — ★12/1有璽氏 消さず終了のお知らせに書き換え・New外す（v67）
+- [こどもSの本番フォルダと反映](project_minamikawachi_kodomo_station_site.md) — ★12/17 本番=demo-v68(手差替・build再実行で消える)/?tは410
 - [HPの予約公開はfromで](project_minamikawachi_kodomo_station_site.md) — ★こどもS 記事に公開時刻fromを持たせ時刻前は非表示（miniのVercel鍵切れ12/1）。番号news-Nは外部リンク済みなら動かさない
 - [こどもSのプレスリリースは一覧に集約](project_minamikawachi_kodomo_station_site.md) — ★12/1 Artifact KffnPZXu＝PR TIMES全件を配信日順・下書き内包。新しい下書きはここへ足す
 - [ふくち。ニュースは見た目まで見せてから](reference_group_blogs_and_cms.md) — ★12/3有璽氏。日付は出来事に合わせ有璽氏が決める。画像の中の日付も直す
