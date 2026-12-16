@@ -73,3 +73,4 @@ metadata:
 - ✅12/16 8:4x 有璽氏カードA：重複3件（8/28・9/30・12/11）の取込側ページをNotionのゴミ箱へ入れた。読み直しで ゴミ箱3／相手3件は残る／9/2の組は両方残る を確認。控え _backups/pastint_dup3_before_20261216.json
 - ✅12/16 8:52 有璽氏カードB：clasp が切れにくくなるよう、自社 Google Cloud に社内向けの専用の鍵（OAuthクライアント）を作る準備を進めてよい。会社全体の Workspace 設定は変えない。範囲はスクリプト編集に必要な分だけ。画面操作・ログインは有璽氏の手（手順を短く渡す）。保護者面談の架空1件の試しを先に終える
 - ✅12/16 16:3x clasp専用の鍵：原因は clasp 既定スコープに cloud-platform・service.management・logging.read（Cloud系）が入るため Workspace の Google Cloud 再認証が効く（推定・公式にスコープ一覧なし）。案＝内部の専用OAuthクライアント＋ --use-project-scopes で script.projects/script.deployments/userinfo.email の3つだけ。準備済み：~/clasp_login_work（login専用の仮フォルダ）・控え ~/.clasprc.json.bak_20261216。▶有璽氏がCloud Consoleで作成→JSONをダウンロード→miniでlogin。第2案（管理コンソールで信頼済み）は会社全体設定なので要追加承認
+- ✅12/16 17:1x 有璽氏がCloud Consoleで専用OAuthクライアント（デスクトップ・内部）を作成。JSONを ~/.vivid-relay/secrets/clasp_client.json（600）へ移した。▶有璽氏がminiで login 1行→12/17 に clasp pull が通るかで切れにくさを確かめる。戻し＝cp -p ~/.clasprc.json.bak_20261216 ~/.clasprc.json
