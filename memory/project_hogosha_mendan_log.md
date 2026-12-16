@@ -75,3 +75,4 @@ metadata:
 - ✅12/16 8:50 有璽氏が mini で clasp login（clasp pull 通る・本番 9a8b1673）。架空1件の試しを再開（ピタゴラス）。★clasp の認証切れは invalid_rapt＝Workspace の再認証ポリシー（推定）。前回 login 12/14 夜→12/16 朝に切れた
 - ▶12/16 9:0x 架空1件の試しは途中で止めた：①制限フォルダの中の子フォルダ「_試験_20261216」（1BPiElkmdXkkS_JdwAE6HeZj7LsX-9uqI・空）は inheritedPermissionsDisabled=false＝コードの検査（フォルダ自身が制限）で拒まれる ②clasp run は NOT_FOUND（API実行のデプロイ無し）＝プロパティ設定・実行はエディタの手作業。▶(a) 有璽氏が子フォルダを「アクセスを制限」→エディタで実行、で進める案を有璽氏へ
 - ✅12/16 15:55 有璽氏が試験フォルダ「_試験_20261216」に「アクセスを制限」を入れた（画面写し）。▶ピタゴラスが inheritedPermissionsDisabled を実測→架空メモ作成→番号2つと手順を有璽氏へ
+- ✅12/16 16:0x 試験フォルダ inheritedPermissionsDisabled=true・権限は有璽氏のみを実測。架空メモ 1WQ2qwcE27H-wo6w0LU636fHA3iKxEW8AL8SuspoFEOo（マイドライブ直下）。▶有璽氏がエディタでプロパティ2つ→parentTestSaveOnce→parentTestCleanup
