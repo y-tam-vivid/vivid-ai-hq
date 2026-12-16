@@ -119,3 +119,4 @@
 - [判断は対象を名前で並べて聞く](feedback_name_the_targets_when_asking.md) — 「今回登録した分」等の指示語だけで聞かない（10/3）
 - [「一旦」の承認は恒久ではない](feedback_provisional_approval_is_not_final.md) — ★10/13 有璽氏。出してよいかと★何が来たら変わるかを一緒に記録／WORKINGから消さない
 - [正規表現の範囲が他の行を食う](reference_regex_range_ate_other_sessions_blocks.md) — ★10/13 HTMLでも2回。範囲指定で置換しない＝完全一致でcount==1／置いた後に数を出す
+- [採点は伏せて混ぜる](feedback_blind_score_model_tests.md) — ★モデル下げの試験は作った担当が採点しない（12/15 作った側76%→伏せて63%）。出力の上限はコードで守る

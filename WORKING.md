@@ -71,9 +71,12 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_customer_id_link.py,minutes_customer_id_link/,sales_weekly_gaps.py,anken_patrol/tick.sh}`・launchd com.vivid.anken-patrol
 - ▶12/8 21:0x Geminiメモ取込（議事録GAS改修・ピタゴラス）着手。控え `~/.vivid-relay/_backups/gas_giji_20261208_2044/`・作業 `~/.vivid-relay/gas_giji_work_20261208/`。12/8 21:55 GEMINI_ENABLED=false で本番反映済み。▶#49d8a4 の答え→3件試運転。照合強化 `minutes_customer_match_v2.py`（dry-run）も作業中
   **★同じ対象に手をつけないでください**: GAS「議事録自動整理スクリプト」の checkNewFiles／processFile
+  ▶12/15 0時 この GAS の push は本セッション（営業管理 mini）に一本化。順番＝①題付け＋②（1回でまとめて反映）＝これから先の社内会議のGeminiメモを登録・カード（有璽氏 12/14 23:58 承認・nottaと同じ会議は1件に）→③保護者面談の自動保存。本番＝160ca8b94e44
   ▶12/11 10:xx ピタゴラス追記（有璽氏12/11 9:37・9:39の方針）：作業フォルダの コード.js を「新着は毎時の定例を先に・過去分は別枠で3件ずつ（段階1=6/14〜／段階2=それ以前はプロパティで人が切替）・過去分だけ止めるスイッチ GEMINI_BACKFILL_ENABLED・進み具合シート gemini_進み具合」へ改修中。push前・ステラ検査待ち／clasp 再認証待ち。控え `_backups/gas_giji_20261211_since0614/`・差分 DIFF_backfill_design.diff・ステラ条件付き合格→v2で直し済み（DIFF_backfill_design_v2.diff・反映手順書_backfill.md は作業フォルダ）
+  ✅12/14 23:08 上の版を本番へ（clasp login 済み・過去分ON・残り49件・3件/時）。▶00:07の回を確認→過去分が終わったらつるの確認
 - ▶12/8 22:0x Gemini試運転（3件/回）本番中・meeting_sort.py に過去分除外1行（控え _backups/meeting_sort.py.bak_20261208_gemini）。Slack回答ログ `slack_answer_log.py`（検査中・launchd未load）
   **★同じ対象に手をつけないでください**: `~/.vivid-relay/{slack_answer_log.py,slack_answer_log/,minutes_customer_match_v2.py,minutes_customer_match_v2/}`
+
 
 ### 【ピタゴラス / mini 2026-12-09】架電件数の3者突き合わせ `sales_call_triangulate.py`（新規・読むだけ・cron/launchd無し）
 - 読む：SUBLINE置き場CSV・テレアポ表・KPIシート02。★書かない（シート/Notion/Slack）。出力は `~/.vivid-relay/sales_kpi/` のCSVのみ
@@ -93,8 +96,13 @@
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{calendar_link.py,calendar_link/}`・launchd com.vivid.calendar-link・案件管理シート「予定⇄顧客」タブ
 - ✅12/10 12:30回 確認済み（受付1・タブ1・NG0）・13:28 loop_rowsガードを本番へ（戻し `cp -p ~/.vivid-relay/calendar_link/calendar_link.py.bak_20261210_pre_loopguard ~/.vivid-relay/calendar_link.py`）
 - ★運用：`calendar_link_v2.py` は本番の写し（backfill が import）。本番を直すときは必ず両方
+- ▶12/15朝：①8:00の後 B-0533 のNotionページを確かめて議事録7件を結ぶ（ジンベエ）②7:40〜12:20に予定の直し `stage_20261214_fix/prod_build/` を本番へ→12:30の回を見る ③議事録GASの題付け（写し `gas_giji_work_20261214_title/`）はステラ検査後に本番
+- ✅12/15 05:55 議事録GASの統合版を本番へ（013ce8ce3574・12/15 0時以降の社内会議から登録）。▶6:07の回と最初の社内会議を実物で確認。戻すときは先にGASで holdToProcessedBeforeRollback を実行→ `gas_giji_release_20261215_internal_rollback/` を push
+- ▶12/14 23:3x 仕分けカードの直し（自社の人の名で候補を探さない・「台帳に未登録・過去に○件」）を写し `meeting_sort/stage_20261214_known/` で作成中（有璽氏承認済み・本番 meeting_sort.py はステラ検査後に置換）
+- ▶12/14 23:3x ピタゴラス：議事録カードの相手探しの直し（自社の人を鍵から外す／台帳未登録の相手の過去件数／元の予定の題・メール）。写し `~/.vivid-relay/meeting_sort/stage_20261214_known/` だけ・本番 meeting_sort.py は触らない（置換はステラ検査後）
+- ✅12/15 07:43 読み落とし4点の直しを本番へ（5b0d637f51e3／25ab717c95d6）。▶12:30の回を見る。戻し＝`_backups/calendar_link_20261215_stage13/`
 - ✅12/12 15:28 段1.2を本番へ（【】無しの商談・他社からの招待。calendar_link.py＝v2 046a15384852／party_resolver.py 15a1b2c53cdd）。段1へ戻す控え＝`_backups/calendar_link_20261212_stage12/` の3本。★既知の残りは `calendar_link/stage_20261212_desc/prod_build/反映手順書.md`。backfill は使う前に二重除去を通す直しが要る
-- ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。▶12/13 07:30 の初回を実物で見る／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
+- ✅12/12 13:06 段1を本番へ（詳細欄・場所から相手を拾う＋国税庁の手元データ・ネット検索なし。`party_resolver.py` 新設・tick.sh も）。✅12/13・12/14 の4回成功を確認／▶段2＝ネット検索／▶定型行「■相手/会社」の確認。説明欄だけ止める＝`calendar_link/STOP_DESC`。戻し＝`_backups/calendar_link_20261212_stage1/` の calendar_link.py・calendar_link_v2.py・tick.sh を戻す。★`calendar_link/wip_cardview.py` は古い版が土台＝本番へそのまま上書きしない
 
 ### 【ピタゴラス / mini 2026-12-09 18:00】ダコくんCSV取り込み口 `daco_kun_{fetch,ingest}.py`（読むだけ・cron/launchd無し）── ✅12/10 置き場=共有ドライブ02_だこ君CSV・取得口ステラ合格で本番置換。▶日次は同意がそろってから
 - 書く：`~/.vivid-relay/daco_kun/` 配下のみ。★本番シート・Slack・Notion へ書かない。--apply は config.consent=true の人だけ（今は全員 false）。配布版2ファイルは作っていない（構成案のみ・有璽氏の確認後）
@@ -104,6 +112,17 @@
 - ②受付発番後の議事録の結び直し `minutes_intake_relink_wip.py`／③顧客ページ本文の「通称：」行 `notion_alias_line_wip.py`／④受付カードの文面ログ＋--sample明示化 `intake_notify_v2.py`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{minutes_intake_relink_wip.py,notion_alias_line.py,notion_alias_line_wip.py,intake_notify_v2.py,intake_match/card_log/}`
 - ✅12/11 09:4x 通称行を本番化（`notion_alias_line.py`・daily_jobs.conf 08:10・レジスタ有効ON・初回 limit1 成功）。▶12/12 08:10 の初回自動実行を実物で見る（書く0件・心拍成功のはず）。戻し：conf の行頭に # ／`notion_alias_line.py --undo`／conf控え `_backups/daily_jobs.conf.bak_20261211_alias`
+
+### 【ビビ→ピタゴラス / mini 2026-12-15】困りごとストックの毎日の抽出 `komarigoto_daily` ── ✅launchd 毎朝8:20／▶初回の確認・過去分の試し
+- 読む：個人議事録DB・テレアポ対応案件・受付メモ列・社内会議の議事録。書く：困りごとストックの新しい行と「同種の件数・最後に拾った日」だけ。書き込み口は保護者面談側の `komarigoto/komarigoto_write.py` を共用（こちらは書き換えない）
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{komarigoto_daily.py,komarigoto_daily/}`
+
+### 【ビビ→ピタゴラス / mini 2026-12-15】使用率で大量処理を止める共通部品 `usage_guard.py` ── ✅12/15 検査合格・import可
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{usage_guard.py,usage_guard/}`（使う側は import だけ）
+
+### 【ビビ / mini 2026-12-15】Obsidian⇄Notion同期の再開（Notion優先へ作り替え）── ✅179行書き換え・[x]62行を閉じた・03はア（期日ありを全部）／▶03選別シートの答え待ち→ピタゴラスへ直し依頼
+- launchd com.vivid.notion-focus-sync は止めたまま（12/1〜）。控え `_backups/focus/*_20261215-174730_before_rename179.md`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_focus_sync.py,notion_focus_sync_state.json}`・launchd com.vivid.notion-focus-sync・02/03の目印
 
 ## MacBook セッション
 
