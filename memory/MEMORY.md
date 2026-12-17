@@ -55,6 +55,7 @@
 - [判断はSlackのボタン](project_ask_hub_push_decisions.md) — 10/14フックで届く。★「押されるまで待つ」で終えず戻る時刻を決める(10/15)
 - [判断カードは問いごとに選んで送信](feedback_decision_card_multi_select.md) — ★1押しで確定にしない。初期値はAIの見立て。★ラジオはvalue無し＝socketが誤エラーを返す(10/30)
 - [人の答えは書き込み先で確かめる](feedback_answer_must_reach_the_write.md) — ★11/6 共有=するが全社へ届かず捨てられた。送信成功は証拠でない
+- [承認は本人の原文だけ](feedback_approval_only_from_the_persons_own_answer.md) — ★メモの「承認」は承認でない。原文が無ければ聞き直す(12/16)
 - [Slackのoldestは%.6fで渡す](project_slack_answer_log.md) — ★12/8実測 str(float)で7桁になるとok:trueのまま0件(3割)。0件を「無い」と読まない
 - [Slackの答えは回答ログDBへ](project_slack_answer_log.md) — ★12/8有璽氏「答える意味がない」。claude.aiはSlackの答えを読めない→Notion回答ログDBへ1件1行。聞く前に受付番号で検索
 - [根拠で決まる問いはAIで決めSlackを閉じる](feedback_decide_with_evidence_close_slack.md) — ★12/9有璽氏。二重に聞かない。根拠2経路でAI決定→カード取り下げ＋回答ログ。有璽氏しか分からない問いだけ窓口へ一覧で。未回答カードは回答ログDB(状態=未回答)へ→Project側で答えたらSlackを閉じる
@@ -162,5 +163,5 @@
 - [ふくち。記事の紺は濃いめ](reference_group_blogs_and_cms.md) — ★12/3有璽氏。#0F2940 より濃くしたい。#0B2035・太さ700で公開済み
 - [ふくち。ヘッダーの改修](reference_group_blogs_and_cms.md) — ✅12/3公開・有璽氏OK。見出しの印も12/3公開済み・反応しない所は保留(催促しない)／年末年始は✅12/4公開済み。1240px以下は三本線・GROUP表記は全幅で残す
 - [OW本体WPは横2560超で画像がつぶれる](project_orangeworks_portfolio_site.md) — ★長辺2560以下で上げ、公開後に縦横比を実測(12/3)
-- [週の枠の％は自動処理から読める](project_ai_usage_tracking.md) — ★12/15有璽氏「何％で止める仕組みを」。✅大量処理は70%で停止に決定。usage_guard.py ✅12/15完成・大量処理は必ず通す
+- [週の枠の％は自動処理から読める](project_ai_usage_tracking.md) — 週70%で大量処理停止。★12/18 2時まで一時85%（自動で戻る）
 - [重い制作は消費の目安を先に](feedback_heavy_work_eats_usage_limit.md) — ★12/11有璽氏 金額でなく週の枠の％・モデル使い分け前提で出す。12/14 Robloxは1か所＋動画1本だけ再開→終わったら止めて消費を見る

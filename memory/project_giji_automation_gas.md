@@ -75,3 +75,4 @@ metadata:
 - ✅12/16 16:3x clasp専用の鍵：原因は clasp 既定スコープに cloud-platform・service.management・logging.read（Cloud系）が入るため Workspace の Google Cloud 再認証が効く（推定・公式にスコープ一覧なし）。案＝内部の専用OAuthクライアント＋ --use-project-scopes で script.projects/script.deployments/userinfo.email の3つだけ。準備済み：~/clasp_login_work（login専用の仮フォルダ）・控え ~/.clasprc.json.bak_20261216。▶有璽氏がCloud Consoleで作成→JSONをダウンロード→miniでlogin。第2案（管理コンソールで信頼済み）は会社全体設定なので要追加承認
 - ✅12/16 17:1x 有璽氏がCloud Consoleで専用OAuthクライアント（デスクトップ・内部）を作成。JSONを ~/.vivid-relay/secrets/clasp_client.json（600）へ移した。▶有璽氏がminiで login 1行→12/17 に clasp pull が通るかで切れにくさを確かめる。戻し＝cp -p ~/.clasprc.json.bak_20261216 ~/.clasprc.json
 - ✅12/16 17:14 有璽氏が専用の鍵で clasp login（3スコープのみ表示）。私が clasp pull で本番 9a8b1673bad3 を取得＝新しい鍵で通る。▶12/17 朝に pull が通るか（切れにくさの確認）
+- 12/17 朝 clasp 専用の鍵の確認：✅ pull 成功（12/16 17:14 のログインから約15時間後・切れず）。コード.js 先頭12文字 9a8b1673bad3＝12/16 時点の本番と同じ。Slack DMへ報告済み
