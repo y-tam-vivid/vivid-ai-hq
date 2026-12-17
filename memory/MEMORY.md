@@ -165,3 +165,6 @@
 - [OW本体WPは横2560超で画像がつぶれる](project_orangeworks_portfolio_site.md) — ★長辺2560以下で上げ、公開後に縦横比を実測(12/3)
 - [週の枠の％は自動処理から読める](project_ai_usage_tracking.md) — 週70%で大量処理停止。★12/18 2時まで一時85%（自動で戻る）
 - [重い制作は消費の目安を先に](feedback_heavy_work_eats_usage_limit.md) — ★12/11有璽氏 金額でなく週の枠の％・モデル使い分け前提で出す。12/14 Robloxは1か所＋動画1本だけ再開→終わったら止めて消費を見る
+- [停止線はその時の残りで動く](feedback_heavy_work_eats_usage_limit.md) — ★12/17有璽氏 Robloxは今回90%まで可（恒久でない）
+- [改善点はログに残して次へ](feedback_keep_improvement_backlog.md) — ★12/17有璽氏 作った物ごとに記録・余力で直す。南禅寺は直し1回で次へ
+- [Robloxの作成物は番号フォルダへ](project_roblox_artifact_storage.md) — ★12/17有璽氏 恒久。画像・動画・MDを京都NN/共通NNに格納。区切りごとに触った場所番号を報告・旧動画の移動は承認待ち
