@@ -476,3 +476,13 @@ metadata:
 - ★2026-12-01 フードパントリーのリリースを PR TIMES で★予約配信（release_id=8・2026-12-04 10:00・ボランティア主要メディア169件・メールのみ・本文に画像4枚・本文39行を原稿とハッシュで一致確認）。公開URL https://prtimes.jp/main/html/rd/p/000000008.000184772.html
 - ★同日 HP v68＝お知らせ「フードパントリーのプレスリリースを配信しました」を★from（公開時刻）付きで公開。時刻前は一覧・トップに出ない（news.html の live フィルタ・index.html の news[].filter）。★mini の Vercel 鍵が切れている（12/1 whoami: token not valid）＝時刻指定の再デプロイ経路が無いための形。★PR本文が news-0 にリンク済みなので新記事は news-1 に入れた（番号を動かさない）
 - ★2026-12-01 有璽氏「プレスリリースの下書きを一つに統合・配信日から選べて出力できるように」→ ★プレスリリース一覧 https://claude.ai/artifact/KffnPZXuu2qjAjt67msEQU （PR TIMESの6本を配信日順・状態/年/キーワード絞り込み・下書き4本を内包・入稿テキスト.txt/CSV保存は downloads capability・印刷）。元の下書き3ページ（UN8Z8A4u／YRLgMkPz／PC6rzXLS）は残置。★新しいリリースの下書きはこの一覧へ足す（組み立ては scratchpad の build.py＝ROWS と DRAFTS に1行ずつ）
+
+## 2026-12-17 12/16公開分（もちつき報告・お知らせ2本）を本番反映
+- ★公開フォルダは `~/kodomo-station-demo-vNN`（build_site.py は出力先を引数で受ける＝固定の場所は無い）。12/17時点の本番＝v68（3本を手で差し替え済み）。控え `~/kodomo-station-demo-v68_backup_20261217/`
+- ★反映は `cd <公開フォルダ> && npx -y vercel@latest deploy --prod --yes --scope team_tQOGc1q7zhLeXqOBMgvTQFT5`（MacBookのPATHに vercel は無い・ログインはある）
+- ★公開フォルダ内に控えを置かない（.vercelignore に無い＝そのまま公開される）
+- ★本番確認でトップに `?t=` 等を付けると middleware.js が410を返す（古いブログ対策）。キャッシュよけは `?v=` を使う
+- ★build_site.py を再実行すると今回の3本は古い内容で上書きされる（もちつき報告・お知らせ2本はどのスクリプトにも無い）
+- ★12/17 有璽氏が私の文面からコマンドを写して自分で打ち、末尾の全角「：」まで入って `scope does not exist`（反映は私が実行済みで実害なし）。★コマンドは必ずコードブロック単独で渡し、前後に記号を付けない。★AIが実行済みなら「打たなくてよい」と先頭で言い切る
+- ✅12/17 08:4x とんどまつり募集(news-1)の先頭を photo-farm.jpg(いちご狩り)→ tondo-prev-fire.webp(前回005・左の親子を切り落とし)に差し替え、写真欄に build/fire2 を足して5枚。本番反映・画面で確認済み。★news.html は12/16のzipの版から変わった（控え ~/kodomo-station-demo-v68_backup_20261217/after_1216_deploy/）
+- ★前回とんど写真60枚＝共有ドライブ 11-000_事業開発部門/01_デザイン制作プロジェクト/04_NPO法人南河内こどもステーション/00_写真・イベント素材/農業体験/2026-01-12_とんど（★CLAUDE.md・build_siteの「03_デザイン制作プロジェクト/…/00_素材写真」は古いパス）。★このMacに timeout は無い（付けると黙って何もしない）。PILは python3 -I だと読めない（-E で）
