@@ -12,7 +12,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "$0")" && pwd)"
 BASE="$HOME/Documents/_機微_HUG本日の様子"
-DRIVE="$HOME/Library/CloudStorage/GoogleDrive-y_tam@vivid-global.com/共有ドライブ/15-000_施設運営部門/LIFE STAND UP/本日の様子（HUG）"
+DRIVE="$HOME/Library/CloudStorage/GoogleDrive-y_tam@vivid-global.com/共有ドライブ/15-000_施設運営部門/15-300_LIFE STAND UP/本日の様子（HUG）"
 WORK="$(mktemp -d)"   # python は空のフォルダから起動する（置かれたPDFの横で起動しない）
 trap 'rm -rf "${WORK}"' EXIT
 

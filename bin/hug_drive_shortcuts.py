@@ -27,7 +27,7 @@ from googleapiclient.discovery import build
 socket.setdefaulttimeout(120)  # 10/20 初回、既定の待ち時間で読み取りがタイムアウトして途中で落ちた
 TOKEN = os.path.expanduser("~/.vivid-relay/google_token.json")
 DRIVE_NAME = "15-000_施設運営部門"
-PATH = ["LIFE STAND UP", "本日の様子（HUG）"]
+PATH = ["15-300_LIFE STAND UP", "本日の様子（HUG）"]
 FOLDER = "application/vnd.google-apps.folder"
 SHORTCUT = "application/vnd.google-apps.shortcut"
 YM_RE = re.compile(r"^(\d{4}-\d{2})_本日の様子_")
