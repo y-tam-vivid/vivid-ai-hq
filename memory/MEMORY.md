@@ -116,6 +116,8 @@
 - [鍵の扱い](reference_plaintext_credentials_handling.md) — 人が入れる／AIは読めない。★Drive直下のclient_secretは有璽氏判断で現状維持(10/14)
 - [器のコピーはフォームも増やす](reference_sheet_backup_breeds_form_copies.md) — ★フォーム付きの器は複製しない。退避はsnapshot()
 - [Downloadsは片付け箱だけ自動](project_downloads_archive_system.md) — ★10/28 デスクトップの片付け箱の中だけ毎朝移す。直下は触らない
+- [移動表の承認は見せた版まで](reference_drive_placement_rules.md) — ★12/17 12-200完了・番号は重複させない。部門議事録フォルダはGASの保存先＝移す時は設定シートのIDも直す
+- [ドライブを改名する前にスクリプトをgrep](reference_drive_placement_rules.md) — ★12/17 第一階層の番号づけでHUGの2本が旧名を引いていた→直済。第二階層は要検討で未着手
 - [ドライブの置き場](reference_drive_placement_rules.md) — ★2段。一旦マイドライブの部門軸→共有と決めたものだけ共有ドライブ
 - [補助金はどの部門か](reference_drive_placement_rules.md) — ★中身を直す人で4区分。迷ったら顧客が申請者の側
 - [名前と日付の付け方](reference_drive_placement_rules.md) — ★日付は実際の作成日（整理日でない）／★中身を見てから名前を付ける(10/14)
@@ -167,4 +169,4 @@
 - [重い制作は消費の目安を先に](feedback_heavy_work_eats_usage_limit.md) — ★12/11有璽氏 金額でなく週の枠の％・モデル使い分け前提で出す。12/14 Robloxは1か所＋動画1本だけ再開→終わったら止めて消費を見る
 - [停止線はその時の残りで動く](feedback_heavy_work_eats_usage_limit.md) — ★12/17有璽氏 Robloxは今回90%まで可（恒久でない）
 - [改善点はログに残して次へ](feedback_keep_improvement_backlog.md) — ★12/17有璽氏 作った物ごとに記録・余力で直す。南禅寺は直し1回で次へ
-- [Robloxの作成物は番号フォルダへ](project_roblox_artifact_storage.md) — ★12/17有璽氏 恒久。画像・動画・MDを京都NN/共通NNに格納。区切りごとに触った場所番号を報告・旧動画の移動は承認待ち
+- [Robloxの作成物は番号フォルダへ](project_roblox_artifact_storage.md) — ★12/17有璽氏 恒久。画像・動画・MDを京都NN/共通NNに格納。旧動画は移動済み・全社統一は全体司令塔へ依頼中(12/17)
