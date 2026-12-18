@@ -10,3 +10,6 @@ metadata:
 - ★2026-12-18 次の一手の改修で 75 を「対象外の日（.skipday）」に転用しかけ、ステラが検査で止めた。転用すると promote_minutes の再試行が黙って消える。
 - 新しい終了コードの意味を足すときは、conf に載る全ジョブを grep して空き番号を確かめる。できれば決まった文字列の出力と二重条件にする。
 - 関連：[[project-sales-minutes-integration]]
+- ★2026-12-18 ドーベルマン実測：conf の行で `2>> 別ログ` にすると、未捕捉の例外（Traceback）が daily_jobs の JOB_OUT に入らず「恒久エラー」になり再試行されない。通知が指す vivid-daily-jobs.log にも原因が残らない。stderr は標準出力へ混ぜるか、通知にログの場所を書く。
+- ★rc=0 で終われば止め札（STOP）で何もしなかった日も `.done` が付き、その日は再実行されない。夜に conf へ行を入れると当日分がその場で catch-up で走る。
+- ★daily_jobs.sh の差し替えは `cp` で上書きしない（走行中の bash が壊れる）。隣に置いて `mv`。commit はパス指定。
