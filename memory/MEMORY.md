@@ -170,3 +170,6 @@
 - [停止線はその時の残りで動く](feedback_heavy_work_eats_usage_limit.md) — ★12/17有璽氏 Robloxは今回90%まで可（恒久でない）
 - [改善点はログに残して次へ](feedback_keep_improvement_backlog.md) — ★12/17有璽氏 作った物ごとに記録・余力で直す。南禅寺は直し1回で次へ
 - [Robloxの作成物は番号フォルダへ](project_roblox_artifact_storage.md) — ★12/17有璽氏 恒久。画像・動画・MDを京都NN/共通NNに格納。旧動画は移動済み・全社統一は全体司令塔へ依頼中(12/17)
+- [LITALICO出力の仕分け(MIKKE)](reference_litalico_export_sorting.md) — ★12/18 追加書類118件の移動表は承認待ち。別紙7件は配置済み重複。Macは pypdf で読む
+- [LITALICO出力の仕分け：有璽氏回答反映](reference_litalico_export_sorting.md) — ★12/18 運営指導で猫の手からサッと出す前提。個人情報の一覧9件は猫の手で持つか未決＝保留
+- [ファイル管理の方針を早く決め切る](reference_litalico_export_sorting.md) — ★12/18 有璽氏：既存の型＋年度で並べ猫の手にも取り込む。多機能型・協力施設増を見据える。正本へは司令塔が書く
