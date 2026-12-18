@@ -19,7 +19,7 @@
 
 - [Language: Japanese](feedback_language_japanese.md) — 応答は常に日本語。★英語の画面・ツール出力が続く作業ほど流される。書く前に1回見る
 - [呼称は「有璽」「有璽氏」](feedback_naming_yuji.md) — 「本人/田村さん」不可／制作物も既存物も自動で正としない
-- [モデル使い分け](feedback_model_usage_rule.md) — Sonnet標準/Opus難所/Fable封印。★定型の仕分けはHaiku＋機械。迷いは人へ(10/14)
+- [モデル使い分け](feedback_model_usage_rule.md) — Sonnet標準/Opus難所/Fable封印。★12/18 作る役Sonnet＋検査必須・個人情報系は作る役もOpus
 - [測っていない数字を書かない](feedback_never_write_an_unmeasured_number.md) — 数え方を添える。★回数は grep -o|wc -l（grep -c は行の数）
 - [渡された件数は数え方から](feedback_never_write_an_unmeasured_number.md) — ★findの既定はドットを拾う。7,894→実7,154の740件差(10/16)
 - [話題外の指示は送り間違いを疑う](feedback_message_may_be_for_another_session.md) — ★他セッションの持ち物なら直す前に1問。11/5 衣装画像を誤って作り直した
