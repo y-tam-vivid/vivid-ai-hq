@@ -118,6 +118,7 @@
 - [Downloadsは片付け箱だけ自動](project_downloads_archive_system.md) — ★10/28 デスクトップの片付け箱の中だけ毎朝移す。直下は触らない
 - [移動表の承認は見せた版まで](reference_drive_placement_rules.md) — ★12/17 12-200完了・番号は重複させない。部門議事録フォルダはGASの保存先＝移す時は設定シートのIDも直す
 - [ドライブを改名する前にスクリプトをgrep](reference_drive_placement_rules.md) — ★12/17 第一階層の番号づけでHUGの2本が旧名を引いていた→直済。第二階層は要検討で未着手
+- [部門の議事録フォルダはマイドライブのまま](reference_drive_placement_rules.md) — ★12/18有璽氏。全社ルールの例外（個人と社内が混在）。GASの保存先＝設定シートで実測済み
 - [ドライブの置き場](reference_drive_placement_rules.md) — ★2段。一旦マイドライブの部門軸→共有と決めたものだけ共有ドライブ
 - [補助金はどの部門か](reference_drive_placement_rules.md) — ★中身を直す人で4区分。迷ったら顧客が申請者の側
 - [名前と日付の付け方](reference_drive_placement_rules.md) — ★日付は実際の作成日（整理日でない）／★中身を見てから名前を付ける(10/14)

@@ -124,6 +124,10 @@
 - launchd com.vivid.notion-focus-sync は止めたまま（12/1〜）。控え `_backups/focus/*_20261215-174730_before_rename179.md`
 - **★同じ対象に手をつけないでください**: `~/.vivid-relay/{notion_focus_sync.py,notion_focus_sync_state.json}`・launchd com.vivid.notion-focus-sync・02/03の目印
 
+### 【ビビ→ピタゴラス / mini 2026-12-18】顧客DB「次の一手」4列＋毎朝写す・顧客×商材を広げる・月曜一覧の完了印（有璽氏12/18カード承認・期限12/25）
+- 書く：顧客DBの新4列のみ（既存列・値は触らない）／案件管理シート「顧客×商材」の行追加／daily_jobs の「動かない日」扱い。作業 `~/.vivid-relay/next_action/`
+- **★同じ対象に手をつけないでください**: `~/.vivid-relay/{next_action.py,next_action/}`・`bin/daily_jobs.sh`（今回の直し）・案件管理シート「顧客×商材」タブ
+
 ## MacBook セッション
 
 ### 【ビビ / MacBook 2026-10-02〜】家計台帳 ⇄ 営業台帳の連携 ── ▶相手待ち2件・★有璽氏の判断待ち1件
