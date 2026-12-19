@@ -4,7 +4,7 @@
   "services": "児発・放デイ（多機能型）",
   "billing_software": "LITALICO発達ナビ",
   "root_name_contains": "MIKKE HOUSE_運営指導の書類",
-  "root_parent": "~/Library/CloudStorage/GoogleDrive-y_tam@vivid-global.com/マイドライブ",
+  "root_parent": "~/Library/CloudStorage/GoogleDrive-*/マイドライブ",
   "inbox_name": "月次出力_YYYY-MM",
   "inbox_status": "未作成（人がLITALICOから出力して入れる）",
   "fiscal_year_start_month": 4,

@@ -12,11 +12,13 @@ a = ap.parse_args()
 here = os.path.dirname(os.path.abspath(__file__))
 cfgp = a.config or os.path.join(here, '..', '.claude/skills/monthly-filing-check/config/mikke-house.json')
 cfg = json.load(open(cfgp, encoding='utf-8'))
-base = os.path.expanduser(cfg['root_parent'])
+import glob
+_g = sorted(glob.glob(os.path.expanduser(cfg['root_parent'])))
+base = _g[0] if _g else sys.exit('Driveが見つからない')
 root = next((os.path.join(base, n) for n in os.listdir(base) if cfg['root_name_contains'] in N(n)), None)
 if not root: sys.exit('置き場が見つからない')
 M = a.month
-rx = re.compile(r'^(\d{4}-\d{2})【(.+?)】.*?_提供(\d{4}-\d{2})(?:〜(\d{4}-\d{2}))?')
+rx = re.compile(r'^(\d{4}-\d{2})【(.+?)】.*?_提供(\d{4}-\d{2})(?:〜((?:\d{4}-)?\d{2}))?')
 office, shien = [], {}
 for r, ds, fs in os.walk(root):
     rn = N(r)
@@ -58,16 +60,17 @@ ok(f"- 期待件数: {exp if exp is not None else '未設定（在籍人数待�
 if cand: flags.append(f'支援経過 前月あり当月なし {len(cand)}件')
 if exp is None: flags.append('支援経過の期待件数が未設定')
 ok('\n## 月の抜け（年度内・事業所単位PDF）')
-fy = int(M[:4]) if int(M[5:])>=4 else int(M[:4])-1
+pm = prev(M)  # 置き場の年度フォルダは提供月で切る（実測180/180一致）
+fy = int(pm[:4]) if int(pm[5:])>=4 else int(pm[:4])-1
 for d in [x for x in cfg['documents'] if x['kind']=='office']:
-    months = sorted({o['bill'] for o in office if o['type']==d['label'] and not o['hold'] and o['bill']<=M and o['bill']>=f'{fy}-04'})
-    allm=[]; y,mo=fy,4
+    months = sorted({o['bill'] for o in office if o['type']==d['label'] and not o['hold'] and o['bill']<=M and o['bill']>=f'{fy}-05'})
+    allm=[]; y,mo=fy,5
     while f'{y}-{mo:02d}'<=M:
         allm.append(f'{y}-{mo:02d}'); mo+=1
         if mo==13:y,mo=y+1,1
     miss=[x for x in allm if x not in months]
     ok(f"- {d['label']}: 抜け {len(miss)}件" + (f"（{', '.join(miss)}）" if miss else ''))
-    if miss: flags.append(f"{d['label']}: {fy}年度の抜け{len(miss)}件")
+    if miss: flags.append(f"{d['label']}: {fy}年度（提供月基準）の抜け{len(miss)}件")
 ok('\n## 保留・動かさない')
 for h in cfg['hold_not_moved']:
     c=sum(1 for o in office if o['hold'])
@@ -78,5 +81,7 @@ if not flags: ok('- なし')
 txt='\n'.join(lines)
 out = a.out or os.path.join(here,'..','scratchpad','monthly_filing')
 os.makedirs(out, exist_ok=True)
-p=os.path.join(out, f'点検結果_{M}.md'); open(p,'w',encoding='utf-8').write(txt+'\n')
+p=os.path.join(out, f'点検結果_{M}.md')
+if os.path.exists(p): os.replace(p, p+'.bak_'+datetime.datetime.now().strftime('%H%M%S'))
+open(p,'w',encoding='utf-8').write(txt+'\n')
 print(txt); print('\n→', os.path.abspath(p))
