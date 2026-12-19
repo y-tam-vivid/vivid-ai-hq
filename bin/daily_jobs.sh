@@ -33,6 +33,11 @@ NOTIFY_DIR="${VIVID_NOTIFY_DIR:-$HOME/.vivid-relay}"
 BEAT_NAME="日次ジョブのディスパッチ（daily_jobs.sh）"
 # 同じ日に何回までリトライするか（一時エラーのときだけ。恒久エラーは即あきらめる）
 MAX_RETRIES="${VIVID_DAILY_JOBS_MAX_RETRIES:-3}"
+# ★2026-12-18 「今日は動かない日」の終了コード（曜日限定ジョブ用）。
+#   ジョブがこの終了コードで返したら、.done も .gaveup も書かず、通知もせず、ログに「対象外の日（スキップ）」だけ出す。
+#   同じ日に毎サイクル（15分ごと）空振りしないよう、印 <name>.skipday に今日の日付を書いて、その日は読み飛ばす。
+SKIP_RC="${VIVID_DAILY_JOBS_SKIP_RC:-99}"
+SKIP_TOKEN="DAILY_JOBS_SKIP_DAY"   # ★二重条件：rc=SKIP_RC かつ出力にこの文字列があるときだけ対象外（75は promote_minutes の一時エラーで使用中＝転用禁止）
 # 一時エラーの目印（大小無視）。ここに当たらなければ「恒久エラー」扱いで即あきらめる
 TRANSIENT_PATTERN='(^|[^0-9])(503|502|500|429)([^0-9]|$)|timed? ?out|temporarily unavailable|service unavailable|connection reset|econnreset|network is unreachable|try again|rate limit|backend error|deadline exceeded'
 
@@ -128,6 +133,7 @@ CRONTAB_NOW=$(/usr/bin/crontab -l 2>/dev/null)
 FIRED=""
 FAILED=""
 SKIPPED_DUP=""
+SKIPPED_DAY=""
 
 # ── 定義表を読み、条件を満たすものだけ起動 ──────────────────
 while IFS=$'\t' read -r hhmm name cmd; do
@@ -145,6 +151,7 @@ while IFS=$'\t' read -r hhmm name cmd; do
   DONE_FILE="$STATE_DIR/$name.done"
   GAVEUP_FILE="$STATE_DIR/$name.gaveup"
   ATTEMPTS_FILE="$STATE_DIR/$name.attempts"
+  SKIPDAY_FILE="$STATE_DIR/$name.skipday"
 
   # ② 今日すでに成功していればスキップ
   if [ -f "$DONE_FILE" ] && [ "$(cat "$DONE_FILE" 2>/dev/null)" = "$TODAY" ]; then
@@ -152,6 +159,11 @@ while IFS=$'\t' read -r hhmm name cmd; do
   fi
   # ★今日すでに上限まで再試行して諦めていれば、それ以上叩かない（通知は諦めた瞬間に1回だけ出した）
   if [ -f "$GAVEUP_FILE" ] && [ "$(cat "$GAVEUP_FILE" 2>/dev/null)" = "$TODAY" ]; then
+    continue
+  fi
+
+  # ★今日すでに「対象外の日」と分かっていれば、もう起動しない（印は日付が変われば自然に無効になる）
+  if [ -f "$SKIPDAY_FILE" ] && [ "$(cat "$SKIPDAY_FILE" 2>/dev/null)" = "$TODAY" ]; then
     continue
   fi
 
@@ -185,6 +197,17 @@ while IFS=$'\t' read -r hhmm name cmd; do
   ( bash -c "$cmd" ) > "$JOB_OUT" 2>&1
   RC=$?
   cat "$JOB_OUT" >> "$LOG"
+
+  # ★今日は動かない日（rc=${SKIP_RC}）。完了でも失敗でもない：.done・.gaveup は書かず、通知もしない。
+  #   ★既存の rc 判定（0＝完了／それ以外＝一時・恒久エラー）はこの分岐の下で何も変わらない。
+  if [ "$RC" -eq "$SKIP_RC" ] && grep -q "$SKIP_TOKEN" "$JOB_OUT" 2>/dev/null; then
+    echo "$TODAY" > "$SKIPDAY_FILE"
+    rm -f "$ATTEMPTS_FILE"
+    log "対象外の日（スキップ）: ${name} (rc=${RC})"
+    SKIPPED_DAY="${SKIPPED_DAY}${name} "
+    rm -f "$JOB_OUT"
+    continue
+  fi
 
   if [ $RC -eq 0 ]; then
     echo "$TODAY" > "$DONE_FILE"
@@ -226,6 +249,9 @@ if [ -n "$FAILED" ]; then
 elif [ -n "$FIRED" ]; then
   BEAT_RESULT="成功"
   BEAT_MSG="実行: ${FIRED}"
+elif [ -n "$SKIPPED_DAY" ]; then
+  BEAT_RESULT="成功"
+  BEAT_MSG="今日は対象外の日（スキップ）: ${SKIPPED_DAY}"
 elif [ -n "$SKIPPED_DUP" ]; then
   BEAT_RESULT="成功"
   BEAT_MSG="crontab本体側に既存のため何もしない: ${SKIPPED_DUP}"
