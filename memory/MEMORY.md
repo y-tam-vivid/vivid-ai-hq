@@ -119,6 +119,7 @@
 - [器のコピーはフォームも増やす](reference_sheet_backup_breeds_form_copies.md) — ★フォーム付きの器は複製しない。退避はsnapshot()
 - [Downloadsは片付け箱だけ自動](project_downloads_archive_system.md) — ★10/28 デスクトップの片付け箱の中だけ毎朝移す。直下は触らない
 - [移動表の承認は見せた版まで](reference_drive_placement_rules.md) — ★12/17 12-200完了・番号は重複させない。部門議事録フォルダはGASの保存先＝移す時は設定シートのIDも直す
+- [15-000は猫の手の確認待ち](reference_drive_placement_rules.md) — ★12/19有璽氏。運営指導の書類の分け方を猫の手が作り中＝LIFE STAND UP等は触らない。第二階層は15-000以外を実施済み
 - [ドライブを改名する前にスクリプトをgrep](reference_drive_placement_rules.md) — ★12/17 第一階層の番号づけでHUGの2本が旧名を引いていた→直済。第二階層は要検討で未着手
 - [部門の議事録フォルダはマイドライブのまま](reference_drive_placement_rules.md) — ★12/18有璽氏。全社ルールの例外（個人と社内が混在）。GASの保存先＝設定シートで実測済み
 - [ドライブの置き場](reference_drive_placement_rules.md) — ★2段。一旦マイドライブの部門軸→共有と決めたものだけ共有ドライブ
