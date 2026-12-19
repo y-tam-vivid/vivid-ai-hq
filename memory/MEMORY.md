@@ -119,7 +119,7 @@
 - [器のコピーはフォームも増やす](reference_sheet_backup_breeds_form_copies.md) — ★フォーム付きの器は複製しない。退避はsnapshot()
 - [Downloadsは片付け箱だけ自動](project_downloads_archive_system.md) — ★10/28 デスクトップの片付け箱の中だけ毎朝移す。直下は触らない
 - [移動表の承認は見せた版まで](reference_drive_placement_rules.md) — ★12/17 12-200完了・番号は重複させない。部門議事録フォルダはGASの保存先＝移す時は設定シートのIDも直す
-- [15-000は猫の手の確認待ち](reference_drive_placement_rules.md) — ★12/19有璽氏。運営指導の書類の分け方を猫の手が作り中＝LIFE STAND UP等は触らない。第二階層は15-000以外を実施済み
+- [15-300は移動表v0.2で承認待ち](reference_drive_placement_rules.md) — ★12/19 猫の手v1.1：00=受付・01=運営指導の書類・02〜は整理側。実行は有璽氏承認＋猫の手の確認3点の後。HUG改名はスクリプト2本も
 - [ドライブを改名する前にスクリプトをgrep](reference_drive_placement_rules.md) — ★12/17 第一階層の番号づけでHUGの2本が旧名を引いていた→直済。第二階層は要検討で未着手
 - [部門の議事録フォルダはマイドライブのまま](reference_drive_placement_rules.md) — ★12/18有璽氏。全社ルールの例外（個人と社内が混在）。GASの保存先＝設定シートで実測済み
 - [ドライブの置き場](reference_drive_placement_rules.md) — ★2段。一旦マイドライブの部門軸→共有と決めたものだけ共有ドライブ
@@ -177,3 +177,4 @@
 - [LITALICO出力の仕分け(MIKKE)](reference_litalico_export_sorting.md) — ★12/18 追加書類118件の移動表は承認待ち。別紙7件は配置済み重複。Macは pypdf で読む
 - [LITALICO出力の仕分け：有璽氏回答反映](reference_litalico_export_sorting.md) — ★12/18 運営指導で猫の手からサッと出す前提。個人情報の一覧9件は猫の手で持つか未決＝保留
 - [ファイル管理の方針を早く決め切る](reference_litalico_export_sorting.md) — ★12/18 有璽氏：既存の型＋年度で並べ猫の手にも取り込む。多機能型・協力施設増を見据える。正本へは司令塔が書く
+- [Roblox京都は60/70/80/90の段階式](feedback_roblox_staged_quality.md) — ★12/19有璽氏承認。全場所70→80→新名所を70→余力で90。％＝全項目合格の最高段階(正本2章)
