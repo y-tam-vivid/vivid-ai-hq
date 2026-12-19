@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tane.LAB｜AIゲーム開発体験</title>
+<meta name="claude:search" content="こども・家族向けの AIゲーム開発体験イベント tane.LAB の公式サイトの試作。質問に答えるだけでゲームが完成する体験の流れ、商業施設での開催実績の数字、提供メニュー、開催先・共同開催パートナーを募るお問い合わせフォームがある。濃い青の地に立方体が浮かぶ、ゲームらしい明るいページ。">
+<meta name="description" content="質問に答えるだけで、AIが自分だけのゲームをつくる。tane.LAB は、こども・家族向けのAIゲーム開発体験を商業施設や地域のイベントにお届けしています。開催実績と、開催・共同開催のご相談はこちら。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@500;800&family=Noto+Sans+JP:wght@400;500;700&family=DM+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--deep:#06155f;--blue:#0b2fb8;--sky:#2fa8ff;--cyan:#5ee7ff;--yel:#ffd60a;--pink:#ff3d8b;--ink:#ffffff;--soft:#c9d6ff;--card:rgb(255 255 255/.07);--line:rgb(255 255 255/.16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--deep);color:var(--soft);font:16px/1.8 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"M PLUS Rounded 1c","Noto Sans JP",sans-serif;font-weight:800;color:var(--ink);line-height:1.2;margin:0}
+a{color:var(--cyan)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;background:var(--yel);color:#1a1300;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.btn.ghost{background:transparent;color:#fff;border:2px solid rgb(255 255 255/.6)}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+
+header{position:sticky;top:0;z-index:10;background:rgb(6 21 95/.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:68px}
+.logo{display:flex;align-items:center;gap:6px;text-decoration:none}
+.logo span.chip{background:#fff;border-radius:8px;padding:5px 8px;display:flex}
+.logo img{width:58px;height:auto}
+.logo b{font-family:"DM Sans",sans-serif;font-size:24px;color:#fff;letter-spacing:.02em}
+nav{display:flex;gap:22px;margin-left:auto;font-size:14px}
+nav a{color:#fff;text-decoration:none;opacity:.85}
+nav a:hover{opacity:1;color:var(--yel)}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto;min-height:40px;padding:8px 16px;font-size:14px}}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(120% 90% at 70% 10%,#1d55ff 0,var(--blue) 40%,var(--deep) 85%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;padding-top:64px;padding-bottom:80px}
+.kicker{display:inline-block;font-weight:700;color:var(--yel);font-size:15px;margin-bottom:14px}
+.hero h1{font-size:clamp(44px,7.4vw,92px);line-height:1.02;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--yel);display:block}
+.hero .sub{font-family:"DM Sans",sans-serif;color:var(--cyan);font-size:18px;margin:18px 0 6px;letter-spacing:.04em}
+.hero p{max-width:30em;margin:10px 0 28px;color:#e3eaff}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.cubes{position:absolute;inset:0;pointer-events:none}
+.cubes i{position:absolute;width:var(--s);height:var(--s);border-radius:6px;background:var(--c);opacity:.55;transform:rotate(var(--r));box-shadow:inset -6px -6px 0 rgb(0 0 0/.18)}
+.stage{position:relative;aspect-ratio:1/1;max-width:440px;justify-self:center;width:100%}
+.stage svg{width:100%;height:100%}
+.badge{position:absolute;right:0;top:4%;width:112px;height:112px;border-radius:50%;background:var(--yel);color:#1a1300;display:grid;place-items:center;text-align:center;font:800 20px/1.15 "M PLUS Rounded 1c",sans-serif;transform:rotate(10deg)}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:320px}}
+
+.next{background:var(--yel);color:#1a1300}
+.next .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding-top:18px;padding-bottom:18px}
+.next b{font-family:"M PLUS Rounded 1c",sans-serif;font-size:20px}
+.next a{color:#1a1300;font-weight:700;margin-left:auto}
+
+section{padding:88px 0}
+.alt{background:#0a1d7a}
+.head{margin-bottom:40px}
+.head small{display:block;font-family:"DM Sans",sans-serif;color:var(--cyan);font-size:14px;letter-spacing:.08em;margin-bottom:8px}
+.head h2{font-size:clamp(28px,4vw,44px)}
+.head p{max-width:40em;margin:14px 0 0}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.step .n{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--c);color:#06155f;font:800 20px "DM Sans",sans-serif;margin-bottom:14px}
+.step h3{font-size:24px;margin-bottom:6px}
+.step .t{font-size:13px;color:var(--cyan)}
+.step p{margin:8px 0 0;font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}}
+.chat{margin-top:22px;display:grid;gap:10px;max-width:520px}
+.chat div{padding:10px 16px;border-radius:16px;font-size:15px;width:fit-content;max-width:100%}
+.chat .q{background:#fff;color:#06155f;border-bottom-left-radius:4px}
+.chat .a{background:var(--sky);color:#fff;justify-self:end;border-bottom-right-radius:4px}
+
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.stat{border-top:3px solid var(--c);padding-top:18px}
+.stat b{display:block;font:800 clamp(40px,5vw,60px)/1 "DM Sans",sans-serif;color:#fff}
+.stat b small{font-size:.4em;margin-left:4px}
+.stat span{display:block;font-weight:700;color:#fff;margin:8px 0 4px}
+.stat p{margin:0;font-size:13px}
+@media(max-width:860px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.src{font-size:12px;margin-top:20px;color:#9fb2ef}
+
+.track{display:grid;gap:0;border-top:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.tr time{font:700 17px "DM Sans",sans-serif;color:#fff}
+.tr h3{font-size:19px}
+.tr p{margin:2px 0 0;font-size:14px}
+.tr em{font-style:normal;font-size:12px;padding:4px 12px;border-radius:999px;background:var(--c);color:#06155f;font-weight:700;white-space:nowrap}
+@media(max-width:700px){.tr{grid-template-columns:1fr;gap:4px}.tr em{justify-self:start}}
+
+.menus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.menu{background:#fff;color:#33406b;border-radius:18px;padding:26px 24px;display:flex;flex-direction:column;gap:8px}
+.menu small{font:700 13px "DM Sans",sans-serif;color:var(--blue);letter-spacing:.06em}
+.menu h3{color:#06155f;font-size:22px}
+.menu ul{margin:6px 0 0;padding-left:1.2em;font-size:14px}
+@media(max-width:860px){.menus{grid-template-columns:1fr}}
+.scenes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.scene{border:1px solid var(--line);border-radius:18px;padding:22px}
+.scene h3{font-size:19px;margin-bottom:6px}
+.scene p{margin:0;font-size:14px}
+@media(max-width:860px){.scenes{grid-template-columns:1fr}}
+
+.contact{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:48px}
+form{display:grid;gap:16px;background:#fff;color:#33406b;border-radius:20px;padding:30px}
+label{display:grid;gap:6px;font-size:14px;font-weight:700;color:#06155f}
+label small{font-weight:400;color:#5b6894}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #c9d2f0;border-radius:10px;background:#fff;color:#111;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.req{color:var(--pink);font-size:12px;margin-left:6px}
+.checks{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:400}
+.checks label{display:flex;align-items:center;gap:8px;font-weight:400;color:#33406b}
+.checks input{width:auto}
+.done{background:#e8f6ff;color:#06155f;padding:14px;border-radius:10px}
+form .btn{justify-self:start}
+@media(max-width:860px){.contact{grid-template-columns:1fr}}
+
+.notice{font-size:12px;color:#9fb2ef;border-top:1px solid var(--line);padding-top:20px;margin-top:56px}
+footer{background:#040d40;padding:48px 0 36px;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center}
+footer a{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="tane.LAB トップへ"><span class="chip"><img src="assets/tane_logo.png" alt="tane." width="231" height="99"></span><b>LAB</b></a>
+    <nav aria-label="メニュー">
+      <a href="#how">体験の流れ</a>
+      <a href="#results">実績</a>
+      <a href="#menu">提供メニュー</a>
+      <a href="#contact">開催のご相談</a>
+    </nav>
+    <a class="btn" href="#contact">開催を相談する</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="cubes" aria-hidden="true" id="cubes"></div>
+    <div class="wrap">
+      <div>
+        <span class="kicker">キミのアイデアが、ゲームになる。</span>
+        <h1>AIゲーム<em>開発体験</em></h1>
+        <div class="sub">tane.LAB ─ AI Game Creation for Kids &amp; Families</div>
+        <p>AIの質問に答えるだけで、自分だけのゲームがその場で完成。こどもは「使う」から「つくる」側へ。商業施設や地域のイベントに、ブースごとお届けします。</p>
+        <div class="cta">
+          <a class="btn" href="#contact">開催・共同開催のご相談</a>
+          <a class="btn ghost" href="#results">開催実績を見る</a>
+        </div>
+      </div>
+      <div class="stage" role="img" aria-label="立方体のブロックでできたアスレチックコースとゴールの旗">
+        <svg viewBox="0 0 400 400" aria-hidden="true">
+          <g id="iso"></g>
+          <path d="M318 120 V60" stroke="#fff" stroke-width="4"/>
+          <path d="M318 60 h40 v26 h-40z" fill="#fff"/>
+          <path d="M318 60 h10 v13 h-10z M338 60 h10 v13 h-10z M328 73 h10 v13 h-10z M348 73 h10 v13 h-10z" fill="#06155f"/>
+        </svg>
+        <div class="badge">参加<br>無料！</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="next">
+    <div class="wrap">
+      <span>次回開催</span>
+      <b>2027年1月9日（土）〜11日（月・祝）　イオンモール四條畷</b>
+      <span>どなたでも参加無料</span>
+      <a href="https://www.instagram.com/" rel="noopener">最新情報はInstagramで →</a>
+    </div>
+  </div>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="head">
+        <small>HOW IT WORKS</small>
+        <h2>6つの質問に答えるだけで、<br>ゲームが完成する</h2>
+        <p>1組あたり約5分。難しい操作はスタッフが受け持ち、こどもは「どんなゲームにしたいか」を考えることに集中できます。</p>
+      </div>
+      <div class="steps" id="steps"></div>
+      <div class="chat" aria-label="AIとのやりとりの例">
+        <div class="q">どんなステージにしたい？</div>
+        <div class="a">空を飛びながら進むステージ！</div>
+        <div class="q">どんなしかけをいれたい？</div>
+        <div class="a">落ちたらワープする床！</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="results" class="alt">
+    <div class="wrap">
+      <div class="head">
+        <small>RESULTS</small>
+        <h2>2日間で332回遊ばれた体験です</h2>
+        <p>グランフロント大阪（2026年7月25〜26日）での出展実績です。AIに縁のなかった家族に届いたことが、アンケートからも分かりました。</p>
+      </div>
+      <div class="stats" id="stats"></div>
+      <p class="src">出典：グランフロント大阪での出展記録と、ブース内の匿名アンケート（2026年7月25〜26日・有効回答37件）。</p>
+
+      <div class="head" style="margin-top:72px">
+        <small>TRACK RECORD</small>
+        <h2>これまでの開催</h2>
+      </div>
+      <div class="track" id="track"></div>
+      <p class="src">※会場名の掲載は、各施設・主催者の了承を確認してから公開します。</p>
+    </div>
+  </section>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="head">
+        <small>MENU</small>
+        <h2>企画から当日の運営、効果測定まで</h2>
+        <p>3つのメニューは単体でも組み合わせでもご提供できます。所要時間・定員・スタッフの人数は、会場の条件に合わせて設計します。</p>
+      </div>
+      <div class="menus" id="menus"></div>
+      <div class="scenes" id="scenes"></div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt">
+    <div class="wrap contact">
+      <div class="head" style="margin:0">
+        <small>CONTACT</small>
+        <h2>あなたの場所で、<br>一緒に開きませんか</h2>
+        <p>開催してみたい施設・企業の方、一緒に企画したい団体・自治体・学校の方を探しています。開催時期と目的をお知らせいただければ、実現できる形をご提案します。</p>
+        <p style="font-size:14px">一般の方の参加のお問い合わせは <a href="../tane/index.html#contact">tane. のページ</a>からどうぞ。</p>
+      </div>
+      <form id="f-host">
+        <div class="row2">
+          <label>会社・団体名<span class="req">必須</span><input id="l-org" name="org" required autocomplete="organization"></label>
+          <label>ご担当者名<span class="req">必須</span><input id="l-name" name="name" required autocomplete="name"></label>
+        </div>
+        <div class="row2">
+          <label>メールアドレス<span class="req">必須</span><input id="l-mail" name="email" type="email" required autocomplete="email"></label>
+          <label>電話番号<small>任意</small><input id="l-tel" name="tel" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>立場<select id="l-kind" name="kind"><option>商業施設・デベロッパー</option><option>事業会社（自社イベント・CSR）</option><option>自治体・教育機関</option><option>イベント会社・共同で企画したい</option><option>その他</option></select></label>
+        <fieldset style="border:0;padding:0;margin:0;display:grid;gap:8px">
+          <legend style="font-size:14px;font-weight:700;color:#06155f;margin-bottom:6px">気になるメニュー<small style="font-weight:400;color:#5b6894">（複数可）</small></legend>
+          <div class="checks">
+            <label><input id="l-ma" type="checkbox" name="menu" value="A"> A ゲーム制作体験</label>
+            <label><input id="l-mb" type="checkbox" name="menu" value="B"> B AIゲームコンテンツ</label>
+            <label><input id="l-mc" type="checkbox" name="menu" value="C"> C アンケート回収</label>
+          </div>
+        </fieldset>
+        <div class="row2">
+          <label>開催希望の時期<small>任意</small><input id="l-when" name="when" placeholder="例：2027年春休み"></label>
+          <label>会場・規模<small>任意</small><input id="l-where" name="where" placeholder="例：館内イベント広場・2日間"></label>
+        </div>
+        <label>ご相談内容<textarea id="l-msg" name="message"></textarea></label>
+        <label style="display:flex;gap:10px;align-items:center;font-weight:400;color:#33406b"><input id="l-ok" type="checkbox" required style="width:auto"> 個人情報の取り扱いに同意します<span class="req">必須</span></label>
+        <button class="btn" type="submit">相談を送る</button>
+        <p class="done" hidden>試作のため送信はされません。公開版ではこの内容が担当者に届きます。</p>
+      </form>
+    </div>
+    <div class="wrap">
+      <p class="notice">使用ツール：Roblox Studio。本イベントは Roblox Corporation とは関係のない非公式のイベントです。参加者のアカウント作成は不要で、制作したデータの持ち帰り・公開は行いません（完成画面の写真撮影は自由です）。</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="chip"><img src="assets/tane_logo.png" alt="tane." width="231" height="99"></span><b>LAB</b></a>
+    <span>tane.LAB は、ふくち。グループの親子・こども向け体験プロジェクト「<a href="../tane/index.html">tane.</a>」の企画です。</span>
+    <a href="https://fuku-chi.com/" rel="noopener">ふくち。グループ公式サイト</a>
+    <span style="width:100%;font-size:12px;color:#7f92d6">© ふくち。グループ</span>
+  </div>
+</footer>
+
+<script>
+{
+const steps=[
+  {c:'var(--yel)',t:'こたえる',m:'約1〜2分',d:'難易度・時間制限・消える床・回る床・トランポリン・浮かべる生き物。6つの質問に答えます。'},
+  {c:'var(--cyan)',t:'できあがる',m:'約1〜2分',d:'答えをもとにAIがアスレチックコースを組み上げる様子を、大きなモニターで一緒に見ます。'},
+  {c:'var(--pink)',t:'あそぶ',m:'約1〜2分',d:'その場でテストプレイ。自分の答えが形になったコースを実際に走ります。'}
+];
+document.getElementById('steps').innerHTML=steps.map((s,i)=>`<article class="step"><span class="n" style="--c:${s.c}">${i+1}</span><h3>${s.t}</h3><span class="t">${s.m}</span><p>${s.d}</p></article>`).join('');
+
+const stats=[
+  {c:'var(--yel)',v:'332',u:'回',l:'AIコンテンツの延べ遊戯回数',d:'7/25：205回／7/26：127回'},
+  {c:'var(--cyan)',v:'100',u:'組以上',l:'ゲーム制作体験の実施',d:'1組約5分・スタッフ3名で対応'},
+  {c:'var(--pink)',v:'12',u:'種類以上',l:'提供したAIコンテンツ',d:'ゲーム・診断アプリを1つの基盤で'},
+  {c:'#8cff6b',v:'97',u:'%',l:'AIイベントへの参加が初めて',d:'36/37人。「たのしかった」も97%'}
+];
+document.getElementById('stats').innerHTML=stats.map(s=>`<div class="stat" style="--c:${s.c}"><b>${s.v}<small>${s.u}</small></b><span>${s.l}</span><p>${s.d}</p></div>`).join('');
+
+const track=[
+  {d:'2027.1.9 – 1.11',t:'イオンモール四條畷',p:'AIゲーム開発体験イベント',s:'開催予定',c:'var(--yel)'},
+  {d:'2026.12.5',t:'ソフトバンク岩出バイパス中島',p:'店舗でのAIゲーム体験',s:'開催済み',c:'var(--cyan)'},
+  {d:'2026.9.26',t:'イオンモール京都桂川',p:'ソフトバンクのAIイベント内で出展',s:'開催済み',c:'var(--cyan)'},
+  {d:'2026.8.15',t:'イオンモール京都桂川',p:'ソフトバンクのAIイベント内で出展',s:'開催済み',c:'var(--cyan)'},
+  {d:'2026.7.25 – 7.26',t:'グランフロント大阪',p:'AIコンテンツ出展・2日間で332回',s:'開催済み',c:'var(--cyan)'}
+];
+document.getElementById('track').innerHTML=track.map(e=>`<article class="tr"><time>${e.d}</time><div><h3>${e.t}</h3><p>${e.p}</p></div><em style="--c:${e.c}">${e.s}</em></article>`).join('');
+
+const menus=[
+  {k:'MENU A',t:'ゲーム制作体験',d:['質問に答えるとAIがゲームを組み上げる観覧型デモ','1組約5分・主な対象はこどもと家族','企画・機材・当日運営まで含みます']},
+  {k:'MENU B',t:'AIゲームコンテンツ',d:['AIでつくったゲーム・診断アプリをランチャーごと設置','12種類以上を1つの基盤で運用','スタッフの操作なしで来場者だけで完結']},
+  {k:'MENU C',t:'アンケート回収',d:['スマホから匿名で回答、結果はその場で見える化','設問はご要望に合わせて設計','集計結果はCSVでお渡し']}
+];
+document.getElementById('menus').innerHTML=menus.map(m=>`<article class="menu"><small>${m.k}</small><h3>${m.t}</h3><ul>${m.d.map(x=>`<li>${x}</li>`).join('')}</ul></article>`).join('');
+
+const scenes=[
+  {t:'商業施設・デベロッパー',d:'家族連れの滞在時間を延ばし、無料の体験企画で館内の回遊を生みます。おすすめ：A'},
+  {t:'事業会社',d:'自社イベント・CSR・共催企画で、AI活用の姿勢を来場者に見える形で示します。おすすめ：B・C'},
+  {t:'自治体・教育機関',d:'こどものAIリテラシー教育に、「使う」から「つくる」への学びを。おすすめ：A・B'}
+];
+document.getElementById('scenes').innerHTML=scenes.map(s=>`<article class="scene"><h3>${s.t}</h3><p>${s.d}</p></article>`).join('');
+
+/* 背景の浮かぶ立方体 */
+const cols=['#2fa8ff','#5ee7ff','#ffd60a','#ff3d8b','#8cff6b'];
+let seed=7;const rnd=()=>(seed=(seed*9301+49297)%233280)/233280;
+document.getElementById('cubes').innerHTML=Array.from({length:18},(_,i)=>`<i style="left:${(rnd()*100).toFixed(1)}%;top:${(rnd()*100).toFixed(1)}%;--s:${(10+rnd()*26)|0}px;--c:${cols[i%5]};--r:${(rnd()*40-20)|0}deg"></i>`).join('');
+
+/* アイソメのブロックでコースを描く */
+const g=document.getElementById('iso');
+const blocks=[[0,3,0,'#8cff6b'],[1,3,0,'#8cff6b'],[2,3,0,'#ffd60a'],[2,2,1,'#2fa8ff'],[3,2,1,'#2fa8ff'],[3,1,2,'#ff3d8b'],[4,1,2,'#5ee7ff'],[4,0,3,'#8cff6b'],[5,0,3,'#ffd60a']];
+const cube=(x,y,z,c)=>{const s=34,ox=60+(x-y)*s*0.87+120,oy=230+(x+y)*s*0.5-z*s;const p=(a)=>a.map(([u,v])=>`${(ox+u).toFixed(1)},${(oy+v).toFixed(1)}`).join(' ');const w=s*0.87,h=s*0.5;
+return `<polygon points="${p([[0,0],[w,-h],[0,-2*h],[-w,-h]])}" fill="${c}"/><polygon points="${p([[-w,-h],[0,0],[0,s],[-w,s-h]])}" fill="${c}" opacity=".75"/><polygon points="${p([[0,0],[w,-h],[w,s-h],[0,s]])}" fill="${c}" opacity=".55"/>`};
+g.innerHTML=blocks.sort((a,b)=>(a[0]+a[1]+a[2]*0.1)-(b[0]+b[1]+b[2]*0.1)).map(b=>cube(...b)).join('');
+
+const f=document.getElementById('f-host');
+f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.done').hidden=false;f.reset()});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>

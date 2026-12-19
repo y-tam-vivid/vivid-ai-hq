@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ja" data-palette="a">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>tane.｜親子とこどもの体験プロジェクト</title>
+<meta name="claude:search" content="親子・こども向けの体験イベントをまとめたプロジェクト tane. の公式サイトの試作。マルシェや講座などの企画紹介、開催予定、参加のお問い合わせと共同開催のご相談の2種類のフォームがある。生成りの紙のような背景に明朝の見出しを置いた、静かなエディトリアル調のページ。配色をA案・B案で切り替えて比べられる。">
+<meta name="description" content="tane.（たね）は、ふくち。グループが手がける、親子とこどものための体験プロジェクトです。マルシェ、講座、AIゲーム開発体験など、小さな「やってみたい」の種をまく場をつくっています。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&family=DM+Sans:wght@500&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+/* 配色 A案＝Drive「03_tane_ブランドシステム」／B案＝Notion「グループ共通ブランドガイド」 */
+:root[data-palette=a]{--paper:#F7F3EC;--ink:#253446;--body:#5F6D66;--moss:#64745A;--blue:#788C9A;--terra:#C98564;--mus:#D7A62B}
+:root[data-palette=b]{--paper:#F2EDE6;--ink:#2C3A52;--body:#5F6D66;--moss:#7A9E7E;--blue:#8A9BA8;--terra:#C47B5A;--mus:#C8923A}
+:root{color-scheme:light;--line:color-mix(in srgb,var(--moss) 35%,transparent);--card:color-mix(in srgb,#fff 55%,var(--paper))}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--body);font:16px/1.85 "Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif JP","Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-weight:400;color:var(--ink);line-height:1.3;margin:0}
+a{color:var(--ink)}
+img{max-width:100%;height:auto;display:block}
+.nw{display:inline-block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+.en{font-family:"DM Sans",sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
+.tag{font-family:"Cormorant Garamond","Playfair Display",serif;font-style:italic;color:var(--terra);font-size:22px}
+
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;height:68px}
+header img{width:84px;height:auto}
+nav{display:flex;gap:22px;margin-left:auto;font-size:14px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--terra)}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--ink);color:var(--paper);text-decoration:none;font-size:14px;font-weight:500;border:0;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid var(--terra);outline-offset:2px}
+@media(max-width:820px){nav{display:none}header .btn{margin-left:auto;padding:9px 16px}}
+
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5.2vw,56px);line-height:1.15;margin:18px 0 22px}
+.hero p{max-width:30em;margin:0 0 30px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.art{aspect-ratio:4/5;border-radius:4px;background:color-mix(in srgb,var(--moss) 14%,var(--paper));position:relative;overflow:hidden}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.art .tag{position:absolute;right:22px;top:18px}
+.art small{position:absolute;left:18px;bottom:14px;font-size:12px;color:var(--body)}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.art{aspect-ratio:5/4}}
+
+section{padding:88px 0;border-top:1px solid var(--line)}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px;margin-bottom:40px}
+.head h2{font-size:clamp(28px,3.6vw,40px);margin-top:8px}
+.lead{max-width:36em}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+.about h3{font-size:24px;margin-bottom:14px}
+.values{list-style:none;padding:0;margin:0;display:grid;gap:0}
+.values li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.values b{font-family:"Noto Serif JP",serif;font-weight:500;color:var(--ink)}
+@media(max-width:820px){.about{grid-template-columns:1fr}.values li{grid-template-columns:1fr;gap:4px}}
+
+.programs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.prog{background:var(--card);border-radius:4px;padding:28px 24px 26px;display:flex;flex-direction:column;gap:10px}
+.prog .dot{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.prog h3{font-size:21px}
+.prog p{margin:0;font-size:15px;flex:1}
+.prog a{font-size:14px;font-weight:500}
+.prog.lab{background:var(--ink);color:#dfe5ea}
+.prog.lab h3,.prog.lab a{color:#fff}
+
+.events{display:grid;gap:0}
+.ev{display:grid;grid-template-columns:180px minmax(0,1fr) auto;gap:24px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.ev time{font-family:"DM Sans",sans-serif;color:var(--ink);font-size:18px;letter-spacing:.04em}
+.ev h3{font-size:20px;margin-bottom:4px}
+.ev p{margin:0;font-size:14px}
+.ev .st{font-size:12px;padding:4px 10px;border-radius:999px;border:1px solid var(--moss);color:var(--moss);white-space:nowrap}
+@media(max-width:700px){.ev{grid-template-columns:1fr;gap:6px}}
+.note{font-size:13px;color:var(--blue);margin-top:14px}
+
+.forms{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px}
+.tabs{display:flex;gap:8px;margin-bottom:24px;flex-wrap:wrap}
+.tabs button{font:inherit;font-size:15px;padding:12px 18px;min-height:44px;border-radius:999px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+form{display:grid;gap:16px;background:var(--card);padding:28px;border-radius:4px}
+form[hidden]{display:none}
+label{display:grid;gap:6px;grid-template-columns:minmax(0,1fr);font-size:14px;color:var(--ink);font-weight:500}
+label small{font-weight:400;color:var(--body)}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:4px;background:#fff;color:#222;width:100%}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.req{color:var(--terra);font-size:12px;margin-left:6px}
+.done{background:color-mix(in srgb,var(--moss) 15%,var(--paper));padding:16px;border-radius:4px;color:var(--ink)}
+@media(max-width:820px){.forms{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#cfd6dc;padding:56px 0 40px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px}
+footer a{color:#fff}
+footer .logo{background:var(--paper);display:inline-block;padding:10px 14px;border-radius:4px}
+footer .logo img{width:84px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+@media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
+
+/* 試作用：配色の切り替え（公開前に外す） */
+.pal{position:fixed;right:14px;bottom:14px;z-index:20;background:#fff;border:1px solid #ccc;border-radius:999px;padding:4px;display:flex;gap:4px;box-shadow:0 4px 16px rgb(0 0 0/.12);font-size:13px}
+.pal button{font:inherit;border:0;border-radius:999px;padding:8px 14px;min-height:40px;background:transparent;cursor:pointer;color:#333}
+.pal button[aria-pressed=true]{background:#253446;color:#fff}
+.pal span{align-self:center;padding:0 6px 0 10px;color:#666}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a href="#top" aria-label="tane. トップへ"><img src="assets/tane_logo.png" alt="tane." width="231" height="99"></a>
+    <nav aria-label="メニュー">
+      <a href="#about">tane.について</a>
+      <a href="#programs">企画</a>
+      <a href="#events">開催予定</a>
+      <a href="#contact">お問い合わせ</a>
+    </nav>
+    <a class="btn" href="#contact">参加・ご相談</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="en">Family &amp; Kids Project</span>
+        <h1><span class="nw">小さな</span><span class="nw">「やってみたい」の</span><br><span class="nw">種をまく。</span></h1>
+        <p>tane.（たね）は、親子とこどものための体験プロジェクトです。マルシェ、お金の講座、AIでゲームをつくる体験。ふだんの暮らしのすぐ隣で、こどもが自分の手でためせる場をつくっています。</p>
+        <div class="cta">
+          <a class="btn" href="#events">開催予定を見る</a>
+          <a class="btn ghost" href="#contact">一緒に開催したい方へ</a>
+        </div>
+      </div>
+      <div class="art" role="img" aria-label="芽を出した種と葉の線画">
+        <svg viewBox="0 0 400 500" fill="none" aria-hidden="true">
+          <circle cx="300" cy="140" r="90" fill="var(--terra)" opacity=".14"/>
+          <circle cx="110" cy="360" r="120" fill="var(--blue)" opacity=".12"/>
+          <path d="M40 430 H360" stroke="var(--moss)" stroke-width="1.2"/>
+          <path d="M200 430 C200 360 198 300 205 230" stroke="var(--ink)" stroke-width="1.6"/>
+          <path d="M204 300 C150 300 118 262 112 215 C160 214 198 246 204 300Z" fill="var(--moss)" opacity=".85"/>
+          <path d="M205 250 C252 252 290 222 300 176 C252 170 212 198 205 250Z" fill="var(--moss)" opacity=".6"/>
+          <path d="M205 230 C205 200 214 176 230 160" stroke="var(--ink)" stroke-width="1.6"/>
+          <ellipse cx="200" cy="446" rx="22" ry="12" fill="var(--terra)"/>
+          <circle cx="236" cy="156" r="7" fill="var(--mus)"/>
+          <g stroke="var(--moss)" stroke-width="1" opacity=".5"><path d="M70 120 l10 10 M80 120 l-10 10"/><path d="M330 330 l8 8 M338 330 l-8 8"/></g>
+        </svg>
+        <span class="tag">sow, and grow.</span>
+        <small>※写真は掲載許諾の確認後に差し替えます</small>
+      </div>
+    </div>
+  </div>
+
+  <section id="about">
+    <div class="wrap about">
+      <div>
+        <span class="en">About</span>
+        <h2 style="font-size:clamp(28px,3.6vw,40px);margin:8px 0 20px">体験は、こどもの中に<br>残る種になる。</h2>
+        <p class="lead">tane. は、ふくち。グループの複数の法人が一緒に運営している企画の総称です。福祉・教育・地域の活動で出会ってきたこどもたちと家族に、「見る」だけで終わらない体験を届けたいと考えています。</p>
+      </div>
+      <ul class="values">
+        <li><b>ためせる</b><span>自分で選び、つくり、失敗してもいい。手を動かす時間を真ん中に置きます。</span></li>
+        <li><b>親子で</b><span>保護者も一緒に楽しめる内容にして、家に帰ってからの会話につなげます。</span></li>
+        <li><b>地域の中で</b><span>商業施設や地域のお店・団体と組んで、身近な場所で開きます。</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="programs">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="en">Programs</span><h2>tane. の企画</h2></div>
+        <p class="lead" style="margin:0">いま動いている4つの企画です。内容は開催ごとに会場と一緒に組み立てます。</p>
+      </div>
+      <div class="programs" id="progList"></div>
+      <p class="note">※企画の紹介文は試作用の仮の文です。公開前に担当者の確認を受けます。</p>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="head">
+        <div><span class="en">Upcoming</span><h2>開催予定</h2></div>
+        <a class="btn ghost" href="https://www.instagram.com/" rel="noopener">Instagramで最新情報</a>
+      </div>
+      <div class="events" id="evList"></div>
+      <p class="note">※開催情報は確定したものから載せます。上の1件はポスター（2026-12-17版）の内容です。InstagramのURLは仮です。</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap forms">
+      <div>
+        <span class="en">Contact</span>
+        <h2 style="font-size:clamp(28px,3.6vw,40px);margin:8px 0 18px">お問い合わせ</h2>
+        <p>ご用件に合わせてフォームを選んでください。</p>
+        <ul style="padding-left:1.2em;margin:0 0 20px">
+          <li><b style="color:var(--ink)">参加・イベントについて</b>：参加したい方、内容を知りたい保護者の方</li>
+          <li><b style="color:var(--ink)">共同開催・出店のご相談</b>：会場をお持ちの施設・企業、一緒に企画したい団体の方</li>
+        </ul>
+        <p style="font-size:14px">AIゲーム開発体験の開催をご検討の方は、<a href="../lab/index.html">tane.LAB のページ</a>からもご相談いただけます。</p>
+      </div>
+      <div>
+        <div class="tabs" role="tablist" aria-label="フォームの種類">
+          <button type="button" role="tab" id="t-join" aria-selected="true" aria-controls="f-join">参加・イベントについて</button>
+          <button type="button" role="tab" id="t-host" aria-selected="false" aria-controls="f-host">共同開催・出店のご相談</button>
+        </div>
+
+        <form id="f-join" role="tabpanel" aria-labelledby="t-join">
+          <div class="row2">
+            <label>お名前<span class="req">必須</span><input id="j-name" name="name" required autocomplete="name"></label>
+            <label>メールアドレス<span class="req">必須</span><input id="j-mail" name="email" type="email" required autocomplete="email"></label>
+          </div>
+          <label>ご用件<select id="j-kind" name="kind"><option>参加したいイベントがある</option><option>内容について知りたい</option><option>その他</option></select></label>
+          <div class="row2">
+            <label>気になるイベント<small>わかる範囲で</small><input id="j-event" name="event"></label>
+            <label>お子さまの学年・年齢<small>任意</small><input id="j-age" name="age"></label>
+          </div>
+          <label>お問い合わせ内容<textarea id="j-msg" name="message"></textarea></label>
+          <label style="display:flex;gap:10px;align-items:center;font-weight:400"><input id="j-ok" type="checkbox" required style="width:auto"> 個人情報の取り扱いに同意します<span class="req">必須</span></label>
+          <button class="btn" type="submit">送信する</button>
+          <p class="done" hidden>試作のため送信はされません。公開版ではこの内容が担当者に届きます。</p>
+        </form>
+
+        <form id="f-host" role="tabpanel" aria-labelledby="t-host" hidden>
+          <div class="row2">
+            <label>会社・団体名<span class="req">必須</span><input id="h-org" name="org" required autocomplete="organization"></label>
+            <label>ご担当者名<span class="req">必須</span><input id="h-name" name="name" required autocomplete="name"></label>
+          </div>
+          <div class="row2">
+            <label>メールアドレス<span class="req">必須</span><input id="h-mail" name="email" type="email" required autocomplete="email"></label>
+            <label>電話番号<small>任意</small><input id="h-tel" name="tel" type="tel" autocomplete="tel"></label>
+          </div>
+          <label>ご相談の種類<select id="h-kind" name="kind"><option>会場として開催したい（施設・商業施設）</option><option>共同で企画・主催したい</option><option>マルシェに出店したい</option><option>AIゲーム開発体験を呼びたい</option><option>その他</option></select></label>
+          <div class="row2">
+            <label>開催希望の時期<small>任意</small><input id="h-when" name="when" placeholder="例：2027年春ごろ"></label>
+            <label>想定の場所・規模<small>任意</small><input id="h-where" name="where" placeholder="例：館内イベントスペース"></label>
+          </div>
+          <label>ご相談内容<textarea id="h-msg" name="message"></textarea></label>
+          <label style="display:flex;gap:10px;align-items:center;font-weight:400"><input id="h-ok" type="checkbox" required style="width:auto"> 個人情報の取り扱いに同意します<span class="req">必須</span></label>
+          <button class="btn" type="submit">相談する</button>
+          <p class="done" hidden>試作のため送信はされません。公開版ではこの内容が担当者に届きます。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <span class="logo"><img src="assets/tane_logo.png" alt="tane." width="231" height="99"></span>
+      <p style="margin:16px 0 0">tane. は、ふくち。グループが運営する親子・こども向け体験プロジェクトです。</p>
+      <p style="margin:6px 0 0"><a href="https://fuku-chi.com/" rel="noopener">ふくち。グループ公式サイト</a></p>
+    </div>
+    <ul>
+      <li><a href="#about">tane.について</a></li>
+      <li><a href="#programs">企画</a></li>
+      <li><a href="#events">開催予定</a></li>
+      <li><a href="#contact">お問い合わせ</a></li>
+    </ul>
+    <p style="grid-column:1/-1;margin:24px 0 0;font-size:12px;color:#9fb0bd">© ふくち。グループ</p>
+  </div>
+</footer>
+
+<div class="pal" role="group" aria-label="配色の比較（試作用）">
+  <span>配色</span>
+  <button type="button" data-p="a" aria-pressed="true">A案</button>
+  <button type="button" data-p="b" aria-pressed="false">B案</button>
+</div>
+
+<script>
+{
+const progs=[
+  {c:'--terra',t:'tane.マルシェ',d:'こどもが店主になって、つくったものを売ってみるマルシェ。値段を決める、声をかける、お釣りを渡す。小さな商いを丸ごと体験します。',l:'',lt:''},
+  {c:'--moss',t:'こどもまつり',d:'南河内こどもステーションと開く、地域のこどものためのおまつり。遊びのブースや出店を、地域の人たちと一緒につくります。',l:'',lt:''},
+  {c:'--mus',t:'お金の成り立ち講座',d:'小学生向けに、お金がどこから来てどこへ行くのかを、手を動かしながら考える講座です。',l:'',lt:''},
+  {c:'--blue',t:'tane.LAB',d:'AIに質問されて答えるだけで、自分だけのゲームが完成する「AIゲーム開発体験」。商業施設などで開いています。',l:'../lab/index.html',lt:'tane.LAB のページへ',lab:1}
+];
+document.getElementById('progList').innerHTML=progs.map(p=>`<article class="prog${p.lab?' lab':''}"><span class="dot" style="--c:var(${p.c})"></span><h3>${p.t}</h3><p>${p.d}</p>${p.l?`<a href="${p.l}">${p.lt} →</a>`:''}</article>`).join('');
+
+const evs=[
+  {d:'2027.1.9 – 1.11',t:'AIゲーム開発体験イベント',p:'イオンモール四條畷（大阪府四條畷市）・どなたでも参加無料',s:'受付中'}
+];
+document.getElementById('evList').innerHTML=evs.map(e=>`<article class="ev"><time>${e.d}</time><div><h3>${e.t}</h3><p>${e.p}</p></div><span class="st">${e.s}</span></article>`).join('');
+
+const tabs=[...document.querySelectorAll('[role=tab]')];
+const show=id=>tabs.forEach(b=>{const on=b.id===id;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on});
+tabs.forEach(b=>b.addEventListener('click',()=>show(b.id)));
+tabs.forEach((b,i)=>b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();show(n.id)}}));
+
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.done').hidden=false;f.reset()}));
+
+const pal=[...document.querySelectorAll('.pal button')];
+const setP=p=>{document.documentElement.dataset.palette=p;pal.forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p))};
+pal.forEach(b=>b.addEventListener('click',()=>setP(b.dataset.p)));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
