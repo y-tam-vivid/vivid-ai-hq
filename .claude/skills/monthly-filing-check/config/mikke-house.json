@@ -1,0 +1,36 @@
+{
+  "_note": "試作v0.1 2026-12-19。設計案4-2のMIKKE HOUSE分。個人名は入れない。",
+  "office": "MIKKE HOUSE",
+  "services": "児発・放デイ（多機能型）",
+  "billing_software": "LITALICO発達ナビ",
+  "root_name_contains": "MIKKE HOUSE_運営指導の書類",
+  "root_parent": "~/Library/CloudStorage/GoogleDrive-y_tam@vivid-global.com/マイドライブ",
+  "inbox_name": "月次出力_YYYY-MM",
+  "inbox_status": "未作成（人がLITALICOから出力して入れる）",
+  "fiscal_year_start_month": 4,
+  "type_label_rule": "帳票が種別ごとに出るものだけ【児発】【放デイ】。混在帳票は「児発・放デイ」",
+  "name_rule": {
+    "office_unit": "YYYY-MM【帳票名】MIKKE HOUSE…_提供YYYY-MM（先頭=請求月・末尾=提供月）",
+    "user_unit": "管理番号_YYYY-MM_種類",
+    "no_personal_names": true
+  },
+  "documents": [
+    {"key": "kokuho", "label": "請求書・明細書", "common": "国保連請求", "dest": "05_請求/国保連請求/{年度}年度", "monthly": true, "kind": "office"},
+    {"key": "joge", "label": "上限額管理結果票", "common": "上限額管理結果票", "dest": "05_請求/上限額管理結果票/{年度}年度", "monthly": true, "kind": "office"},
+    {"key": "jisseki", "label": "実績記録票", "common": "実績記録票", "dest": "05_請求/実績記録票/{年度}年度", "monthly": true, "kind": "office"},
+    {"key": "seikyu_hogosha", "label": "請求書（保護者宛）", "common": "利用者負担", "dest": "05_請求/利用者負担（領収書・代理受領通知）/{年度}年度", "monthly": true, "kind": "office"},
+    {"key": "dairi", "label": "代理受領額通知書", "common": "利用者負担", "dest": "05_請求/利用者負担（領収書・代理受領通知）/{年度}年度", "monthly": true, "kind": "office"},
+    {"key": "shien_keika", "label": "支援経過", "common": "支援経過", "dest": "04_利用者（支援の記録）/支援経過（日々の様子）/{管理番号}", "monthly": true, "kind": "user", "expected_count": null, "expected_count_note": "在籍人数待ち。設定には件数だけ入れる"}
+  ],
+  "optional_documents": [
+    {"label": "領収書（控え）", "dest": "05_請求/利用者負担（領収書・代理受領通知）/{年度}年度"},
+    {"label": "請求データ（伝送用CSV）", "dest": "未決"}
+  ],
+  "as_needed": ["契約内容報告書", "個別支援計画", "受給者証の期限"],
+  "hold_not_moved": [
+    {"label": "請求一覧・利用予定・未収一覧", "path": "05_請求/データ", "reason": "通し試験のあとに置き場を決める（有璽氏）"}
+  ],
+  "kokuho_notice_folder": "05_請求/国保連通知（審査結果・支払決定・返戻・過誤）",
+  "log_folder": "99_その他/移動ログ",
+  "quarantine_folder": "99_その他/隔離（実名の可能性・削除しない）"
+}
