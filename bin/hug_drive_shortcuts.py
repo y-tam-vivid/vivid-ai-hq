@@ -3,7 +3,7 @@
 
 なぜ要るか（2026-10-20 有璽氏）
   原本は利用者別（個別支援計画は利用者ごとに読む）。月単位でも見たい＝月別にはショートカット。
-  置き場：共有ドライブ 15-000_施設運営部門 › LIFE STAND UP › 本日の様子（HUG）（#17160b）
+  置き場：共有ドライブ 15-000_施設運営部門 › 15-300_LIFE STAND UP › 03_本日の様子（HUG）（#17160b）
   原本は Mac の Google ドライブの同期フォルダへ hug_split_yosu.py の結果をコピーして上げる。
   Mac の symlink はドライブへ運ばれないので、ショートカットはこれで作る。
   → memory/reference_hug_record_output.md
@@ -27,7 +27,7 @@ from googleapiclient.discovery import build
 socket.setdefaulttimeout(120)  # 10/20 初回、既定の待ち時間で読み取りがタイムアウトして途中で落ちた
 TOKEN = os.path.expanduser("~/.vivid-relay/google_token.json")
 DRIVE_NAME = "15-000_施設運営部門"
-PATH = ["15-300_LIFE STAND UP", "本日の様子（HUG）"]
+PATH = ["15-300_LIFE STAND UP", "03_本日の様子（HUG）"]
 FOLDER = "application/vnd.google-apps.folder"
 SHORTCUT = "application/vnd.google-apps.shortcut"
 YM_RE = re.compile(r"^(\d{4}-\d{2})_本日の様子_")
